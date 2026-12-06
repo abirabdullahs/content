@@ -1,0 +1,2512 @@
+{
+ "title": "লেকচার ০১ : গুণগত রসায়ন",
+ "drive": "",
+ "mcq": [
+  {
+   "num": 1,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "পরমাণুর কোন দুটি কণিকা পরস্পর সমান?",
+   "ref": "[চ.বো.-১৬]",
+   "options": [
+    "প্রোটন ও নিউট্রন",
+    "ইলেকট্রন ও পজিট্রন",
+    "নিউট্রন ও ইলেকট্রন",
+    "ইলেকট্রন ও প্রোটন"
+   ],
+   "answer": 3,
+   "solve": "<p>পরমাণু সামগ্রিকভাবে চার্জ নিরপেক্ষ। কারণ নিউক্লিয়াসে ধনাত্মক চার্জের সমান সংখ্যক ঋণাত্মক চার্জযুক্ত ইলেকট্রন নিউক্লিয়াসের চারিদিকে পরিভ্রমণশীল।</p>"
+  },
+  {
+   "num": 2,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোনটি মৌলিক কণিকা?",
+   "ref": "[মাভাবিপ্রবি ১৫-১৬]",
+   "options": [
+    "পরমাণু",
+    "প্রোটন",
+    "অণু",
+    "নিউক্লিয়াস"
+   ],
+   "answer": 1,
+   "solve": "<p>স্থায়ী মূল কণিকা তিনটি:</p><p>যথা– (ক) ইলেকট্রন (খ) প্রোটন (গ) নিউট্রন।</p>"
+  },
+  {
+   "num": 3,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোন কণিকার স্থায়িত্ব সবচেয়ে কম?",
+   "ref": "[ঢা.বো. ’২৩]",
+   "options": [
+    "ইলেকট্রন",
+    "প্রোটন",
+    "নিউট্রন",
+    "মেসন"
+   ],
+   "answer": 3,
+   "solve": "<p>স্থায়ী মূল কণিকা তিনটি:</p><p>যথা– (ক) ইলেকট্রন (খ) প্রোটন (গ) নিউট্রন।</p><p>অস্থায়ী মূল কণিকার কয়েকটি হচ্ছে– (ক) পজিট্রন (খ) অ্যান্টি নিউট্রিনো (গ) নিউট্রিনো (ঘ) মেসন ইত্যাদি।</p>"
+  },
+  {
+   "num": 4,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "প্রোটনের প্রকৃত ভর কত?",
+   "ref": "[সি.বো.’২৩]",
+   "options": [
+    "1.60 × 10<sup>-24</sup>g",
+    "1.66 × 10<sup>-24</sup>g",
+    "1.673 × 10<sup>-24</sup>g",
+    "1.675 × 10<sup>-24</sup>g"
+   ],
+   "answer": 2,
+   "solve": "<p>স্থায়ী মূল কণিকাসমূহের বৈশিষ্ট্য :</p><table>\n<colgroup>\n<col style=\"width: 31%\"/>\n<col style=\"width: 32%\"/>\n<col style=\"width: 35%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>মূল কণিকার নাম ও প্রতীক</strong></th>\n<th><strong>প্রকৃত ভর (গ্রাম এককে)</strong></th>\n<th><strong>প্রকৃত চার্জ (কুলম্ব এককে)</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>প্রোটন, <sup>1</sup><sub>1</sub>P বা P</td>\n<td>1.672×10<sup>-24</sup> g</td>\n<td>+1.6 × 10<sup>-19</sup> C বা, +4.8 × 10<sup>-10</sup> esu</td>\n</tr>\n<tr class=\"even\">\n<td>নিউট্রন, <sup>1</sup><sub>0</sub>n বা n</td>\n<td>1.675×10<sup>-24</sup> g</td>\n<td>0</td>\n</tr>\n<tr class=\"odd\">\n<td>ইলেকট্রন, <sup>0</sup><sub>-1</sub>e বা e</td>\n<td>9.1085×10<sup>-28</sup> g</td>\n<td>-1.6 × 10<sup>-19</sup> C বা, –4.8×10<sup>-10</sup> esu</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 5,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "ইলেকট্রনের চার্জ কত কুলম্ব?",
+   "ref": "[ব.বো.-২১]",
+   "options": [
+    "1.6 × 10<sup>-20</sup>",
+    "1.6 × 10<sup>-19</sup>",
+    "4.8 × 10<sup>-10</sup>",
+    "4.8 × 10<sup>-9</sup>"
+   ],
+   "answer": 1,
+   "solve": "<p>৪ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 6,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোনটি কম্পোজিট কণিকা?",
+   "ref": "[কু.বো.-১৫]",
+   "options": [
+    "মেসন",
+    "নিউট্রিনো",
+    "α-কণা",
+    "নিউট্রন"
+   ],
+   "answer": 2,
+   "solve": "<p>কম্পোজিট কণিকা : দুই প্রকার।</p><p>যথা– (ক) আলফা (α) কণা (খ) ডিউটেরন কণিকা</p>"
+  },
+  {
+   "num": 7,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোনটি কম্পোজিট কণিকা?",
+   "ref": "[মাকৃবিপ্রবি- ১৫-১৬]",
+   "options": [
+    "নিউট্রন",
+    "নিউট্রিনো",
+    "ডিউটেরন",
+    "অ্যান্টিনিউট্রিনো"
+   ],
+   "answer": 2,
+   "solve": "<p>৬ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 8,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "আইসোটোনের উদাহরণ—",
+   "ref": "[সি.বো-১৬]",
+   "options": [
+    "<sup>13</sup><sub>7</sub>N, <sup>13</sup><sub>6</sub>C",
+    "<sup>40</sup><sub>18</sub>Ar, <sup>40</sup><sub>20</sub>Ca",
+    "<sup>40</sup><sub>20</sub>Ca, <sup>40</sup><sub>19</sub>K",
+    "<sup>31</sup><sub>15</sub>P, <sup>32</sup><sub>16</sub>S"
+   ],
+   "answer": 3,
+   "solve": "<p>আইসোটোপ → প্রোটন (p) সমান</p><p>আইসোটোন → নিউট্রন (n) সমান</p><p>আইসোবার → ভরসংখ্যা (A) সমান</p><p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>A</mi><mo>=</mo><mi>p</mi><mo>+</mo><mi>n</mi></mrow><annotation encoding=\"application/x-tex\">A = p + n</annotation></semantics></math>, বা, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>A</mi><mo>−</mo><mi>p</mi></mrow><annotation encoding=\"application/x-tex\">n = A - p</annotation></semantics></math></p>"
+  },
+  {
+   "num": 9,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোন সেটটি পরস্পর আইসোটোন?",
+   "ref": "[সি.বো-১৯]",
+   "options": [
+    "<sup>30</sup><sub>14</sub>Si, <sup>32</sup><sub>16</sub>S",
+    "<sup>31</sup><sub>15</sub>P, <sup>33</sup><sub>16</sub>S",
+    "<sup>14</sup><sub>7</sub>N, <sup>16</sup><sub>8</sub>O",
+    "<sup>2</sup><sub>1</sub>H, <sup>4</sup><sub>2</sub>He"
+   ],
+   "answer": 0,
+   "solve": "<p>আইসোটোন → নিউট্রন সমান</p><p>এখানে, Si এর নিউট্রন সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>A</mi><mo>−</mo><mi>p</mi><mo>=</mo><mn>30</mn><mo>−</mo><mn>14</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding=\"application/x-tex\">n = A - p = 30 - 14 = 16</annotation></semantics></math></p><p>S এর নিউট্রন সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mi>A</mi><mo>−</mo><mi>p</mi><mo>=</mo><mn>32</mn><mo>−</mo><mn>16</mn><mo>=</mo><mn>16</mn></mrow><annotation encoding=\"application/x-tex\">n = A - p = 32 - 16 = 16</annotation></semantics></math></p>"
+  },
+  {
+   "num": 10,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোনটি আইসোটোন এর উদাহরণ?",
+   "ref": "[ম.বো. ’২৩]",
+   "options": [
+    "<sup>40</sup><sub>18</sub>Ar, <sup>40</sup><sub>19</sub>K, <sup>40</sup><sub>20</sub>Ca",
+    "<sup>36</sup><sub>16</sub>S, <sup>37</sup><sub>17</sub>Cl, <sup>39</sup><sub>19</sub>K",
+    "<sup>39</sup><sub>20</sub>Ca, <sup>40</sup><sub>20</sub>Ca, <sup>41</sup><sub>20</sub>Ca",
+    "<sup>40</sup><sub>19</sub>K, <sup>40</sup><sub>20</sub>Ca, <sup>39</sup><sub>21</sub>Sc"
+   ],
+   "answer": 1,
+   "solve": "<p>আইসোটোন → নিউট্রন সমান</p><p>এখানে, S এর নিউট্রন সংখ্যা = 36 – 16 = 20</p><p>Cl এর নিউট্রন সংখ্যা = 37 – 17 = 20</p><p>K এর নিউট্রন সংখ্যা = 39 – 19 = 20</p>"
+  },
+  {
+   "num": 11,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "<sup>30</sup><sub>14</sub>Si, <sup>31</sup><sub>15</sub>P এবং <sup>32</sup><sub>16</sub>S পরস্পরের-",
+   "ref": "[দি.বো. ’২২]",
+   "options": [
+    "আইসোটোন",
+    "আইসোটোপ",
+    "আইসোমার",
+    "আইসোবার"
+   ],
+   "answer": 0,
+   "solve": "<p>আইসোটোন → নিউট্রন সমান</p><p>এখানে, Si এর নিউট্রন সংখ্যা = 30 – 14 = 16</p><p>P এর নিউট্রন সংখ্যা = 31 – 15 = 16</p><p>S এর নিউট্রন সংখ্যা = 32 – 16 = 16</p>"
+  },
+  {
+   "num": 12,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "আইসোটোনের উদাহরণ কোনটি?",
+   "ref": "[রা.বো. ’২২; ব.বো. ’২২]",
+   "options": [
+    "<sup>14</sup><sub>6</sub>C, <sup>16</sup><sub>8</sub>O",
+    "<sup>14</sup><sub>6</sub>C, <sup>14</sup><sub>7</sub>N",
+    "<sup>3</sup><sub>1</sub>H, <sup>2</sup><sub>1</sub>H",
+    "<sup>13</sup><sub>6</sub>C, <sup>17</sup><sub>8</sub>O"
+   ],
+   "answer": 0,
+   "solve": "<p>আইসোটোন → নিউট্রন সমান</p><p>এখানে, C এর নিউট্রন সংখ্যা = 14 – 6 = 8</p><p>O এর নিউট্রন সংখ্যা = 16 – 8 = 8</p>"
+  },
+  {
+   "num": 13,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "যে সব পরমাণুর ভর সংখ্যা একই কিন্তু পারমাণবিক সংখ্যা ভিন্ন এদেরকে কী বলা হয়?",
+   "ref": "[ঢা.বো-২১]",
+   "options": [
+    "আইসোটোন",
+    "আইসোমার",
+    "আইসোবার",
+    "আইসোটোপ"
+   ],
+   "answer": 2,
+   "solve": "<p>আইসোটোপ → প্রোটন বা পারমাণবিক সংখ্যা সমান</p><p>আইসোটোন → নিউট্রন সংখ্যা সমান</p><p>আইসোবার → ভর সংখ্যা সমান</p>"
+  },
+  {
+   "num": 14,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোন সেটটির ইলেকট্রন সংখ্যা সমান?",
+   "ref": "[দি.বো. ’২২]",
+   "options": [
+    "Na<sup>+</sup>, Ca<sup>2+</sup>, Sc<sup>3+</sup>, F<sup>–</sup>",
+    "K<sup>+</sup>, Cl<sup>–</sup>, Mg<sup>2+</sup>, Sc<sup>3+</sup>",
+    "Na<sup>+</sup>, Mg<sup>2+</sup>, Al<sup>3+</sup>, Cl<sup>–</sup>",
+    "K<sup>+</sup>, Ca<sup>2+</sup>, Sc<sup>3+</sup>, Cl<sup>–</sup>"
+   ],
+   "answer": 3,
+   "solve": "<p>এখানে, K<sup>+</sup> এর ইলেকট্রন সংখ্যা = 18</p><p>Ca<sup>2+</sup> এর ইলেকট্রন সংখ্যা = 18</p><p>Sc<sup>3+</sup> এর ইলেকট্রন সংখ্যা = 18</p><p>Cl<sup>–</sup> এর ইলেকট্রন সংখ্যা = 18</p>"
+  },
+  {
+   "num": 15,
+   "topic": "পরমাণু ও পরমাণুর কণিকা",
+   "q": "কোনটির মধ্যে ইলেকট্রন ও নিউট্রন সংখ্যা সমান?",
+   "ref": "[রা.বো.-২৫]",
+   "options": [
+    "<sup>19</sup><sub>9</sub>F<sup>–</sup>",
+    "<sup>16</sup><sub>8</sub>O<sup>2–</sup>",
+    "<sup>14</sup><sub>7</sub>N<sup>3–</sup>",
+    "<sup>9</sup><sub>4</sub>Be"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 16,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "রাদারফোর্ডের α- কণা বিচ্ছুরণ পরীক্ষায় কোন পদার্থের প্রলেপযুক্ত পর্দা হিসাবে ব্যবহৃত হয়?",
+   "ref": "[ঢা.বো-১৬]",
+   "options": [
+    "Au",
+    "ZnS",
+    "PbS",
+    "Ra"
+   ],
+   "answer": 1,
+   "solve": "<p>সোনার পাতের পিছনে জিংক সালফাইড (ZnS) আবরণ যুক্ত একটি গোলাকার পর্দা রাখা থাকে যেখানে আলফা রশ্মি দীপ্তিময় প্রতিপ্রভার সৃষ্টি করে।</p>"
+  },
+  {
+   "num": 17,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "α-কণা বিক্ষেপণ পরীক্ষায় রাদারফোর্ড নিম্নের কোনটি ব্যবহার করেন নি?",
+   "ref": "[য.বো.’২৩]",
+   "options": [
+    "<sup>4</sup><sub>2</sub>He<sup>2+</sup>",
+    "স্বর্ণের পাত",
+    "ZnS এর আবরণযুক্ত পর্দা",
+    "<sup>1</sup><sub>0</sub>n"
+   ],
+   "answer": 3,
+   "solve": "<p>উপকরণ : (i) 0.000004 m = 0.0004 cm পুরুত্বের সোনার পাত (ii) ZnS এর প্রলেপযুক্ত পর্দা (iii) তেজস্ক্রিয় পোলোনিয়াম ধাতু হতে বিচ্ছুরিত আলফা রশ্মি।</p>"
+  },
+  {
+   "num": 18,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "কোন কণার সাহায্যে রাদারফোর্ড বিচ্…",
+   "ref": "[ছবির এই অংশ ছেঁড়া]",
+   "options": [
+    "α",
+    "β",
+    "γ",
+    "[অপশন ছেঁড়া/অস্পষ্ট]"
+   ],
+   "answer": 0,
+   "solve": "<p>১৭ নং প্রশ্নের Solve এর … [ছেঁড়া অংশ]</p>"
+  },
+  {
+   "num": 19,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "রাদারফোর্ড তার পরীক্ষায় কোন পদার্থের প্রলেপযুক্ত পর্দা ব্যবহার করেন?",
+   "ref": "[ব.বো. ’২২]",
+   "options": [
+    "জিংকে সালফাইট",
+    "জিংকে সালফেট",
+    "জিংকে সালফাইড",
+    "জিংকে ফসফেট"
+   ],
+   "answer": 2,
+   "solve": "<p>১৭ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 20,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "রাদারফোর্ডের আলফা কণা বিচ্ছুরণ পরীক্ষার স্বর্ণপাতের পুরুত্ব কত ছিল?",
+   "ref": "[রা.বো. ’২২]",
+   "options": [
+    "0.000004 m",
+    "0.00004 cm",
+    "0.0004 mm",
+    "0.004 cm"
+   ],
+   "answer": 0,
+   "solve": "<p>স্বর্ণপাতের পুরুত্ব 0.000004 m = 0.0004 cm</p>"
+  },
+  {
+   "num": 21,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "আলফা রশ্মির আপেক্ষিক চার্জ কত?",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "+ 2",
+    "+ 1",
+    "– 2",
+    "– 1"
+   ],
+   "answer": 0,
+   "solve": "<p>হিলিয়াম পরমাণু হতে দুটি ইলেকট্রন অপসারণ করলে যা পাওয়া যায় তাকে আলফা কণিকা (<sup>4</sup><sub>2</sub>He<sup>2+</sup>) বলে। এতে দুটি নিউট্রন ও দুটি প্রোটন আছে। এর ভরসংখ্যা 4। এর আপেক্ষিক চার্জ + 2।</p>"
+  },
+  {
+   "num": 22,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "α-কণার বৈশিষ্ট্য কোনটি?",
+   "ref": "[কু.বো-২১]",
+   "options": [
+    "এতে দুটি প্রোটন ও দুটি ইলেকট্রন আছে",
+    "এটা খুব ধীর গতিসম্পন্ন কণা",
+    "ইহা ধনাত্মক চার্জিত কণা",
+    "এর ভরসংখ্যা ২"
+   ],
+   "answer": 2,
+   "solve": "<p>২১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 23,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "কোনটি α-কণা?",
+   "ref": "[কু.বো-১৯]",
+   "options": [
+    "একটি নিউট্রন ও একটি প্রোটন",
+    "দুটি নিউট্রন ও দুটি প্রোটন",
+    "একটি নিউট্রন ও দুটি প্রোটন",
+    "দুটি নিউট্রন ও একটি প্রোটন"
+   ],
+   "answer": 1,
+   "solve": "<p>α-কণা He পরমাণুর নিউক্লিয়াস।</p><p>এতে দুটি নিউট্রন ও দুটি প্রোটন আছে।</p>"
+  },
+  {
+   "num": 24,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "নিচের কোনটির প্রোটন সংখ্যা আলফা (α) কণার প্রোটন সংখ্যার সমান?",
+   "ref": "[ঢাবি: ০১-০২, কুবি ১২-১৩]",
+   "options": [
+    "H<sup>+</sup>",
+    "He",
+    "H",
+    "H<sub>2</sub>"
+   ],
+   "answer": 1,
+   "solve": "<p>২১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 25,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "রাদারফোর্ডের নিউক্লিয়াস আবিষ্কার পরীক্ষায় ৯৯% আলফা (α) কণা স্বর্ণপাত ভেদ করে সোজা চলে যায় কেন?",
+   "ref": "[কু.বো. ’২২]",
+   "options": [
+    "পরমাণুর কেন্দ্র ধনাত্মক চার্জযুক্ত বলে",
+    "আলফা কণার গতিশক্তি বেশি বলে",
+    "আলফা কণার প্রতিফলিত হওয়ার ক্ষমতা কম",
+    "পরমাণুর অধিকাংশ স্থানই ফাঁকা"
+   ],
+   "answer": 3,
+   "solve": "<p>৯৯% আলফা (α) কণা স্বর্ণপাত ভেদ করে সোজা চলে যায়, কারণ পরমাণুর অধিকাংশ স্থানই ফাঁকা।</p>"
+  },
+  {
+   "num": 26,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "“পরমাণুর নিউক্লিয়াস ধনাত্মক আধানযুক্ত” - কোন বিজ্ঞানী প্রমাণ করেন?",
+   "ref": "[রা.বো.-২১]",
+   "options": [
+    "রাদারফোর্ড",
+    "বোর",
+    "ডি-ব্রগলি",
+    "জে. জে. থমসন"
+   ],
+   "answer": 0,
+   "solve": "<p>কিছু আলফা কণিকা স্বর্ণপাত ভেদ করে চলে যাওয়ার সময় তার অর্ধ পরমাণুতে বেঁকে যায়, যার অর্থ পরমাণুতে ধনাত্মক আধানযুক্ত বস্তু কণিকা বিদ্যমান। রাদারফোর্ড এর নাম দেন নিউক্লিয়াস।</p>"
+  },
+  {
+   "num": 27,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "কোন মতবাদে পরমাণুকে সৌরজগতের সাথে তুলনা করা হয়েছে?",
+   "ref": "[চ.বো-১৫]",
+   "options": [
+    "তরঙ্গ বলবিদ্যা পরমাণু মডেল",
+    "বোর পরমাণু মডেল",
+    "বোর-সমারফিল্ড পরমাণু মডেল",
+    "রাদারফোর্ডের পরমাণু মডেল"
+   ],
+   "answer": 3,
+   "solve": "<p>সৌরজগতের সাথে সাদৃশ্য রেখে রাদারফোর্ড পরমাণু মডেলটি কল্পনা করেছেন বলে একে সোলার সিস্টেম মডেল নামে আখ্যায়িত করেন।</p>"
+  },
+  {
+   "num": 28,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "সৌর মডেল কোনটি?",
+   "ref": "[চ.বো-২১]",
+   "options": [
+    "রাদারফোর্ড পরমাণু মডেল",
+    "বোর পরমাণু মডেল",
+    "থমসন পরমাণু মডেল",
+    "ডাল্টন পরমাণু মডেল"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 29,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "কোন বিজ্ঞানীর মতে আবর্তনশীল ইলেকট্রন ক্রমাগত শক্তি বিকিরণ করে?",
+   "ref": "[ব.বো.’২২]",
+   "options": [
+    "হাইজেনবার্গ",
+    "আইনস্টাইন",
+    "ম্যাক্স প্লাংক",
+    "ম্যাক্সওয়েল"
+   ],
+   "answer": 3,
+   "solve": "<p>ম্যাক্সওয়েলের তড়িৎ চুম্বকীয় তত্ত্ব অনুযায়ী, ঘূর্ণায়মান ইলেকট্রন ক্রমাগত শক্তি বিকিরণ করে ফলে কক্ষ পথের ব্যাসার্ধ কমতে কমতে শেষ পর্যন্ত নিউক্লিয়াসে পতিত হবে।</p>"
+  },
+  {
+   "num": 30,
+   "topic": "রাদারফোর্ড পরমাণু মডেল",
+   "q": "কোন পরমাণু মডেল কক্ষপথ সম্পর্কে ধারণা দেয়?",
+   "ref": "[দি.বো.’২২]",
+   "options": [
+    "রাদারফোর্ড",
+    "থমসন",
+    "ডাল্টন",
+    "বোর"
+   ],
+   "answer": 3,
+   "solve": ""
+  },
+  {
+   "num": 31,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "কোনটির জন্য বোর মডেল প্রযোজ্য?",
+   "ref": "[ম.বো.’২২]",
+   "options": [
+    "H<sup>+</sup>",
+    "H",
+    "He",
+    "Li"
+   ],
+   "answer": 1,
+   "solve": "<p>বোর পরমাণু মডেলে হাইড্রোজেন (H) ও হাইড্রোজেন সদৃশ এক ইলেকট্রন বিশিষ্ট আয়নসমূহের (He<sup>+</sup>, Li<sup>2+</sup>, Be<sup>3+</sup>) বর্ণালি ব্যাখ্যা করতে পারলেও একাধিক ইলেকট্রন বিশিষ্ট পরমাণুসমূহের বর্ণালি ব্যাখ্যা করতে পারে না।</p>"
+  },
+  {
+   "num": 32,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "নিচের কোনটির ক্ষেত্রে বোরের সূত্র প্রযোজ্য?",
+   "ref": "[দি.বো-১৭, চ.বো-২১, য.বো-২৫, ঢা.বো.-২৩, ব.বো.-২৩, ঢা.বো.’২২]",
+   "options": [
+    "H<sup>+</sup>",
+    "He<sup>+</sup>",
+    "Li<sup>+</sup>",
+    "Be<sup>2+</sup>"
+   ],
+   "answer": 1,
+   "solve": "<p>৩১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 33,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "কোনটির ক্ষেত্রে বর্ণালির ব্যাখ্যা সম্ভব?",
+   "ref": "[ঢা.বো.-২১, য.বো.-২১]",
+   "options": [
+    "H<sup>+</sup>",
+    "He<sup>2+</sup>",
+    "Li<sup>2+</sup>",
+    "Be<sup>2+</sup>"
+   ],
+   "answer": 2,
+   "solve": "<p>৩১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 34,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোর মডেল নিচের কোন যৌগ বা আয়নের বর্ণালি ব্যাখ্যা করতে পারে?",
+   "ref": "[চ.বো.’২৩]",
+   "options": [
+    "He",
+    "H",
+    "H<sup>+</sup>",
+    "Be<sup>3+</sup>"
+   ],
+   "answer": 3,
+   "solve": "<p>৩১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 35,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "কোনটির ক্ষেত্রে বোরের তত্ত্ব প্রযোজ্য নয়?",
+   "ref": "[রা.বো-১৫, সি.বো-১৬]",
+   "options": [
+    "H",
+    "H<sup>+</sup>",
+    "He<sup>+</sup>",
+    "Li<sup>2+</sup>"
+   ],
+   "answer": 1,
+   "solve": "<p>৩১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 36,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোর মডেলের সাহায্যে বর্ণালি ব্যাখ্যা দেয়া সম্ভব এরূপ আয়ন হলো–<br>নিচের কোনটি সঠিক?",
+   "ref": "[সি.বো-২৪]",
+   "options": [
+    "i ও ii",
+    "ii ও iii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 2,
+   "solve": "<p>৩১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 37,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোর পরমাণু মতবাদ ব্যাখ্যা করতে পারে–<br>নিচের কোনটি সঠিক?",
+   "ref": "[চ.বো-১৫]",
+   "options": [
+    "i",
+    "i ও ii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 2,
+   "solve": "<p>৩১ নং প্রশ্নের Solve এর অনুরূপ।</p><p><em>(চিত্র: বাইরের বৃত্ত — উচ্চ শক্তিস্তর; ভেতরের বৃত্ত — নিম্ন শক্তিস্তর)</em></p>"
+  },
+  {
+   "num": 38,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "পূর্বের চিত্রটির ক্ষেত্রে শক্তি বিকিরণের জন্য –<br>নিচের কোনটি সঠিক?",
+   "ref": "[চ.বো.’২২]",
+   "options": [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 39,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোর পরমাণু মডেল ব্যাখ্যা করতে পারে –<br>নিচের কোনটি সঠিক?",
+   "ref": "[রা.বো.’২২]",
+   "options": [
+    "i ও ii",
+    "ii ও iii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 40,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "হাইড্রোজেন পরমাণুর প্রথম কক্ষপথের শক্তি <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msub><mi>E</mi><mn>1</mn></msub><annotation encoding=\"application/x-tex\">E_{1}</annotation></semantics></math> <strong>হলে তৃতীয় কক্ষপথের শক্তি হবে–</strong>",
+   "ref": "[দি.বো-১৬]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><mfrac><mn>1</mn><mn>9</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">E_{1} \\times \\frac{1}{9}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">E_{1} \\times 9</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><mfrac><mn>1</mn><mn>3</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">E_{1} \\times \\frac{1}{3}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">E_{1} \\times 3</annotation></semantics></math>"
+   ],
+   "answer": 0,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>E</mi><mn>3</mn></msub><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><mfrac><msup><mi>Z</mi><mn>2</mn></msup><msup><mi>n</mi><mn>2</mn></msup></mfrac><mo>=</mo><msub><mi>E</mi><mn>1</mn></msub><mo>×</mo><mfrac><mn>1</mn><mn>9</mn></mfrac></mrow><annotation encoding=\"application/x-tex\">E_{3} = E_{1} \\times \\frac{Z^{2}}{n^{2}} = E_{1} \\times \\frac{1}{9}</annotation></semantics></math>, হাইড্রোজেন পরমাণুর ক্ষেত্রে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>Z</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">Z = 1</annotation></semantics></math></p>"
+  },
+  {
+   "num": 41,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "কোনো বিকিরিত রশ্মির তরঙ্গের দৈর্ঘ্য 820 nm হলে, শক্তি কত?",
+   "ref": "[ব.বো-১৫]",
+   "options": [
+    "2.424 × 10<sup>-19</sup> J",
+    "2.424 × 10<sup>-18</sup> J",
+    "24.24 × 10<sup>-19</sup> J",
+    "24.24 × 10<sup>-18</sup> J"
+   ],
+   "answer": 0,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mi>h</mi><mo>×</mo><mfrac><mi>c</mi><mi>λ</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">E = h \\times \\frac{c}{\\lambda}</annotation></semantics></math> [<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>820</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>9</mn></mrow></msup><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">\\lambda = 820 \\times 10^{- 9}m</annotation></semantics></math>]</p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mn>6.626</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup><mo>×</mo><mfrac><mrow><mn>3</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><mrow><mn>820</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>9</mn></mrow></msup></mrow></mfrac><mo>=</mo><mn>2.424</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>19</mn></mrow></msup><mi>J</mi></mrow><annotation encoding=\"application/x-tex\">E = 6.626 \\times 10^{- 34} \\times \\frac{3 \\times 10^{8}}{820 \\times 10^{- 9}} = 2.424 \\times 10^{- 19}J</annotation></semantics></math></p>"
+  },
+  {
+   "num": 42,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "পরমাণুর ২য় কক্ষপথের একটি ইলেকট্রনের জন্য কৌণিক ভরবেগের মান নির্ণয়ের সমীকরণ –",
+   "ref": "[দি.বো-২৫, ব.বো-১৭]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>h</mi></mrow><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{2h}{\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mi>π</mi><mrow><mn>2</mn><mi>h</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{\\pi}{2h}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mi>h</mi><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{h}{\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mn>4</mn><mi>h</mi></mrow><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{4h}{\\pi}</annotation></semantics></math>"
+   ],
+   "answer": 2,
+   "solve": "<p>কৌণিক ভরবেগ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{nh}{2\\pi}</annotation></semantics></math>।</p><p>এখানে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n = 2</annotation></semantics></math>. অতএব কৌণিক ভরবেগ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mfrac><mi>h</mi><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{2h}{2\\pi} = \\frac{h}{\\pi}</annotation></semantics></math></p>"
+  },
+  {
+   "num": 43,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "পরমাণুর তৃতীয় কক্ষপথের একটি ইলেকট্রনের কৌণিক ভরবেগের মান নির্ণয়ের জন্য সমীকরণ কোনটি?",
+   "ref": "[রা.বো.’২৩; সি.বো.’২৩]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mi>h</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{h}{2\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mi>h</mi><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{h}{\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{3h}{2\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mn>3</mn><mi>h</mi></mrow><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{3h}{\\pi}</annotation></semantics></math>"
+   ],
+   "answer": 2,
+   "solve": "<p>৪২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 44,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোরনের শেষ ইলেকট্রনের কৌণিক ভরবেগ কত?",
+   "ref": "[ঢা.বো-২১]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mrow><mn>2</mn><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><annotation encoding=\"application/x-tex\">\\frac{2h}{2\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mrow><mn>2</mn><mi>h</mi></mrow><mi>π</mi></mfrac><annotation encoding=\"application/x-tex\">\\frac{2h}{\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mi>n</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><annotation encoding=\"application/x-tex\">\\frac{n}{2\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mi>h</mi><mi>π</mi></mfrac><annotation encoding=\"application/x-tex\">\\frac{h}{\\pi}</annotation></semantics></math>"
+   ],
+   "answer": 3,
+   "solve": "<p>B (5) = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>1</sup>,</p><p>এখানে শেষ শক্তিস্তর <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n = 2</annotation></semantics></math>। কৌণিক ভরবেগ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{nh}{2\\pi}</annotation></semantics></math>।</p><p>এখানে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n = 2</annotation></semantics></math>. অতএব কৌণিক ভরবেগ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mfrac><mi>h</mi><mi>π</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{2h}{2\\pi} = \\frac{h}{\\pi}</annotation></semantics></math></p>"
+  },
+  {
+   "num": 45,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোরনের শেষ ইলেকট্রনের কৌণি… [ছবির এই অংশ ছেঁড়া]",
+   "ref": "[ব.বো.’২২]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mi>h</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><annotation encoding=\"application/x-tex\">\\frac{h}{2\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mrow><mn>2</mn><mi>h</mi></mrow><mi>π</mi></mfrac><annotation encoding=\"application/x-tex\">\\frac{2h}{\\pi}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mfrac><mi>m</mi><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><annotation encoding=\"application/x-tex\">\\frac{m}{2\\pi}</annotation></semantics></math>",
+    "[অপশন ছেঁড়া/অস্পষ্ট]"
+   ],
+   "answer": 3,
+   "solve": "<p>৪২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 46,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "প্ল্যাংক ধ্রুবকের মান কত?",
+   "ref": "[কু.বো-২৬; কু.বো.’২২]",
+   "options": [
+    "6.23 × 10<sup>23</sup> J.S",
+    "6.23 × 10<sup>-23</sup> J.S",
+    "6.624 × 10<sup>34</sup> J.S",
+    "6.624 × 10<sup>-34</sup> J.S"
+   ],
+   "answer": 3,
+   "solve": ""
+  },
+  {
+   "num": 47,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "স্বাভাবিক অবস্থায় হাইড্রোজেন পরমাণুর আবর্তনশীল ইলেকট্রনের কৌণিক ভরবেগ কত?",
+   "ref": "[ব.বো.’২২]",
+   "options": [
+    "1.05 × 10<sup>-34</sup> JS",
+    "2.11 × 10<sup>-34</sup> JS",
+    "3.16 × 10<sup>-34</sup> JS",
+    "4.22 × 10<sup>-34</sup> JS"
+   ],
+   "answer": 0,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>1</mn><mo>×</mo><mn>6.626</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup></mrow><mrow><mn>2</mn><mo>×</mo><mn>3.141</mn></mrow></mfrac><mo>=</mo><mn>1.05</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup><mi>J</mi><mi>S</mi></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{nh}{2\\pi} = \\frac{1 \\times 6.626 \\times 10^{- 34}}{2 \\times 3.141} = 1.05 \\times 10^{- 34}JS</annotation></semantics></math></p>"
+  },
+  {
+   "num": 48,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "পটাশিয়াম এর সর্বশেষ ইলেকট্রনটির কৌণিক ভরবেগ কত?",
+   "ref": "[রা.বো.-২৬]",
+   "options": [
+    "3.42 × 10<sup>-32</sup> JS",
+    "4.22 × 10<sup>-34</sup> JS",
+    "3.64 × 10<sup>-27</sup> JS",
+    "4.22 × 10<sup>-28</sup> JS"
+   ],
+   "answer": 1,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>=</mo><mfrac><mrow><mn>4</mn><mo>×</mo><mn>6.6226</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup></mrow><mrow><mn>2</mn><mo>×</mo><mn>3.14</mn></mrow></mfrac><mo>=</mo><mn>4.22</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup><mi>J</mi><mi>S</mi></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{nh}{2\\pi} = \\frac{4 \\times 6.6226 \\times 10^{- 34}}{2 \\times 3.14} = 4.22 \\times 10^{- 34}JS</annotation></semantics></math></p>"
+  },
+  {
+   "num": 49,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "H পরমাণুর ৪র্থ কক্ষপথের ব্যাসার্ধ 7.5 × 10<sup>-10</sup> m হলে, ঐ কক্ষে ইলেকট্রনটির গতিবেগ কত?",
+   "ref": "[কু.বো.’২২]",
+   "options": [
+    "4.5982 × 10<sup>5</sup> ms<sup>-1</sup>",
+    "5.9482 × 10<sup>5</sup> ms<sup>-1</sup>",
+    "6.1805 × 10<sup>5</sup> ms<sup>-1</sup>",
+    "7.4805 × 10<sup>5</sup> ms<sup>-1</sup>"
+   ],
+   "answer": 2,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mi>v</mi><mi>r</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi></mrow></mfrac><mo>⇒</mo><mi>v</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>h</mi></mrow><mrow><mn>2</mn><mi>π</mi><mi>m</mi><mi>r</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">mvr = \\frac{nh}{2\\pi} \\Rightarrow v = \\frac{nh}{2\\pi mr}</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>⇒</mo><mi>v</mi><mo>=</mo><mfrac><mrow><mn>4</mn><mo>×</mo><mn>6.626</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>34</mn></mrow></msup></mrow><mrow><mn>2</mn><mo>×</mo><mn>3.141</mn><mo>×</mo><mn>9.1</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>31</mn></mrow></msup><mo>×</mo><mn>7.5</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>10</mn></mrow></msup></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\Rightarrow v = \\frac{4 \\times 6.626 \\times 10^{- 34}}{2 \\times 3.141 \\times 9.1 \\times 10^{- 31} \\times 7.5 \\times 10^{- 10}}</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∴</mo><mi>v</mi><mo>=</mo><mn>6.1805</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mi>m</mi><msup><mi>s</mi><mrow><mo>−</mo><mn>1</mn></mrow></msup></mrow><annotation encoding=\"application/x-tex\">\\therefore v = 6.1805 \\times 10^{5}ms^{- 1}</annotation></semantics></math></p>"
+  },
+  {
+   "num": 50,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোর পরমাণু মডেল ব্যাখ্যা করতে পারে–<br>নিচের কোনটি সঠিক?",
+   "ref": "[কু.বো-২১]",
+   "options": [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 51,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "বোর পরমাণু মডেল ব্যাখ্যা করতে পারে–<br>নিচের কোনটি সঠিক?",
+   "ref": "[রা.বো.-২৫]",
+   "options": [
+    "ii",
+    "ii ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 52,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "H- পরমাণুর নিউক্লিয়াস হতে তৃতীয় অরবিটের দূরত্ব কত?",
+   "ref": "[কু.বো.-২৫]",
+   "options": [
+    "5.292 × 10<sup>-9</sup> cm",
+    "1.587 × 10<sup>-8</sup> cm",
+    "4.763 × 10<sup>-8</sup> cm",
+    "4.763 × 10<sup>-7</sup> cm"
+   ],
+   "answer": 2,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>r</mi><mi>n</mi></msub><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup><mo>×</mo><msub><mi>a</mi><mn>0</mn></msub><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>×</mo><mn>0.529</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>8</mn></mrow></msup><mi>c</mi><mi>m</mi><mo>=</mo><mn>4.763</mn><mo>×</mo><msup><mn>10</mn><mrow><mo>−</mo><mn>8</mn></mrow></msup><mi>c</mi><mi>m</mi></mrow><annotation encoding=\"application/x-tex\">r_{n} = n^{2} \\times a_{0} = 3^{2} \\times 0.529 \\times 10^{- 8}cm = 4.763 \\times 10^{- 8}cm</annotation></semantics></math></p>"
+  },
+  {
+   "num": 53,
+   "topic": "বোর পরমাণু মডেল",
+   "q": "কোন সমীকরণটি সঠিক নয়?",
+   "ref": "[কু.বো-২৫]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mi>h</mi><mi>ν</mi></mrow><annotation encoding=\"application/x-tex\">E = h\\nu</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">E = mc^{2}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>λ</mi><mo>=</mo><mfrac><mi>h</mi><mrow><mi>m</mi><mi>v</mi></mrow></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lambda = \\frac{h}{mv}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>λ</mi><mo>=</mo><mfrac><mn>1</mn><mi>v</mi></mfrac></mrow><annotation encoding=\"application/x-tex\">\\lambda = \\frac{1}{v}</annotation></semantics></math>"
+   ],
+   "answer": 3,
+   "solve": ""
+  },
+  {
+   "num": 54,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোনটি আকৃতি প্রকাশ করে?",
+   "ref": "[ঢা.বো-২১]",
+   "options": [
+    "প্রধান কোয়ান্টাম সংখ্যা",
+    "চৌম্বক কোয়ান্টাম সংখ্যা",
+    "সহকারী কোয়ান্টাম সংখ্যা",
+    "ঘূর্ণন কোয়ান্টাম সংখ্যা"
+   ],
+   "answer": 2,
+   "solve": "<p>প্রধান কোয়ান্টাম সংখ্যা শক্তিস্তরের আকার প্রকাশ করে। সহকারী কোয়ান্টাম সংখ্যা দ্বারা শক্তিস্তরের আকৃতি বোঝায়। চৌম্বক কোয়ান্টাম সংখ্যা দ্বারা উপশক্তিস্তরের অরবিটাল সংখ্যা হিসাব করা যায়। স্পিন কোয়ান্টাম সংখ্যা নিজ অক্ষের উপর ইলেকট্রনের ঘূর্ণনের দিক নির্দেশ করে।</p>"
+  },
+  {
+   "num": 55,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোয়ান্টাম সংখ্যা বাড়লে কী ঘটে?",
+   "ref": "[ম.বো.’২১]",
+   "options": [
+    "পরমাণুর আকার কমে",
+    "পরমাণুর ব্যাসার্ধ কমে",
+    "পরমাণুর শক্তি বাড়ে",
+    "কেন্দ্রমুখী বল কমে"
+   ],
+   "answer": 3,
+   "solve": ""
+  },
+  {
+   "num": 56,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "সহকারী কোয়ান্টাম সংখ্যা দ্বারা কী পাওয়া যায়?",
+   "ref": "[সি.বো-২৫]",
+   "options": [
+    "প্রধান শক্তিস্তর",
+    "উপ- শক্তিস্তর",
+    "অরবিট",
+    "ইলেকট্রনের ঘূর্ণনের দিক"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 57,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "পরমাণুতে অরবিটাল সম্পর্কে ধারণা দেয় কোন কোয়ান্টাম সংখ্যা?",
+   "ref": "[ব.বো.-২১]",
+   "options": [
+    "প্রধান কোয়ান্টাম সংখ্যা",
+    "সহকারী কোয়ান্টাম সংখ্যা",
+    "চৌম্বক কোয়ান্টাম সংখ্যা",
+    "স্পিন কোয়ান্টাম সংখ্যা"
+   ],
+   "answer": 2,
+   "solve": "<p>৫৪ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 58,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "চৌম্বক কোয়ান্টাম সংখ্যা দ্বারা কী পাওয়া যায়?",
+   "ref": "[য.বো.’২২]",
+   "options": [
+    "প্রধান শক্তিস্তর",
+    "উপ শক্তিস্তর",
+    "অরবিটাল",
+    "ইলেকট্রনের ঘূর্ণনের দিক"
+   ],
+   "answer": 2,
+   "solve": "<p>৫৪ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 59,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "পরমাণুতে অরবিটালের ধারণা নিচের কোনটি থেকে পাওয়া যায়?",
+   "ref": "[ঢা.বো.-২১]",
+   "options": [
+    "আউফবাউ নীতি",
+    "কোয়ান্টাম বলবিদ্যা",
+    "বোর পরমাণু মডেল",
+    "রাদারফোর্ড পরমাণু মডেল"
+   ],
+   "answer": 1,
+   "solve": "<p>৫৪ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 60,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "পরমাণুতে অরবিটালের ধারণা কোন উৎস থেকে?",
+   "ref": "[সি.বো.’২২; ঢা.বো.’২১]",
+   "options": [
+    "বোর মডেল",
+    "রাদারফোর্ড মডেল",
+    "কোয়ান্টাম তত্ত্ব",
+    "আউফবাউ নীতি"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 61,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোন অরবিটালটি সম্ভব?",
+   "ref": "[ঢা.বো.-১৭]",
+   "options": [
+    "3f",
+    "3d",
+    "2d",
+    "1p"
+   ],
+   "answer": 1,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 0</annotation></semantics></math> হলে s, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 1</annotation></semantics></math> হলে p, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> হলে d, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> হলে f.</p><p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n = 2</annotation></semantics></math> হলে, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 0,1</annotation></semantics></math>; 2s, 2p সম্ভব। সুতরাং 2d অসম্ভব।</p><p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3</annotation></semantics></math> হলে, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 0,1,2</annotation></semantics></math>; 3s, 3p, 3d সম্ভব। সুতরাং 3f অসম্ভব।</p><p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n = 1</annotation></semantics></math> হলে, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 0</annotation></semantics></math>; 1s সম্ভব। সুতরাং 1p অসম্ভব।</p>"
+  },
+  {
+   "num": 62,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোন অরবিটালটি সম্ভব?",
+   "ref": "[ঢা.বো.-২১]",
+   "options": [
+    "5s",
+    "3f",
+    "2d",
+    "1p"
+   ],
+   "answer": 0,
+   "solve": "<p>৬১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 63,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "নিচের কোন অরবিটালটি সম্ভব?",
+   "ref": "[দি.বো.-২১]",
+   "options": [
+    "1p",
+    "4s",
+    "3f",
+    "2d"
+   ],
+   "answer": 1,
+   "solve": "<p>৬১ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 64,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "নিচের কোন অরবিটালটি সম্ভব?",
+   "ref": "[সা.বো.-২১]",
+   "options": [
+    "1p",
+    "2d",
+    "3d",
+    "3f"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 65,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "p-উপশক্তি স্তরে অরবিটাল কয়টি?",
+   "ref": "[চ.বো-১৫]",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math> বা m এর মান 0 সহ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>+</mo><mi>𝓁</mi></mrow><annotation encoding=\"application/x-tex\">+ \\mathcal{l}</annotation></semantics></math> থেকে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>−</mo><mi>𝓁</mi></mrow><annotation encoding=\"application/x-tex\">- \\mathcal{l}</annotation></semantics></math></p><table>\n<colgroup>\n<col style=\"width: 16%\"/>\n<col style=\"width: 12%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 28%\"/>\n<col style=\"width: 28%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>উপস্তর</strong></th>\n<th><strong>ℓ এর মান</strong></th>\n<th><strong>m এর মান</strong></th>\n<th><strong>উপশক্তিস্তরে অরবিটাল সংখ্যা</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math></th>\n<th><strong>উপশক্তিস্তরে সর্বাধিক e সংখ্যা</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>s</td>\n<td>0</td>\n<td>0</td>\n<td>1</td>\n<td>1 × 2 = 2</td>\n</tr>\n<tr class=\"even\">\n<td>p</td>\n<td>1</td>\n<td>–1, 0, +1</td>\n<td>3</td>\n<td>3 × 2 = 6</td>\n</tr>\n<tr class=\"odd\">\n<td>d</td>\n<td>2</td>\n<td>–2, –1, 0, +1, +2</td>\n<td>5</td>\n<td>5 × 2 = 10</td>\n</tr>\n<tr class=\"even\">\n<td>f</td>\n<td>3</td>\n<td>–3, –2, –1, 0, +1, +2, +3</td>\n<td>7</td>\n<td>7 × 2 = 14</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 66,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "‘f’ উপশক্তিস্তরে কয়টি অরবিটাল থাকে?",
+   "ref": "[কু.বো-১৫]",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 3,
+   "solve": "<p>৬৫ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 67,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "‘f’ অরবিটালের জন্য <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>𝓁</mi><annotation encoding=\"application/x-tex\">\\mathcal{l}</annotation></semantics></math> <strong>এর মান কত?</strong>",
+   "ref": "[ঢা.বো.’২২]",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 1,
+   "solve": "<p>৬৫ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 68,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "সহকারী কোয়ান্টাম সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>𝓁</mi><annotation encoding=\"application/x-tex\">\\mathcal{l}</annotation></semantics></math> <strong>এর মান 2 হলে সর্বোচ্চ ইলেকট্রন ধারণ ক্ষমতা কত হবে?</strong>",
+   "ref": "[দি.বো-১৫]",
+   "options": [
+    "2",
+    "6",
+    "10",
+    "14"
+   ],
+   "answer": 2,
+   "solve": "<p>ইলেকট্রন ধারণ ক্ষমতা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>10</mn></mrow><annotation encoding=\"application/x-tex\">= 2\\left( 2\\mathcal{l} + 1 \\right) = 2(2 \\times 2 + 1) = 10</annotation></semantics></math></p>"
+  },
+  {
+   "num": 69,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "Fe এর ইলেকট্রন বিন্যাসে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3</annotation></semantics></math><strong>,</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> <strong>এর জন্য কয়টি অরবিটাল সম্ভব?</strong>",
+   "ref": "[কু.বো-১৫]",
+   "options": [
+    "2",
+    "3",
+    "5",
+    "10"
+   ],
+   "answer": 2,
+   "solve": "<p>অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">= \\left( 2\\mathcal{l} + 1 \\right) = (2 \\times 2 + 1) = 5</annotation></semantics></math></p>"
+  },
+  {
+   "num": 70,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "সহকারী কোয়ান্টাম সংখ্যার মান যখন 2 তখন <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>m</mi><annotation encoding=\"application/x-tex\">m</annotation></semantics></math> <strong>এর মান কতটি?</strong>",
+   "ref": "[চ.বো-১৭]",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 3,
+   "solve": "<table>\n<colgroup>\n<col style=\"width: 21%\"/>\n<col style=\"width: 47%\"/>\n<col style=\"width: 30%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>ℓ এর মান</strong></th>\n<th><strong>m এর মান</strong></th>\n<th><strong>অরবিটাল সংখ্যা</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>2</td>\n<td>–2, –1, 0, +1, +2</td>\n<td>5</td>\n</tr>\n<tr class=\"even\">\n<td>2</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">\\left( 2\\mathcal{l} + 1 \\right) = (2 \\times 2 + 1)</annotation></semantics></math></td>\n<td>5</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 71,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> <strong>এবং</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3</annotation></semantics></math> <strong>হলে, এটি কোন অরবিটাল নির্দেশ করে?</strong>",
+   "ref": "[য.বো-১৯]",
+   "options": [
+    "2d",
+    "3p",
+    "3d",
+    "3f"
+   ],
+   "answer": 2,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> হলে d অরবিটাল। <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3</annotation></semantics></math> এবং <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> হলে 3d অরবিটাল নির্দেশ করে।</p>"
+  },
+  {
+   "num": 72,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোয়ান্টাম সংখ্যার মান <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">n = 4</annotation></semantics></math> <strong>এবং</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> <strong>হলে অরবিটালটি–</strong>",
+   "ref": "[য.বো.’২২]",
+   "options": [
+    "4s",
+    "4p",
+    "4d",
+    "4f"
+   ],
+   "answer": 3,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> হলে f অরবিটাল। <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">n = 4</annotation></semantics></math> এবং <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> হলে 4f অরবিটাল নির্দেশ করে।</p>"
+  },
+  {
+   "num": 73,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোয়ান্টাম সংখ্যার মান <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">n = 4</annotation></semantics></math> <strong>এবং</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> <strong>হলে অরবিটালটি হবে–</strong>",
+   "ref": "[রা.বো.’২২]",
+   "options": [
+    "4s",
+    "4p",
+    "4d",
+    "4f"
+   ],
+   "answer": 3,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> হলে f অরবিটাল। <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">n = 4</annotation></semantics></math> এবং <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 3</annotation></semantics></math> হলে 4f অরবিটাল নির্দেশ করে।</p>"
+  },
+  {
+   "num": 74,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> <strong>হলে উপস্তর কোনটি?</strong>",
+   "ref": "[ব.বো.-২১]",
+   "options": [
+    "s-উপস্তর",
+    "p-উপস্তর",
+    "d-উপস্তর",
+    "f-উপস্তর"
+   ],
+   "answer": 2,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> হলে d অরবিটাল।</p>"
+  },
+  {
+   "num": 75,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "3d অরবিটালের জন্য সহকারী কোয়ান্টাম সংখ্যার মান কত?",
+   "ref": "[দি.বো.’২৩]",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 2,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math> হলে d অরবিটাল।</p>"
+  },
+  {
+   "num": 76,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "4p অরবিটালের জন্য সহকারী কোয়ান্টাম সংখ্যা …",
+   "ref": "[ছবির এই অংশ ছেঁড়া]",
+   "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 1</annotation></semantics></math> হলে p অরবিটাল।</p>"
+  },
+  {
+   "num": 77,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "একটি অরবিটালে সর্বাধিক কয়টি ইলেকট্রন থাকে?",
+   "ref": "[সি.বো-২১]",
+   "options": [
+    "2",
+    "6",
+    "10",
+    "14"
+   ],
+   "answer": 0,
+   "solve": "<p>একটি অরবিটালে সর্বাধিক 2 টি ইলেকট্রন থাকে এবং তাদের স্পিন হবে পরস্পরের বিপরীত।</p>"
+  },
+  {
+   "num": 78,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">n = 4</annotation></semantics></math> <strong>এর ক্ষেত্রে</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>m</mi><mo>=</mo><mo>−</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">m = - 1</annotation></semantics></math> <strong>মান বিশিষ্ট ইলেকট্রনের সংখ্যা কয়টি?</strong>",
+   "ref": "[দি.বো-২৫]",
+   "options": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 79,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোনো শক্তিস্তরে অরবিটাল সংখ্যা নির্ণয়ের সূত্র—",
+   "ref": "[চ.বো-২১]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2(2n + 1)</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>n</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">2n + 1</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">2n^{2}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding=\"application/x-tex\">n^{2}</annotation></semantics></math>"
+   ],
+   "answer": 3,
+   "solve": "<p>শক্তিস্তরে অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">= n^{2}</annotation></semantics></math></p><p>শক্তিস্তরে ইলেকট্রন সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">= 2n^{2}</annotation></semantics></math></p>"
+  },
+  {
+   "num": 80,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "উপশক্তি স্তরের ইলেকট্রন ধারণ ক্ষমতা নির্ণয়ের সূত্র কোনটি?",
+   "ref": "[রা.বো-১৭, কু.বো-১৫, ব.বো-১৫-১৬, কু.বো-২৩, চ.বো-২২, য.বো-২৩, ব.বো-২৩, চ.বো-২৫]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">2n^{2}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2\\left( \\mathcal{l} + 1 \\right)</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math>"
+   ],
+   "answer": 3,
+   "solve": "<p>উপস্তরে অরবিটাল সংখ্যার সূত্র <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math> এবং উপশক্তি স্তরের ইলেকট্রন ধারণ ক্ষমতা নির্ণয়ের সূত্র <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math></p>"
+  },
+  {
+   "num": 81,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "উপশক্তিস্তরের অরবিটাল সংখ্যা নির্ণয়ের সমীকরণ কোনটি?",
+   "ref": "[কু.বো-২৫]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">2n^{2}</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding=\"application/x-tex\">n^{2}</annotation></semantics></math>"
+   ],
+   "answer": 0,
+   "solve": "<p>৮০ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 82,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "3d অরবিটালের জন্য <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mi>m</mi><annotation encoding=\"application/x-tex\">m</annotation></semantics></math> <strong>এর মান কোন সেট হবে?</strong>",
+   "ref": "[দি.বো-১৬]",
+   "options": [
+    "0",
+    "–1, 0, +1",
+    "–2, –1, 0, +1, +2",
+    "–3, –2, –1, 0, +1, +2, +3"
+   ],
+   "answer": 2,
+   "solve": "<table style=\"width:100%;\">\n<colgroup>\n<col style=\"width: 21%\"/>\n<col style=\"width: 29%\"/>\n<col style=\"width: 48%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>উপস্তর</strong></th>\n<th><strong>ℓ এর মান</strong></th>\n<th><strong>m এর মান</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>d</td>\n<td>2</td>\n<td>–2, –1, 0, +1, +2</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 83,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "d-উপস্তরে অরবিটাল কয়টি?",
+   "ref": "[ব.বো.-২১]",
+   "options": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 2,
+   "solve": "<p>d-উপস্তরে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 2</annotation></semantics></math>, অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mo>×</mo><mn>2</mn><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">(2 \\times 2 + 1) = 5</annotation></semantics></math></p>"
+  },
+  {
+   "num": 84,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "সর্বহিস্তরের d-অরবিটালের জন্য প্রযোজ্য কোনটি?",
+   "ref": "[সি.বো-২১]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>1</mn><mo>,</mo><mi>𝓁</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n = 1,\\mathcal{l} = 0</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>2</mn><mo>,</mo><mi>𝓁</mi><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">n = 2,\\mathcal{l} = 1</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn><mo>,</mo><mi>𝓁</mi><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">n = 3,\\mathcal{l} = 2</annotation></semantics></math>",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn><mo>,</mo><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 4,\\mathcal{l} = 3</annotation></semantics></math>"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 85,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "[প্রশ্নের শুরুর অংশ ছবিতে কাটা পড়েছে] … সংখ্যা কত?",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "3",
+    "6",
+    "8",
+    "9"
+   ],
+   "answer": 0,
+   "solve": "<table>\n<colgroup>\n<col style=\"width: 14%\"/>\n<col style=\"width: 26%\"/>\n<col style=\"width: 28%\"/>\n<col style=\"width: 30%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>n</strong></th>\n<th><strong>ℓ</strong></th>\n<th><strong>উপস্তর</strong></th>\n<th><strong>উপস্তরের সংখ্যা</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>n = 1</td>\n<td>ℓ = 0</td>\n<td>1s</td>\n<td>1 টি</td>\n</tr>\n<tr class=\"even\">\n<td>n = 2</td>\n<td>ℓ = 0, 1</td>\n<td>2s, 2p</td>\n<td>2 টি</td>\n</tr>\n<tr class=\"odd\">\n<td>n = 3</td>\n<td>ℓ = 0, 1, 2</td>\n<td>3s, 3p, 3d</td>\n<td>3 টি</td>\n</tr>\n<tr class=\"even\">\n<td>n = 4</td>\n<td>ℓ = 0, 1, 2, 3</td>\n<td>4s, 4p, 4d, 4f</td>\n<td>4 টি</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 86,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোন পরমাণুর চতুর্থ শক্তিস্তরের কতটি উপশক্তিস্তর থাকে?",
+   "ref": "[ঢা.বো.’২২]",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "answer": 2,
+   "solve": "<table>\n<colgroup>\n<col style=\"width: 17%\"/>\n<col style=\"width: 34%\"/>\n<col style=\"width: 34%\"/>\n<col style=\"width: 13%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>n = 4</th>\n<th>ℓ = 0, 1, 2, 3</th>\n<th>4s, 4p, 4d, 4f</th>\n<th>4 টি</th>\n</tr>\n</thead>\n<tbody>\n</tbody>\n</table><p><strong>উদ্দীপকের আলোকে ৮৭ ও ৮৮ নং প্রশ্নের উত্তর দাও :</strong></p><table>\n<colgroup>\n<col style=\"width: 70%\"/>\n<col style=\"width: 14%\"/>\n<col style=\"width: 14%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>গ্রুপ → / পর্যায় ↓</strong></th>\n<th><strong>1</strong></th>\n<th><strong>2</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>৩য়</td>\n<td>X</td>\n<td>Y</td>\n</tr>\n<tr class=\"even\">\n<td>৪র্থ</td>\n<td>P</td>\n<td>Q</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 87,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "Q মৌলের সর্বশেষ অরবিটালের চৌম্বকীয় কোয়ান্টাম সংখ্যার মান কত?",
+   "ref": "[ঢা.বো-১৬]",
+   "options": [
+    "–1",
+    "0",
+    "+1",
+    "+2"
+   ],
+   "answer": 1,
+   "solve": "<p>Ca (20) – 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 4s<sup>2</sup></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>4</mn><mo>,</mo><mi>𝓁</mi><mo>=</mo><mn>0</mn><mo>,</mo><mi>m</mi><mo>=</mo><mn>0</mn></mrow><annotation encoding=\"application/x-tex\">n = 4,\\mathcal{l} = 0,m = 0</annotation></semantics></math></p>"
+  },
+  {
+   "num": 88,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "উদ্দীপকের–<br>নিচের কোনটি সঠিক?",
+   "ref": "[ঢা.বো-১৬]",
+   "options": [
+    "i ও ii",
+    "ii ও iii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 0,
+   "solve": "<p>Y = Mg যা শিখা পরীক্ষায় বর্ণ দেয় না। Q = Ca মৌল শনাক্তকরণে অ্যামোনিয়াম অক্সালেট ব্যবহৃত হয়। X = Na, Y = Mg, Na এর হাইড্রোক্সাইড (NaOH) Y এর হাইড্রোক্সাইড Mg(OH)<sub>2</sub> অপেক্ষা তীব্র ক্ষার।</p>"
+  },
+  {
+   "num": 89,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "৬ষ্ঠ প্রধান শক্তিস্তরে সর্বোচ্চ কতটি ইলেকট্রন থাকতে পারে?",
+   "ref": "[রা.বো-১৬]",
+   "options": [
+    "18",
+    "32",
+    "50",
+    "72"
+   ],
+   "answer": 3,
+   "solve": "<p>শক্তিস্তরে সর্বোচ্চ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">2n^{2}</annotation></semantics></math> টি ইলেকট্রন থাকতে পারে।</p><table>\n<colgroup>\n<col style=\"width: 22%\"/>\n<col style=\"width: 38%\"/>\n<col style=\"width: 39%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>শক্তিস্তর (n)</strong></th>\n<th><strong>শক্তিস্তরে অরবিটাল সংখ্যা</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><msup><mi>n</mi><mn>2</mn></msup><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( n^{2} \\right)</annotation></semantics></math></th>\n<th><strong>শক্তিস্তরে ইলেকট্রন সংখ্যা</strong> <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( 2n^{2} \\right)</annotation></semantics></math></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>১ম</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">1^{2} = 1</annotation></semantics></math></td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>1</mn><mn>2</mn></msup><mo>=</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">2 \\times 1^{2} = 2</annotation></semantics></math></td>\n</tr>\n<tr class=\"even\">\n<td>২য়</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">2^{2} = 4</annotation></semantics></math></td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>2</mn><mn>2</mn></msup><mo>=</mo><mn>8</mn></mrow><annotation encoding=\"application/x-tex\">2 \\times 2^{2} = 8</annotation></semantics></math></td>\n</tr>\n<tr class=\"odd\">\n<td>৩য়</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">3^{2} = 9</annotation></semantics></math></td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>18</mn></mrow><annotation encoding=\"application/x-tex\">2 \\times 3^{2} = 18</annotation></semantics></math></td>\n</tr>\n<tr class=\"even\">\n<td>৪র্থ</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding=\"application/x-tex\">4^{2} = 16</annotation></semantics></math></td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>32</mn></mrow><annotation encoding=\"application/x-tex\">2 \\times 4^{2} = 32</annotation></semantics></math></td>\n</tr>\n<tr class=\"odd\">\n<td>৫ম</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding=\"application/x-tex\">5^{2} = 25</annotation></semantics></math></td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>50</mn></mrow><annotation encoding=\"application/x-tex\">2 \\times 5^{2} = 50</annotation></semantics></math></td>\n</tr>\n<tr class=\"even\">\n<td>৬ষ্ঠ</td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>36</mn></mrow><annotation encoding=\"application/x-tex\">6^{2} = 36</annotation></semantics></math></td>\n<td><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mo>×</mo><msup><mn>6</mn><mn>2</mn></msup><mo>=</mo><mn>72</mn></mrow><annotation encoding=\"application/x-tex\">2 \\times 6^{2} = 72</annotation></semantics></math></td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 90,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "পরমাণুর তৃতীয় শক্তিস্তরে মোট অরবিটাল সংখ্যা কত?",
+   "ref": "[সি.বো-১৭]",
+   "options": [
+    "3",
+    "4",
+    "8",
+    "9"
+   ],
+   "answer": 3,
+   "solve": "<p>শক্তিস্তরে মোট অরবিটাল সংখ্যার সূত্র <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding=\"application/x-tex\">n^{2}</annotation></semantics></math> এবং শক্তিস্তরে মোট ইলেকট্রন সংখ্যার সূত্র <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">2n^{2}</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>∴</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">\\therefore n^{2} = 3^{2} = 9</annotation></semantics></math></p>"
+  },
+  {
+   "num": 91,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "পঞ্চম শক্তিস্তরে মোট অরবিটাল কতটি?",
+   "ref": "[চ.বো-১৬]",
+   "options": [
+    "5 টি",
+    "9 টি",
+    "16 টি",
+    "25 টি"
+   ],
+   "answer": 3,
+   "solve": "<p>শক্তিস্তরে অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mn>5</mn><mn>2</mn></msup><mo>=</mo><mn>25</mn></mrow><annotation encoding=\"application/x-tex\">= n^{2} = 5^{2} = 25</annotation></semantics></math></p>"
+  },
+  {
+   "num": 92,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "পরমাণুর ৩য় শক্তিস্তরের জন্য ‘m’ এর মান কতটি?",
+   "ref": "[সি.বো.’২৩]",
+   "options": [
+    "3",
+    "4",
+    "6",
+    "9"
+   ],
+   "answer": 3,
+   "solve": "<p>শক্তিস্তরে অরবিটাল সংখ্যা বা ‘m’ এর মান <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mn>3</mn><mn>2</mn></msup><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">= n^{2} = 3^{2} = 9</annotation></semantics></math></p>"
+  },
+  {
+   "num": 93,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "৪র্থ শক্তিস্তরে মোট অরবিটাল সংখ্যা কয়টি?",
+   "ref": "[চ.বো.’২৩]",
+   "options": [
+    "4",
+    "9",
+    "16",
+    "32"
+   ],
+   "answer": 2,
+   "solve": "<p>শক্তিস্তরে অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><msup><mi>n</mi><mn>2</mn></msup><mo>=</mo><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding=\"application/x-tex\">= n^{2} = 4^{2} = 16</annotation></semantics></math></p><p><strong>নিচের ছক থেকে ৯৪ এবং ৯৫ নং প্রশ্নের উত্তর দাও :</strong></p><table>\n<colgroup>\n<col style=\"width: 12%\"/>\n<col style=\"width: 41%\"/>\n<col style=\"width: 45%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>শেল</strong></th>\n<th><strong>প্রধান কোয়ান্টাম সংখ্যা</strong></th>\n<th><strong>সহকারী কোয়ান্টাম সংখ্যা</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>A</td>\n<td>3</td>\n<td>0, 1, 2</td>\n</tr>\n<tr class=\"even\">\n<td>B</td>\n<td>4</td>\n<td>0, 1, 2, 3</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 94,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "B-শেলে কতগুলো চৌম্বক কোয়ান্টাম সংখ্যা বিদ্যমান?",
+   "ref": "[রা.বো-১৬]",
+   "options": [
+    "2",
+    "8",
+    "16",
+    "18"
+   ],
+   "answer": 2,
+   "solve": "<p>শক্তিস্তরে সর্বোচ্চ <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><msup><mi>n</mi><mn>2</mn></msup><annotation encoding=\"application/x-tex\">n^{2}</annotation></semantics></math> টি অরবিটাল থাকতে পারে। বা চৌম্বক কোয়ান্টাম সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msup><mn>4</mn><mn>2</mn></msup><mo>=</mo><mn>16</mn></mrow><annotation encoding=\"application/x-tex\">4^{2} = 16</annotation></semantics></math>.</p>"
+  },
+  {
+   "num": 95,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "A-শেলে–<br>নিচের কোনটি সঠিক?",
+   "ref": "[রা.বো-১৬]",
+   "options": [
+    "i ও ii",
+    "ii ও iii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 1,
+   "solve": "<p>i. A এর ক্ষেত্রে <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3</annotation></semantics></math> হলে, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>𝓁</mi><mo>=</mo><mn>0</mn><mo>,</mo><mn>1</mn><mo>,</mo><mn>2</mn></mrow><annotation encoding=\"application/x-tex\">\\mathcal{l} = 0,1,2</annotation></semantics></math>; 3f এর ক্ষেত্রে, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn><mo>,</mo><mi>𝓁</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3,\\mathcal{l} = 3</annotation></semantics></math> যা সম্ভব নয়। সুতরাং 3f অসম্ভব।</p><ol start=\"2\" type=\"i\">\n<li><p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">n = 3</annotation></semantics></math> হলে, চৌম্বক কোয়ান্টাম সংখ্যা বা অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><mn>9</mn></mrow><annotation encoding=\"application/x-tex\">= 9</annotation></semantics></math>.</p></li>\n<li><p>3p তে চৌম্বক কোয়ান্টাম সংখ্যা বা অরবিটাল সংখ্যা <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo>=</mo><mn>3</mn></mrow><annotation encoding=\"application/x-tex\">= 3</annotation></semantics></math></p></li>\n</ol>"
+  },
+  {
+   "num": 96,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "p অরবিটালের জন্য–<br>নিচের কোনটি সঠিক?",
+   "ref": "[সকল বো-১৬, ঢা.বো-১৬, দি.বো.’২২, ম.বো.’২২]",
+   "options": [
+    "i ও ii",
+    "ii ও iii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 0,
+   "solve": "<table>\n<colgroup>\n<col style=\"width: 17%\"/>\n<col style=\"width: 23%\"/>\n<col style=\"width: 25%\"/>\n<col style=\"width: 33%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th><strong>উপস্তর</strong></th>\n<th><strong>ℓ এর মান</strong></th>\n<th><strong>m এর মান</strong></th>\n<th><strong>অরবিটাল সংখ্যা</strong></th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>p</td>\n<td>1</td>\n<td>–1, 0, +1</td>\n<td>3</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 97,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "p-উপশক্তি স্তরে–<br>নিচের কোনটি সঠিক?",
+   "ref": "[ম.বো.-২১]",
+   "options": [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 3,
+   "solve": "<p>৯৬ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 98,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "p অরবিটালের আকৃতি কোনটি?",
+   "ref": "[চ.বো-১৬, ম.বো.-২১]",
+   "options": [
+    "বৃত্তাকার",
+    "বর্তুলাকার",
+    "ডাম্বেল আকার",
+    "ডাবল ডাম্বেল আকার"
+   ],
+   "answer": 2,
+   "solve": "<p>s অরবিটাল বর্তুলাকার, p অরবিটাল ডাম্বেল আকার, d অরবিটাল ডাবল ডাম্বেল আকার।</p>"
+  },
+  {
+   "num": 99,
+   "topic": "কোয়ান্টাম সংখ্যা, অরবিট, অরবিটাল",
+   "q": "কোন অরবিটালের ইলেকট্রনের ঘনত্ব সর্বাধিক?",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "2p",
+    "1s",
+    "2s",
+    "3s"
+   ],
+   "answer": 1,
+   "solve": "<p>1s শক্তিস্তরের আকার ছোট। তাই 1s অরবিটালের ইলেকট্রনের ঘনত্ব সর্বাধিক।</p>"
+  },
+  {
+   "num": 100,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন নীতির ভিত্তিতে অরবিটালসমূহে ইলেকট্রন বিন্যস্ত হয়?",
+   "ref": "[ঢা.বো-১৬]",
+   "options": [
+    "হুন্ডের",
+    "আউফবাউ",
+    "পলির বর্জন",
+    "VSEPR"
+   ],
+   "answer": 1,
+   "solve": "<p>পরমাণুতে ইলেকট্রন অরবিটালের শক্তির উচ্চ ক্রম অনুসারে প্রবেশ করে। এটি আউফবাউ নীতি।</p>"
+  },
+  {
+   "num": 101,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "ভিন্ন ভিন্ন শক্তির উপশক্তিস্তরে ইলেকট্রন বিন্যাসের ক্ষেত্রে কোন নীতি অনুসরণ করে?",
+   "ref": "[ঢা.বো.’২৩]",
+   "options": [
+    "আউফবাউ নীতি",
+    "হুন্ডের নীতি",
+    "পাউলির বর্জন নীতি",
+    "হাইজেনবার্গের অনিশ্চয়তা নীতি"
+   ],
+   "answer": 0,
+   "solve": "<p>১০০ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 102,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোনটি আউফবাউ নীতির বিকল্প রূপ?",
+   "ref": "[ঢা.বো.’২৩]",
+   "options": [
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><msup><mi>n</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">2n^{2}</annotation></semantics></math> নিয়ম",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding=\"application/x-tex\">2\\mathcal{l} + 1</annotation></semantics></math> নিয়ম",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>n</mi><mo>+</mo><mi>𝓁</mi></mrow><annotation encoding=\"application/x-tex\">n + \\mathcal{l}</annotation></semantics></math> নিয়ম",
+    "<math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mn>2</mn><mi>𝓁</mi><mo>+</mo><mn>1</mn><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow></mrow><annotation encoding=\"application/x-tex\">2\\left( 2\\mathcal{l} + 1 \\right)</annotation></semantics></math> নিয়ম"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 103,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কপারের ১৯তম ইলেকট্রনটি কোন অরবিটালে প্রবেশ করে?",
+   "ref": "[চ.বো-১৯, ব.বো.-২১]",
+   "options": [
+    "3s",
+    "4s",
+    "3d",
+    "4p"
+   ],
+   "answer": 1,
+   "solve": "<p>আউফবাউ নীতি অনুযায়ী, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( n + \\mathcal{l} \\right)</annotation></semantics></math> এর মান যার কম, সে অরবিটালে ইলেকট্রন আগে প্রবেশ করে।</p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mi>s</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4s = \\left( n + \\mathcal{l} \\right) = 4 + 0 = 4</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi>d</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>3</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">3d = \\left( n + \\mathcal{l} \\right) = 3 + 2 = 5</annotation></semantics></math></p><p>বিভিন্ন অরবিটালের শক্তিক্রম নিম্নরূপ:</p><p>1s < 2s < 2p < 3s < 3p < 4s < 3d < 4p < 5s < 4d < 5p < 6s < 4f < 5d < 6p < 7s</p>"
+  },
+  {
+   "num": 104,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Cu এর ২৯ তম ইলেকট্রন কোন অরবিটালে প্রবেশ করে?",
+   "ref": "[কু.বো.’২৩]",
+   "options": [
+    "3s",
+    "4s",
+    "3d",
+    "4d"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 105,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোন অরবিটালের শক্তি সর্বাধিক?",
+   "ref": "[ব.বো-১৫]",
+   "options": [
+    "3p",
+    "2d",
+    "4s",
+    "3f"
+   ],
+   "answer": 3,
+   "solve": "<p>আউফবাউ নীতি অনুযায়ী, <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( n + \\mathcal{l} \\right)</annotation></semantics></math> এর মান যার বেশি তার শক্তি বেশি।</p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi>p</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>3</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">3p = \\left( n + \\mathcal{l} \\right) = 3 + 1 = 4</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>2</mn><mi>d</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>2</mn><mo>+</mo><mn>2</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">2d = \\left( n + \\mathcal{l} \\right) = 2 + 2 = 4</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mi>s</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">4s = \\left( n + \\mathcal{l} \\right) = 4 + 0 = 4</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>3</mn><mi>f</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>3</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">3f = \\left( n + \\mathcal{l} \\right) = 3 + 3 = 6</annotation></semantics></math></p>"
+  },
+  {
+   "num": 106,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "অরবিটালসমূহের সঠিক শক্তির ক্রম কোনটি?",
+   "ref": "[ব.বো.-২১]",
+   "options": [
+    "3s < 3d < 4p",
+    "3d < 3s < 4p",
+    "4p < 3s < 3d",
+    "3s < 4p < 3d"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 107,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "4f অরবিটালের <math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><annotation encoding=\"application/x-tex\">\\left( n + \\mathcal{l} \\right)</annotation></semantics></math> <strong>এর মান কত?</strong>",
+   "ref": "[রা.বো.-২১]",
+   "options": [
+    "4",
+    "6",
+    "7",
+    "11"
+   ],
+   "answer": 2,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mi>f</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">4f = \\left( n + \\mathcal{l} \\right) = 4 + 3 = 7</annotation></semantics></math></p>"
+  },
+  {
+   "num": 108,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "উচ্চ শক্তির অরবিটাল কোনটি?",
+   "ref": "[ঢা.বো-১৬]",
+   "options": [
+    "4f",
+    "5s",
+    "5p",
+    "6s"
+   ],
+   "answer": 0,
+   "solve": "<p><math display=\"inline\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>4</mn><mi>f</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>4</mn><mo>+</mo><mn>3</mn><mo>=</mo><mn>7</mn></mrow><annotation encoding=\"application/x-tex\">4f = \\left( n + \\mathcal{l} \\right) = 4 + 3 = 7</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mi>s</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>5</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>5</mn></mrow><annotation encoding=\"application/x-tex\">5s = \\left( n + \\mathcal{l} \\right) = 5 + 0 = 5</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>5</mn><mi>p</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>5</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">5p = \\left( n + \\mathcal{l} \\right) = 5 + 1 = 6</annotation></semantics></math></p><p><math display=\"block\" xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mn>6</mn><mi>s</mi><mo>=</mo><mrow><mo form=\"prefix\" stretchy=\"true\">(</mo><mi>n</mi><mo>+</mo><mi>𝓁</mi><mo form=\"postfix\" stretchy=\"true\">)</mo></mrow><mo>=</mo><mn>6</mn><mo>+</mo><mn>0</mn><mo>=</mo><mn>6</mn></mrow><annotation encoding=\"application/x-tex\">6s = \\left( n + \\mathcal{l} \\right) = 6 + 0 = 6</annotation></semantics></math></p>"
+  },
+  {
+   "num": 109,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "উচ্চ শক্তির অরবিটাল নিচের কোনটি?",
+   "ref": "[চ.বো.’২৩]",
+   "options": [
+    "3d",
+    "4f",
+    "5p",
+    "6s"
+   ],
+   "answer": 1,
+   "solve": "<p>3d = (n + ℓ) = 3+2 = 5</p><p>4f = (n + ℓ) = 4+3 = 7</p><p>5p = (n + ℓ) = 5+1 = 6</p><p>6s = (n + ℓ) = 6+0 = 6</p>"
+  },
+  {
+   "num": 110,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "আউফবাউ নীতি অনুসারে নিচের কোন ক্রমটি সঠিক?",
+   "ref": "[রা.বো-১৭]",
+   "options": [
+    "4s < 3d < 4p",
+    "3d < 4s < 4p",
+    "4d < 5s < 5p",
+    "5s < 5p < 4d"
+   ],
+   "answer": 0,
+   "solve": "<p>4s এর জন্য (n + ℓ) এর মান = (4 + 0) = 4</p><p>3d এর মান (n + ℓ) এর মান = (3 + 2) = 5</p><p>এবং 4p এর জন্য (n + ℓ) এর মান = (4 + 1) = 5</p><p>∴ 4s < 3d < 4p</p>"
+  },
+  {
+   "num": 111,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "ইলেকট্রন প্রবেশের ক্ষেত্রে কোনটি আউফবাউ নীতি অনুসরণ করে?",
+   "ref": "[দি.বো-১৫]",
+   "options": [
+    "5s > 4p > 4f",
+    "3s > 3d > 3p",
+    "5s > 4p > 4d",
+    "3s > 3p > 4s"
+   ],
+   "answer": 3,
+   "solve": "<p>১০৩ নং প্রশ্নের অনুরূপ।</p>"
+  },
+  {
+   "num": 112,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "ইলেকট্রন দ্বারা পূর্ণ হওয়ার জন্য অরবিটালের কোন ক্রমটি সঠিক?",
+   "ref": "[ঢা.বো.’২৩]",
+   "options": [
+    "4s > 3p > 4p > 5s",
+    "4s > 3d > 4p > 5s",
+    "4s > 3d > 5p > 4d",
+    "5s > 4p > 5p > 4d"
+   ],
+   "answer": 1,
+   "solve": "<p>n+ℓ এর মান কম হলে সেটিই ইলেকট্রন আগে প্রবেশ করবে। n+ℓ এর মান সমান হলে সেক্ষেত্রে যে অরবিটালের n এর মান কম সেখানে আগে ইলেকট্রন প্রবেশ করে।</p><p>4s = n+ℓ = 4+0 = 4, 3d = n+ℓ = 3+2 = 5</p><p>4p = n+ℓ = 4+1 = 5, 5s = n+ℓ = 5+0 = 5</p>"
+  },
+  {
+   "num": 113,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনটিতে ইলেকট্রন আগে প্রবেশ করবে?",
+   "ref": "[ঢা.বো-২১]",
+   "options": [
+    "6p",
+    "5d",
+    "4f",
+    "7s"
+   ],
+   "answer": 2,
+   "solve": "<p>n+ℓ এর মান সমান হলে সেক্ষেত্রে যে অরবিটালের n এর মান কম সেখানে আগে ইলেকট্রন প্রবেশ করে।</p><p>6p = n+ℓ = 6+1 = 7, 5d = n+ℓ = 5+2 = 7</p><p>4f = n+ℓ = 4+3 = 7, 7s = n+ℓ = 7+0 = 7</p>"
+  },
+  {
+   "num": 114,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোন উপশক্তি স্তরে ইলেকট্রন আগে প্রবেশ করবে?",
+   "ref": "[দি.বো.’২২]",
+   "options": [
+    "5s",
+    "4d",
+    "4p",
+    "5p"
+   ],
+   "answer": 2,
+   "solve": "<p>n + ℓ এর মান কম হলে সেটিই ইলেকট্রন আগে প্রবেশ করবে। n+ℓ এর মান সমান হলে সেক্ষেত্রে যে অরবিটালের n এর মান কম সেখানে আগে ইলেকট্রন প্রবেশ করে।</p><p>5s = n+ℓ = 5+0 = 5, 4d = n+ℓ = 4+2 = 6</p><p>4p = n+ℓ = 4+1 = 5, 5p = n+ℓ = 5+1 = 6</p>"
+  },
+  {
+   "num": 115,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "3d অরবিটালের পরে কোনটিতে ইলেকট্রন প্রবেশ করবে?",
+   "ref": "[কু.বো.’২২]",
+   "options": [
+    "4p",
+    "4d",
+    "4s",
+    "5s"
+   ],
+   "answer": 0,
+   "solve": "<p>n+ℓ এর মান সমান হলে সেক্ষেত্রে যে অরবিটালের n এর মান কম সেখানে আগে ইলেকট্রন প্রবেশ করে।</p><p>3d = n+ℓ = 3+2 = 5, 4p = n+ℓ = 4+1 = 5</p><p>5s = n+ℓ = 5+0 = 5</p>"
+  },
+  {
+   "num": 116,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনটি আউফবাউ নীতি মেনে চলে?",
+   "ref": "[চ.বো-১৭]",
+   "options": [
+    "5s > 4p > 4f",
+    "3s > 3p > 3d",
+    "5s > 4d > 5p",
+    "3s > 3p > 5s"
+   ],
+   "answer": 0,
+   "solve": "<p>প্রশ্ন ভুল আছে। প্রশ্ন হবে আউফবাউ নীতি মেনে চলে না।</p>"
+  },
+  {
+   "num": 117,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোনটির ক্ষেত্রে d-অরবিটালের অস্তিত্ব বিদ্যমান?",
+   "ref": "[ব.বো-১৬]",
+   "options": [
+    "K",
+    "Ca",
+    "Ar",
+    "Sc"
+   ],
+   "answer": 3,
+   "solve": "<p>Sc(21) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>1</sup>4s<sup>2</sup></p>"
+  },
+  {
+   "num": 118,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন মৌলটির ইলেকট্রন বিন্যাস সাধারণ নিয়মের ব্যতিক্রম?",
+   "ref": "[চ.বো-১৬]",
+   "options": [
+    "Cr",
+    "Mn",
+    "Fe",
+    "Co"
+   ],
+   "answer": 0,
+   "solve": "<p>সাধারণ নিয়মে ইলেকট্রন বিন্যাস d<sup>4</sup>, d<sup>9</sup>, f<sup>6</sup>, f<sup>13</sup> হলে সেটা সত্যিকার ইলেকট্রন বিন্যাস হবে না, এক্ষেত্রে নিকটবর্তী ‘s’ অরবিটাল হতে একটি ইলেকট্রন এসে d<sup>5</sup>, d<sup>10</sup>, f<sup>7</sup>, f<sup>14</sup> হবেই। একারণে Cr, Mo, Cu, Ag, Au, La, Ac এর ইলেকট্রন বিন্যাস ব্যতিক্রম।</p>"
+  },
+  {
+   "num": 119,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনটির ইলেকট্রন বিন্যাস সাধারণ নিয়মের ব্যতিক্রমে ঘটে–",
+   "ref": "[ব.বো-১৬]",
+   "options": [
+    "Zn",
+    "Ag",
+    "Ce",
+    "Al"
+   ],
+   "answer": 1,
+   "solve": "<p>১১৮ নং প্রশ্নের অনুরূপ।</p>"
+  },
+  {
+   "num": 120,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোন মৌলের ইলেকট্রনের বিন্যাসে সাধারণ নিয়মে ব্যতিক্রম ঘটে?",
+   "ref": "[কু.বো-১৫]",
+   "options": [
+    "Cu",
+    "N",
+    "Sc",
+    "S"
+   ],
+   "answer": 0,
+   "solve": "<p>১১৮ নং প্রশ্নের অনুরূপ।</p>"
+  },
+  {
+   "num": 121,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোন মৌলের ইলেকট্রন বিন্যাসে আউফবাউ নীতির ব্যতিক্রম দেখা যায়?",
+   "ref": "[য.বো-১৯]",
+   "options": [
+    "Cu",
+    "Co",
+    "Mn",
+    "Fe"
+   ],
+   "answer": 0,
+   "solve": "<p>১১৮ নং প্রশ্নের অনুরূপ।</p>"
+  },
+  {
+   "num": 122,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "La(57) এর সর্বশেষ ইলেকট্রন বিন্যাস–",
+   "ref": "[রা.বো-১৫]",
+   "options": [
+    "4f<sup>2</sup>6s<sup>2</sup>",
+    "4f<sup>1</sup>6s<sup>2</sup>",
+    "5d<sup>1</sup>6s<sup>2</sup>",
+    "6s<sup>2</sup>6p<sup>1</sup>"
+   ],
+   "answer": 2,
+   "solve": "<p>উচ্চ পারমাণবিক সংখ্যাবিশিষ্ট মৌলের ক্ষেত্রে (n+ ℓ)d ও nf অরবিটালের শক্তির পার্থক্য খুব কম হয়।</p><p>La (57) = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>2</sup> 4p<sup>6</sup> 4d<sup>10</sup> 5s<sup>2</sup> 5p<sup>6</sup> 5d<sup>1</sup> 6s<sup>2</sup></p>"
+  },
+  {
+   "num": 123,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোন মৌলটির ইলেকট্রন বিন্যাস আউফবাউ নীতির ব্যতিক্রম?",
+   "ref": "[ময়.বো-২৫]",
+   "options": [
+    "ভ্যানাডিয়াম",
+    "জিংক",
+    "রুবিডিয়াম",
+    "ল্যান্থানাম"
+   ],
+   "answer": 3,
+   "solve": "<p>১১৮ এর অনুরূপ।</p>"
+  },
+  {
+   "num": 124,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোন ইলেকট্রন বিন্যাসটি সঠিক?",
+   "ref": "[ঢা.বো-১৫]",
+   "options": [
+    "Zn<sup>2+</sup> : [Ar]3d<sup>10</sup>",
+    "Ni<sup>2+</sup> : [Ar]3d<sup>6</sup>4s<sup>2</sup>",
+    "Fe<sup>2+</sup> : [Ar]3d<sup>4</sup>4s<sup>2</sup>",
+    "Cu<sup>2+</sup> : [Ar]3d<sup>8</sup>4s<sup>1</sup>"
+   ],
+   "answer": 0,
+   "solve": "<p>Zn = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>10</sup>4s<sup>2</sup></p><p>Zn<sup>2+</sup> = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>10</sup></p>"
+  },
+  {
+   "num": 125,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "[Ar]3d<sup>10</sup>4s<sup>0</sup> ইলেকট্রন বিন্যাসটি হলো-<br>নিচের কোনটি সঠিক?",
+   "ref": "[ব.বো-২৫]",
+   "options": [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 126,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "M<sup>3+</sup> আয়নে ২৩টি ইলেকট্রন বিদ্যমান থাকলে ‘M’ এর পারমাণবিক সংখ্যা কত?",
+   "ref": "[য.বো-১৫]",
+   "options": [
+    "20",
+    "23",
+    "24",
+    "26"
+   ],
+   "answer": 3,
+   "solve": "<p>M<sup>3+</sup> আয়নে ২৩টি ইলেকট্রন। M এ ইলেকট্রন সংখ্যা ২৩+৩ = ২৬ টি এবং প্রোটন সংখ্যা ২৬ টি। (Fe)</p>"
+  },
+  {
+   "num": 127,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "[Ar] 3d<sup>10</sup>4s<sup>0</sup>-ইলেকট্রন বিন্যাসটি হলো–<br>নিচের কোনটি সঠিক?",
+   "ref": "[চ.বো-১৫]",
+   "options": [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 0,
+   "solve": "<p>Cu<sup>+</sup> = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>10</sup></p><p>Zn<sup>2+</sup> = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>10</sup></p>"
+  },
+  {
+   "num": 128,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন আয়ন/আয়নগুলোর ইলেকট্রন সংখ্যা আর্গন পরমাণুর ইলেকট্রন সংখ্যার সমান?<br>নিচের কোনটি সঠিক?",
+   "ref": "[দি.বো-২১]",
+   "options": [
+    "i ও ii",
+    "i ও iii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 1,
+   "solve": "<p>Ca<sup>2+</sup>(20) = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup> (Ar)</p><p>Cl<sup>−</sup>(17) = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup> (Ar)</p>"
+  },
+  {
+   "num": 129,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিম্নের কোন মৌলের ইলেকট্রন বিন্যাসে হুন্ডের নীতি প্রযোজ্য নয়?",
+   "ref": "[ব.বো-১৬]",
+   "options": [
+    "N",
+    "P",
+    "S",
+    "Cl"
+   ],
+   "answer": 3,
+   "solve": "<p>ইলেকট্রন বিন্যাসে s<sup>1</sup>, s<sup>2</sup>, p<sup>5</sup>, p<sup>6</sup>, d<sup>9</sup>, d<sup>10</sup> এসব ক্ষেত্রে হুন্ডের নীতি প্রযোজ্য নয়।</p>"
+  },
+  {
+   "num": 130,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "হুন্ডের নীতি অনুসারে ইলেকট্রন বিন্যাস নয় কোনটি?",
+   "ref": "",
+   "options": [
+    "P(15)",
+    "Pd(46)",
+    "Mo(42)",
+    "Cr(24)"
+   ],
+   "answer": 1,
+   "solve": "<p>Pd(46) = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>2</sup> 4p<sup>6</sup> 4d<sup>10</sup> 5s<sup>0</sup></p>"
+  },
+  {
+   "num": 131,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন অরবিটাল হুন্ডের নীতি প্রদর্শনে অক্ষম?",
+   "ref": "[রা.বো-২১]",
+   "options": [
+    "s",
+    "p",
+    "d",
+    "f"
+   ],
+   "answer": 0,
+   "solve": "<p>s অরবিটাল হুন্ডের নীতি প্রদর্শনে অক্ষম।</p>"
+  },
+  {
+   "num": 132,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিম্নের কোনটির ক্ষেত্রে হুন্ডের নীতি প্রযোজ্য?",
+   "ref": "[সি.বো-২১]",
+   "options": [
+    "Na",
+    "He",
+    "O",
+    "Be"
+   ],
+   "answer": 2,
+   "solve": "<p>ইলেকট্রন বিন্যাসে s<sup>1</sup>, s<sup>2</sup>, p<sup>5</sup>, p<sup>6</sup>, d<sup>9</sup>, d<sup>10</sup> এসব ক্ষেত্রে হুন্ডের নীতি প্রযোজ্য নয়।</p>"
+  },
+  {
+   "num": 133,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন নীতি অনুসারে অযুগ্ম ইলেকট্রনসমূহের স্পিন একইমুখী হবে?",
+   "ref": "[য.বো.’২৩]",
+   "options": [
+    "পলির বর্জন নীতি",
+    "হুন্ডের নীতি",
+    "আউফবাউ নীতি",
+    "ফাযানের নীতি"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 134,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "হুন্ডের নীতি কোনটির ক্ষেত্রে প্রযোজ্য নয়?",
+   "ref": "[য.বো.’২৩]",
+   "options": [
+    "s",
+    "p",
+    "d",
+    "f"
+   ],
+   "answer": 0,
+   "solve": "<p>s অরবিটালের ক্ষেত্রে হুন্ডের নীতি প্রযোজ্য নয়।</p>"
+  },
+  {
+   "num": 135,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন পরমাণুগুলোর সর্ববহিঃস্থ শক্তিস্তরে একই সংখ্যক ইলেকট্রন বিদ্যমান?<br>নিচের কোনটি সঠিক?",
+   "ref": "[য.বো-১৫]",
+   "options": [
+    "i",
+    "i ও ii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 2,
+   "solve": "<p>নাইট্রোজেন ও ফসফরাস একই গ্রুপের মৌল। তাই এদের সর্ববহিঃস্থ শক্তিস্তরে একই সংখ্যক ইলেকট্রন বিদ্যমান</p><p>N (7) = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup></p><p>P (15) = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>3</sup></p><p>S (16) = 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup>3s<sup>2</sup>3p<sup>4</sup></p>"
+  },
+  {
+   "num": 136,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Cr পরমাণুতে কতটি অযুগ্ম ইলেকট্রন আছে?",
+   "ref": "[য.বো-১৫]",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 3,
+   "solve": "<p>Cr(24) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup></p><p>3d<sup>1</sup>xy 3d<sup>1</sup>yz 3d<sup>1</sup>zx 3d<sup>1</sup>x<sup>2</sup>-y<sup>2</sup> 3d<sup>1</sup>z<sup>2</sup> 4s<sup>1</sup></p>"
+  },
+  {
+   "num": 137,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Fe<sup>2+</sup> আয়নের ইলেকট্রন বিন্যাসের বিজোড় ইলেকট্রন সংখ্যাটি কতটি?",
+   "ref": "[চ.বো-২১]",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "6"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 138,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Co<sup>3+</sup> আয়নের বিজোড় ইলেকট্রনের সংখ্যা কত?",
+   "ref": "[কু.বো-২৫]",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 139,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "… পলির বর্জন নীতি মেনে চলে না কোনটি? [ছবির এই অংশ ছেঁড়া]",
+   "ref": "[কু.বো-২৫]",
+   "options": [
+    "H",
+    "He",
+    "Li",
+    "Be"
+   ],
+   "answer": 0,
+   "solve": "<p>পলির বর্জন নীতির জন্য কম পক্ষে ২টি ইলেকট্রন প্রয়োজন।</p>"
+  },
+  {
+   "num": 140,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "একটি পরমাণুতে দুটি ইলেকট্রনের সর্বোচ্চ কয়টি কোয়ান্টাম সংখ্যার মান একই হতে পারে?",
+   "ref": "[কু.বো-১৯]",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ],
+   "answer": 2,
+   "solve": "<p>পলির বর্জন নীতি অনুসারে, একই পরমাণুতে যদি দুইটি ইলেকট্রনের তিনটি কোয়ান্টাম সংখ্যার মান একই হয়, তবে চতুর্থ কোয়ান্টাম সংখ্যার মান অবশ্যই ভিন্ন হবে।</p>"
+  },
+  {
+   "num": 141,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "একটি অরবিটালে সর্বাধিক কয়টি ইলেকট্রন থাকে?",
+   "ref": "",
+   "options": [
+    "2",
+    "6",
+    "10",
+    "14"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 142,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনো পরমাণুর একটি ইলেকট্রনের জন্য নিচের কোন কোয়ান্টাম সংখ্যার সেটটি সঠিক?",
+   "ref": "[কু.বো-১৭]",
+   "options": [
+    "n = 3, ℓ = 1, m = -2, s = +½",
+    "n = 1, ℓ = 1, m = 0, s = −½",
+    "n = 2, ℓ = 1, m = 0, s = +½",
+    "n = 2, ℓ = 1, m = +2, s = −½"
+   ],
+   "answer": 2,
+   "solve": "<p>Zn(30): 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>2</sup> — ইলেকট্রনভিত্তিক কোয়ান্টাম সংখ্যার ছক:</p><table>\n<colgroup>\n<col style=\"width: 46%\"/>\n<col style=\"width: 11%\"/>\n<col style=\"width: 10%\"/>\n<col style=\"width: 13%\"/>\n<col style=\"width: 16%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>ইলেকট্রন</th>\n<th>n</th>\n<th>ℓ</th>\n<th>m</th>\n<th>s</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>১ তম e জন্য</td>\n<td>1</td>\n<td>0</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>২ তম e জন্য</td>\n<td>1</td>\n<td>0</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>৩ তম e জন্য</td>\n<td>2</td>\n<td>0</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>৪ তম e জন্য</td>\n<td>2</td>\n<td>0</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>৫ তম e জন্য</td>\n<td>2</td>\n<td>1</td>\n<td>−1</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>৬ তম e জন্য</td>\n<td>2</td>\n<td>1</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"odd\">\n<td>৭ তম e জন্য</td>\n<td>2</td>\n<td>1</td>\n<td>+1</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>৮ তম e জন্য</td>\n<td>2</td>\n<td>1</td>\n<td>−1</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>৯ তম e জন্য</td>\n<td>2</td>\n<td>1</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"even\">\n<td>১০ তম e জন্য</td>\n<td>2</td>\n<td>1</td>\n<td>+1</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>১১ তম e জন্য</td>\n<td>3</td>\n<td>0</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>১২ তম e জন্য</td>\n<td>3</td>\n<td>0</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>১৩ তম e জন্য</td>\n<td>3</td>\n<td>1</td>\n<td>−1</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>১৪ তম e জন্য</td>\n<td>3</td>\n<td>1</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"odd\">\n<td>১৫ তম e জন্য</td>\n<td>3</td>\n<td>1</td>\n<td>+1</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>১৬ তম e জন্য</td>\n<td>3</td>\n<td>1</td>\n<td>−1</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>১৭ তম e জন্য</td>\n<td>3</td>\n<td>1</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"even\">\n<td>১৮ তম e জন্য</td>\n<td>3</td>\n<td>1</td>\n<td>+1</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>১৯ তম e জন্য</td>\n<td>4</td>\n<td>0</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>২০ তম e জন্য</td>\n<td>4</td>\n<td>0</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>২১ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>−2</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>২২ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>−1</td>\n<td>+½</td>\n</tr>\n<tr class=\"odd\">\n<td>২৩ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>0</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>২৪ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>+1</td>\n<td>+½</td>\n</tr>\n<tr class=\"odd\">\n<td>২৫ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>+2</td>\n<td>+½</td>\n</tr>\n<tr class=\"even\">\n<td>২৬ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>−2</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>২৭ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>−1</td>\n<td>−½</td>\n</tr>\n<tr class=\"even\">\n<td>২৮ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>0</td>\n<td>−½</td>\n</tr>\n<tr class=\"odd\">\n<td>২৯ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>+1</td>\n<td>−½</td>\n</tr>\n<tr class=\"even\">\n<td>৩০ তম e জন্য</td>\n<td>3</td>\n<td>2</td>\n<td>+2</td>\n<td>−½</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 143,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "ক্যালসিয়ামের সর্ববহিঃস্থস্তরের ইলেকট্রনদ্বয়ের কোয়ান্টাম সংখ্যার সেট কোনটি?",
+   "ref": "[ঢা.বো-১৭]",
+   "options": [
+    "n = 4, ℓ = 0, m = 0, s = +½, −½",
+    "n = 3, ℓ = 1, m = 1, s = +½, +½",
+    "n = 4, ℓ = 1, m = 0, s = −½, −½",
+    "n = 4, ℓ = 2, m = 1, s = +½, −½"
+   ],
+   "answer": 0,
+   "solve": "<p>Ca(20) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup> 4s<sup>2</sup></p><p>১৯ ও ২০ তম e জন্য ১৪২ নং প্রশ্নের ছক।</p>"
+  },
+  {
+   "num": 144,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "ক্যালসিয়ামের সর্ববহিঃস্থ স্তরের ইলেকট্রনদ্বয়ের কোয়ান্টাম সংখ্যার সেট কোনটি?",
+   "ref": "[কু.বো.’২৩]",
+   "options": [
+    "n = 4, ℓ = 0, m = 0, s = +½, −½",
+    "n = 3, ℓ = 1, m = 0, s = +½, +½",
+    "n = 4, ℓ = 1, m = 0, s = +½, −½",
+    "n = 4, ℓ = 2, m = 1, s = +½, −½"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 145,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Na এর সর্ববহিস্থ ইলেকট্রনের জন্য কোন কোয়ান্টাম সংখ্যাগুলো সঠিক?",
+   "ref": "[কু.বো-১৫]",
+   "options": [
+    "n = 3, ℓ = 0, m = 0, s = +½",
+    "n = 3, ℓ = 1, m = 0, s = +½",
+    "n = 3, ℓ = 0, m = 1, s = +½",
+    "n = 3, ℓ = 2, m = 2, s = +½"
+   ],
+   "answer": 0,
+   "solve": "<p>Na(11) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>1</sup> ১১ তম e জন্য ১৪২ নং প্রশ্নের ছক।</p>"
+  },
+  {
+   "num": 146,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিম্নের কোন কোয়ান্টাম সেটটি পরমাণুর একটি ইলেকট্রনের জন্য সম্ভব নয়?",
+   "ref": "[রা.বো-১৫]",
+   "options": [
+    "n = 2, ℓ = 2, m = 0, s = +½",
+    "n = 3, ℓ = 1, m = 2, s = −½",
+    "n = 1, ℓ = 0, m = 0, s = −½",
+    "n = 2, ℓ = 0, m = 0, s = +½"
+   ],
+   "answer": 0,
+   "solve": "<p>n = 2, হলে ℓ = 2 সম্ভব নয়।</p>"
+  },
+  {
+   "num": 147,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোনটি সঠিক? (i. n = 3, ℓ = 0, m = 1, s = +½; ii. n = 3, ℓ = 1, m = 1, s = −½; iii. n = 3, ℓ = 0, m = 0, s = −½)",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "i",
+    "i ও ii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 2,
+   "solve": "<p>১৪২ নং প্রশ্নের ছক।</p>"
+  },
+  {
+   "num": 148,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Mg মৌলের সর্ববহিঃস্থ স্তরের ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যা সঠিক সেট কোনটি?",
+   "ref": "[চ.বো-১৯]",
+   "options": [
+    "n = 4, ℓ = 0, m = 0, s = +½, −½",
+    "n = 3, ℓ = 1, m = 1, s = +½, −½",
+    "n = 3, ℓ = 0, m = 1, s = +½, −½",
+    "n = 3, ℓ = 0, m = 0, s = +½, −½"
+   ],
+   "answer": 3,
+   "solve": "<p>Mg = …..3s<sup>2</sup>, ১৪২ নং প্রশ্নের ছক।</p>"
+  },
+  {
+   "num": 149,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "ম্যাগনেসিয়ামের সর্বশেষ ইলেকট্রনটির কোয়ান্টাম সংখ্যার সেট কোনটি?",
+   "ref": "[মা.সি-২১]",
+   "options": [
+    "n = 3, ℓ = 2, m = 0, s = ½",
+    "n = 3, ℓ = 0, m = 0, s = −½",
+    "n = 3, ℓ = 1, m = 0, s = −½",
+    "n = 3, ℓ = 1, m = 0, s = +½"
+   ],
+   "answer": 1,
+   "solve": "<p>Mg(12) = 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup></p>"
+  },
+  {
+   "num": 150,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন কোয়ান্টাম সংখ্যার সেটটি গ্রহণযোগ্য?",
+   "ref": "[সি.বো.’২৩]",
+   "options": [
+    "n = 1, ℓ = 0; m = 0",
+    "n = 2, ℓ = 1; m = −2",
+    "n = 3, ℓ = 1; m = +2",
+    "n = 3, ℓ = 2; m = −3"
+   ],
+   "answer": 0,
+   "solve": "<p>(ক) n = 1, হলে ℓ = 0; m = 0 সম্ভব।</p><p>(খ) ℓ = 1; হলে m = −1, 0, +1 সম্ভব। কিন্তু m = −2 সম্ভব নয়।</p><p>(গ) ℓ = 1; হলে m = −1, 0, +1 সম্ভব। কিন্তু m = +2 সম্ভব নয়।</p><p>(ঘ) ℓ = 2; হলে m = −2, −1, 0, +1, +2 সম্ভব। কিন্তু m = −3 সম্ভব নয়।</p>"
+  },
+  {
+   "num": 151,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "একটি ইলেকট্রনের জন্য কোয়ান্টাম সংখ্যার কোন সেটটি সম্ভব?",
+   "ref": "[চ.বো-২১]",
+   "options": [
+    "1, 1, 0, +½",
+    "1, 0, 0, +½",
+    "1, 0, 1, +½",
+    "1, 1, 0, −½"
+   ],
+   "answer": 1,
+   "solve": ""
+  },
+  {
+   "num": 152,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনো ইলেকট্রনের জন্য কোয়ান্টাম সংখ্যার কোন সেটটি গ্রহণ যোগ্য?",
+   "ref": "[কু.বো-২১]",
+   "options": [
+    "(1, 1, 1, +½)",
+    "(2, 0, 1, +½)",
+    "(4, 2, −1, −½)",
+    "(3, 1, −2, −½)"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 153,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোয়ান্টাম সংখ্যার মানের কোন সেটটি অবাস্তব?",
+   "ref": "[সি.বো.’২২]",
+   "options": [
+    "3, 2, −2, +½",
+    "4, 0, 0, +½",
+    "3, 2, −3, +½",
+    "5, 3, 0, −½"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 154,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন কোয়ান্টাম সংখ্যার সেটটি অসম্ভব?",
+   "ref": "[ব.বো-২৫]",
+   "options": [
+    "2, 0, 0, −½",
+    "2, 1, −1, +½",
+    "3, 0, +1, +½",
+    "3, 1, −1, −½"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 155,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Cr পরমাণুর সর্ববহিঃস্থ স্তরের ইলেকট্রনের জন্য কোয়ান্টাম সংখ্যার সেট কোনটি?",
+   "ref": "[রা.বো.’২৩]",
+   "options": [
+    "n = 4, ℓ = 0, m = 0, s = +½",
+    "n = 3, ℓ = 0, m = 0, s = +½",
+    "n = 3, ℓ = 2, m = +2, s = +½",
+    "n = 4, ℓ = 2, m = 2, s = +½"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 156,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "3d অরবিটালের জন্য m এর মান কোন সেট হবে?",
+   "ref": "[ম.বো.’২২]",
+   "options": [
+    "0",
+    "−1, 0, +1",
+    "−2, −1, 0, +1, +2",
+    "−3, −2, −1, 0, +1, +2, +3"
+   ],
+   "answer": 2,
+   "solve": ""
+  },
+  {
+   "num": 157,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "পূর্ণ 3s অরবিটালের শেষ ইলেকট্রনের কোয়ান্টাম সংখ্যার সেট কোনটি?",
+   "ref": "[কু.বো-২৫]",
+   "options": [
+    "n = 3, ℓ = 0, m = 0, s = −1/2",
+    "n = 3, ℓ = 0, m = 0, s = +1/2",
+    "n = 3, ℓ = 1, m = 0, s = +1/2",
+    "n = 3, ℓ = 1, m = −1, s = −1/2"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 158,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "পটাশিয়াম এর সর্ববহিস্থ ইলেকট্রনের জন্য কোন সেটটি সঠিক?",
+   "ref": "[ঢা.বো.-২৫, দি.বো-২৫, দি.বো.’২২]",
+   "options": [
+    "n = 4, ℓ = 2, m = +2, s = −½",
+    "n = 3, ℓ = 2, m = -1, s = +½",
+    "n = 3, ℓ = 1, m = +1, s = −½",
+    "n = 4, ℓ = 0, m = 0, s = +½"
+   ],
+   "answer": 3,
+   "solve": "<p>K(19) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup> 4s<sup>1</sup></p>"
+  },
+  {
+   "num": 159,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "19K এর সর্বশেষ, শক্তিস্তরের ইলেকট্রনের জন্য কোন সেটটি সঠিক?",
+   "ref": "[ম.বো.’২৩]",
+   "options": [
+    "n = 3, ℓ = 2, m = -2, s = −½",
+    "n = 3, ℓ = 1, m = 0, s = +½",
+    "n = 4, ℓ = 0, m = 0, s = +½",
+    "n = 4, ℓ = 2, m = +2, s = −½"
+   ],
+   "answer": 2,
+   "solve": "<p>K(19) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup> 4s<sup>1</sup></p>"
+  },
+  {
+   "num": 160,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনো পরমাণুর ২২ তম ইলেকট্রনের জন্য কোয়ান্টাম সংখ্যার কোন সেটটি সঠিক?",
+   "ref": "[ব.বো.’২৩]",
+   "options": [
+    "n = 3, ℓ = 0, m = 0, s = +½",
+    "n = 3, ℓ = 2, m = -2, s = −½",
+    "n = 4, ℓ = 0, m = 0, s = +½",
+    "n = 4, ℓ = 2, m = -2, s = −½"
+   ],
+   "answer": 1,
+   "solve": "<p>এখানে m = −2 এর পরিবর্তে m = −1 হবে। পরমাণুর ২২ তম ইলেকট্রন হলো 3d<sup>2</sup>।</p>"
+  },
+  {
+   "num": 161,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Fe এর 22 তম ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যার সঠিক সেট কোনটি?",
+   "ref": "[রা.বো.-২৫]",
+   "options": [
+    "n = 3, ℓ = 2, m = -1, s = +½",
+    "n = 3, ℓ = 1, m = -1, s = +½",
+    "n = 3, ℓ = 2, m = -2, s = −½",
+    "n = 3, ℓ = 1, m = -2, s = −½"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 162,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "সালফারের শেষ ইলেকট্রনটির জন্য কোয়ান্টাম সংখ্যার কোন সেট প্রযোজ্য?",
+   "ref": "[চ.বো-২৫]",
+   "options": [
+    "n = 3, ℓ = 0, m = 0, s = +1/2",
+    "n = 3, ℓ = 2, m = 1, s = +1/2",
+    "n = 3, ℓ = 1, m = 0, s = −1/2",
+    "n = 3, ℓ = 2, m = 0, s = −1/2"
+   ],
+   "answer": 2,
+   "solve": "<p><strong>উদ্দীপকটি লক্ষ্য কর এবং ১৬৩ ও ১৬৪ নং প্রশ্নের উত্তর দাও :</strong></p><p><sub>4</sub>W, <sub>7</sub>X, <sub>8</sub>Y, <sub>9</sub>Z হলো চারটি মৌল।</p>"
+  },
+  {
+   "num": 163,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "কোনটির ক্ষেত্রে হুন্ডের নিয়ম প্রযোজ্য হয় না?",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "<sub>4</sub>W",
+    "<sub>7</sub>X",
+    "<sub>8</sub>Y",
+    "<sub>9</sub>Z"
+   ],
+   "answer": 0,
+   "solve": ""
+  },
+  {
+   "num": 164,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "উদ্দীপকের মৌলগুলোর মধ্যে–<br>নিচের কোনটি সঠিক?",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "i",
+    "i ও ii",
+    "ii ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 2,
+   "solve": "<p><sub>4</sub>W - 1s<sup>2</sup>2s<sup>2</sup></p><p><sub>7</sub>X - 1s<sup>2</sup>2s<sup>2</sup>2p<sup>1</sup><sub>x</sub>2p<sup>1</sup><sub>y</sub>2p<sup>1</sup><sub>z</sub></p><p><sub>8</sub>Y - 1s<sup>2</sup>2s<sup>2</sup>2p<sup>2</sup><sub>x</sub>2p<sup>1</sup><sub>y</sub>2p<sup>1</sup><sub>z</sub></p><p><sub>9</sub>Z - 1s<sup>2</sup>2s<sup>2</sup>2p<sup>2</sup><sub>x</sub>2p<sup>2</sup><sub>y</sub>2p<sup>1</sup><sub>z</sub></p><p><strong>উদ্দীপকটি লক্ষ্য কর এবং পরবর্তী দুটি প্রশ্নের উত্তর দাও :</strong></p><p>‘X’ মৌলটির ইলেকট্রন বিন্যাস নিম্নরূপ :</p><p>X → 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>2</sup></p>"
+  },
+  {
+   "num": 165,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "‘X’ -এর স্থিতিশীল আয়নটি–<br>নিচের কোনটি সঠিক?",
+   "ref": "[দি.বো-১৫]",
+   "options": [
+    "i",
+    "i ও ii",
+    "i ও iii",
+    "i, ii ও iii"
+   ],
+   "answer": 1,
+   "solve": "<p>Fe<sup>2+</sup> ও Fe<sup>3+</sup> আয়নটির ইলেক্ট্রনীয় কাঠামো সুস্থিত, তবে Fe<sup>3+</sup> অধিক সুস্থিত।</p>"
+  },
+  {
+   "num": 166,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "পর্যায় সারণিতে ’X মৌলের অবস্থান কোথায়?",
+   "ref": "[দি.বো-১৫]",
+   "options": [
+    "তৃতীয় পর্যায় VIII গ্রুপ",
+    "চতুর্থ পর্যায় VIII গ্রুপ",
+    "চতুর্থ পর্যায় IIA গ্রুপ",
+    "চতুর্থ পর্যায় IIIB গ্রুপ"
+   ],
+   "answer": 1,
+   "solve": "<p>শেষ শক্তিস্তর 4, তাই ৪র্থ পর্যায় এবং 3d<sup>6</sup>4s<sup>2</sup> এ মোট ইলেকট্রন সংখ্যা 8, তাই গ্রুপ VIII।</p><p><strong>নিচের উদ্দীপকটি লক্ষ্য কর এবং ১৬৭ ও ১৬৮ নং প্রশ্নের উত্তর দাও:</strong></p><p>Z<sup>3+</sup> আয়নের ইলেকট্রন বিন্যাস – [Ar] 3d<sup>3</sup>4s<sup>0</sup></p>"
+  },
+  {
+   "num": 167,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Z মৌলটির নাম কী?",
+   "ref": "",
+   "options": [
+    "কপার",
+    "স্ক্যান্ডিয়াম",
+    "ভ্যানাডিয়াম",
+    "ক্রোমিয়াম"
+   ],
+   "answer": 3,
+   "solve": "<p>Cr(24) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>5</sup>4s<sup>1</sup></p><p>Cr<sup>3+</sup>(24) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>3</sup></p>"
+  },
+  {
+   "num": 168,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "পর্যায় সারণিতে Z মৌলের অবস্থান কোনটি?",
+   "ref": "[ঢা.বো-১৬]",
+   "options": [
+    "৪র্থ পর্যায় এবং গ্রুপ 4",
+    "৪র্থ পর্যায় এবং গ্রুপ 2",
+    "৩য় পর্যায় এবং গ্রুপ 3",
+    "৪র্থ পর্যায় এবং গ্রুপ 6"
+   ],
+   "answer": 3,
+   "solve": "<p>শেষ শক্তিস্তর 4, তাই ৪র্থ পর্যায় এবং 3d<sup>5</sup>4s<sup>1</sup> এ মোট ইলেকট্রন সংখ্যা 6, তাই গ্রুপ 6।</p>"
+  },
+  {
+   "num": 169,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "নিচের কোন আয়নটি অধিক স্থিতিশীল?",
+   "ref": "[কু.বো-১৬]",
+   "options": [
+    "Fe<sup>2+</sup>",
+    "Ni<sup>2+</sup>",
+    "Cu<sup>+</sup>",
+    "Cu<sup>2+</sup>"
+   ],
+   "answer": 2,
+   "solve": "<p>Cu<sup>+</sup>(29) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>10</sup></p>"
+  },
+  {
+   "num": 170,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "মৌলের পরমাণুর কোনটিতে সর্বোচ্চ ৬টি ইলেকট্রন থাকতে পারে?",
+   "ref": "[য.বো-১৭]",
+   "options": [
+    "১টি d-অরবিটালে",
+    "১টি p-উপস্তরে",
+    "৩য় স্তরে",
+    "যোজ্যতা স্তরে"
+   ],
+   "answer": 1,
+   "solve": "<table>\n<colgroup>\n<col style=\"width: 34%\"/>\n<col style=\"width: 65%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>উপস্তর</th>\n<th>ইলেকট্রন সংখ্যা</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>s</td>\n<td>২ টি</td>\n</tr>\n<tr class=\"even\">\n<td>p</td>\n<td>৬ টি</td>\n</tr>\n<tr class=\"odd\">\n<td>d</td>\n<td>১০ টি</td>\n</tr>\n<tr class=\"even\">\n<td>f</td>\n<td>১৪ টি</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 171,
+   "topic": "ইলেকট্রন বিন্যাসের নিয়ম (আউফবাউ নীতি, হুন্ডের নীতি, পলির বর্জন নীতি)",
+   "q": "Fe<sup>2+</sup> আয়নে d অরবিটালে ইলেকট্রন সংখ্যা কয়টি?",
+   "ref": "[চ.বো-১৭]",
+   "options": [
+    "7",
+    "6",
+    "5",
+    "4"
+   ],
+   "answer": 1,
+   "solve": "<p>Fe (26) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>6</sup>4s<sup>2</sup></p><p>Fe<sup>2+</sup> (26) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>6</sup></p><p>Fe<sup>3+</sup> (26) – 1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup>3p<sup>6</sup>3d<sup>5</sup></p>"
+  },
+  {
+   "num": 172,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "সবচেয়ে ক্ষুদ্র তরঙ্গ দৈর্ঘ্য কোনটি?",
+   "ref": "[সি.বো-১৫]",
+   "options": [
+    "মহাজাগতিক রশ্মি",
+    "রঞ্জন রশ্মি",
+    "গামা রশ্মি",
+    "অতিবেগুনি রশ্মি"
+   ],
+   "answer": 0,
+   "solve": "<table>\n<colgroup>\n<col style=\"width: 50%\"/>\n<col style=\"width: 49%\"/>\n</colgroup>\n<thead>\n<tr class=\"header\">\n<th>তড়িৎ চৌম্বকীয় তরঙ্গ</th>\n<th>তরঙ্গ দৈর্ঘ্য</th>\n</tr>\n</thead>\n<tbody>\n<tr class=\"odd\">\n<td>মহাজাগতিক রশ্মি</td>\n<td>10<sup>−10</sup> – 10<sup>−4</sup> nm</td>\n</tr>\n<tr class=\"even\">\n<td>γ-ray</td>\n<td>0.0005 – 0.15 nm</td>\n</tr>\n<tr class=\"odd\">\n<td>X-ray</td>\n<td>0.01 – 10 nm</td>\n</tr>\n<tr class=\"even\">\n<td>UV</td>\n<td>10 – 380 nm</td>\n</tr>\n<tr class=\"odd\">\n<td>Visible/দৃশ্যমান</td>\n<td>380 – 780 nm</td>\n</tr>\n<tr class=\"even\">\n<td>IR</td>\n<td>780 – 10<sup>6</sup> nm</td>\n</tr>\n<tr class=\"odd\">\n<td>মাইক্রো ওয়েভ</td>\n<td>10<sup>6</sup> – 10<sup>8</sup> nm</td>\n</tr>\n<tr class=\"even\">\n<td>রেডিও তরঙ্গ</td>\n<td>10<sup>8</sup> – 10<sup>12</sup> nm</td>\n</tr>\n</tbody>\n</table>"
+  },
+  {
+   "num": 173,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "কোন বিকিরিত রশ্মির তরঙ্গদৈর্ঘ্য সবচেয়ে বেশি?",
+   "ref": "[রা.বো.’২৩]",
+   "options": [
+    "মহাজাগতিক রশ্মি",
+    "X-ray",
+    "UV-রশ্মি",
+    "Visible ray"
+   ],
+   "answer": 3,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 174,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "ইলেক্ট্রোম্যাগনেটিক বর্ণালিতে নিচের কোনটির তরঙ্গদৈর্ঘ্য দীর্ঘ?",
+   "ref": "",
+   "options": [
+    "UV- রশ্মি",
+    "TV- রশ্মি",
+    "IR- রশ্মি",
+    "X- রশ্মি"
+   ],
+   "answer": 1,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 175,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "কোন রশ্মির তরঙ্গ দৈর্ঘ্য অধিক?",
+   "ref": "[সি.বো.’২৩]",
+   "options": [
+    "UV",
+    "X-ray",
+    "MW",
+    "IR"
+   ],
+   "answer": 2,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 176,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "নিচের কোন বিকিরণের তরঙ্গদৈর্ঘ্য সবচেয়ে বেশি?",
+   "ref": "[ঢা.বো.-২৫]",
+   "options": [
+    "অতিবেগুনি",
+    "দৃশ্যমান",
+    "অবলোহিত",
+    "গামারশ্মি"
+   ],
+   "answer": 2,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 177,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "দৃশ্যমান আলোর তরঙ্গদৈর্ঘ্য কত?",
+   "ref": "[দি.বো-১৫]",
+   "options": [
+    "200 - 280 nm",
+    "380 - 700 nm",
+    "700 - 900 nm",
+    "900 - 1300 nm"
+   ],
+   "answer": 1,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p><p>দৃশ্যমান : 380-780 nm</p>"
+  },
+  {
+   "num": 178,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "দৃশ্যমান আলোর তরঙ্গ দৈর্ঘ্য কত nm?",
+   "ref": "[ঢা.বো-২১]",
+   "options": [
+    "380 – 780",
+    "10 – 380",
+    "380 – 10<sup>6</sup>",
+    "10<sup>−6</sup> – 380"
+   ],
+   "answer": 0,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  },
+  {
+   "num": 179,
+   "topic": "তড়িৎ চুম্বকীয় বর্ণালি",
+   "q": "দৃশ্যমান অঞ্চলের আলোকে তরঙ্গদৈর্ঘ্যের ব্যাপ্তি কত?",
+   "ref": "[চ.বো-২১]",
+   "options": [
+    "0.1 — 10 nm",
+    "10 — 280 nm",
+    "380 — 780 nm",
+    "780 — 10<sup>6</sup> nm"
+   ],
+   "answer": 2,
+   "solve": "<p>১৭২ নং প্রশ্নের Solve এর অনুরূপ।</p>"
+  }
+ ]
+}

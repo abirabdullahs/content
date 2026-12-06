@@ -1,0 +1,81 @@
+{
+ "papers": [
+  {
+   "id": "p1",
+   "title": "রসায়ন ১ম পত্র",
+   "chapters": [
+    {
+     "id": "lab-safety",
+     "no": 1,
+     "title": "ল্যাবরেটরির নিরাপদ ব্যবহার",
+     "lectures": []
+    },
+    {
+     "id": "gunogoto-roshayon",
+     "no": 2,
+     "title": "গুণগত রসায়ন",
+     "lectures": [
+      {
+       "id": "lecture-1",
+       "title": "লেকচার ০১ : গুণগত রসায়ন"
+      }
+     ]
+    },
+    {
+     "id": "periodic-bonding",
+     "no": 3,
+     "title": "মৌলের পর্যায়বৃত্ত ধর্ম ও রাসায়নিক বন্ধন",
+     "lectures": []
+    },
+    {
+     "id": "chemical-change",
+     "no": 4,
+     "title": "রাসায়নিক পরিবর্তন",
+     "lectures": []
+    },
+    {
+     "id": "karmomukhi",
+     "no": 5,
+     "title": "কর্মমুখী রসায়ন",
+     "lectures": []
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "title": "রসায়ন ২য় পত্র",
+   "chapters": [
+    {
+     "id": "poribesh",
+     "no": 1,
+     "title": "পরিবেশ রসায়ন",
+     "lectures": []
+    },
+    {
+     "id": "jaibo",
+     "no": 2,
+     "title": "জৈব রসায়ন",
+     "lectures": []
+    },
+    {
+     "id": "poriman",
+     "no": 3,
+     "title": "পরিমাণগত রসায়ন",
+     "lectures": []
+    },
+    {
+     "id": "torit",
+     "no": 4,
+     "title": "তড়িৎ রসায়ন",
+     "lectures": []
+    },
+    {
+     "id": "orthoniti",
+     "no": 5,
+     "title": "অর্থনৈতিক রসায়ন",
+     "lectures": []
+    }
+   ]
+  }
+ ]
+}
