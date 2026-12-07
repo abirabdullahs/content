@@ -1,0 +1,500 @@
+{
+  "title": "লেকচার ০১ : গুণগত রসায়ন",
+  "drive": "https://drive.google.com/file/d/10O684UEXbEXz-T0I3_oStmD99FoucW9G/view?usp=drive_link",
+  "source": "Chem1_Ch02_CQ_T01-T03.docx",
+  "topics": [
+    {
+      "id": "t-01",
+      "title": "T-01: পরমাণু ও তার মূল কণিকা এবং আইসোটোপ সংক্রান্ত, রাদারফোর্ড পরমাণু মডেল",
+      "questions": [
+        {
+          "num": 1,
+          "ref": "MB’23",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "(i) নং উদ্দীপকের সাহায্যে প্রস্তাবিত পরমাণু মডেলটি বর্ণনা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-01/cq-01/image-01.png\" alt=\"Question 1 image\" loading=\"lazy\"></p>",
+          "answer": "<p><strong>(গ) (i) নং এ প্রস্তাবিত পরমাণু মডেলটি হলো রাদারফোর্ডের পরমাণু মডেল:</strong></p><p>রাদারফোর্ডের পরমাণু মডেলটি নিম্নরূপ—</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-01/cq-01/image-02.png\" alt=\"Question 1 image\" loading=\"lazy\"></p><p>(i)\tপ্রতিটি পরমাণুর কেন্দ্রস্থলে ধনাত্মক আধানযুক্ত একটি নিউক্লিয়াস থাকে।</p><p>(ii)\tপরমাণুর ভেতরের অংশকে কেন্দ্রীয় অংশ (নিউক্লিয়াস) এবং বাইরের অংশকে নিউক্লিয়াস বহির্ভূত অংশ বলে। পরমাণুর অভ্যন্তরস্থ বেশির ভাগ স্থানই ফাঁকা।</p><p>(iii)\tনিউক্লিয়াসের আকার সমগ্র পরমাণুর তুলনায় খুবই ক্ষুদ্র যেখানে পরমাণুর ব্যাস <span class=\"cq-math\">10<sup>−8</sup> cm</span> এবং নিউক্লিয়াসের ব্যাস <span class=\"cq-math\">10<sup>−13</sup> cm</span>।</p><p>(iv)\tপরমাণুর প্রায় সমস্ত ভর নিউক্লিয়াসে পুঞ্জীভূত থাকে। এই নিউক্লিয়াসের ভরই প্রায় সমস্ত পরমাণুর ভরের সমান হয়।</p><p>(v)\tইলেকট্রনগুলো নিউক্লিয়াসকে কেন্দ্র করে সর্বদা ঘুরতে থাকে। সৌরজগতের ন্যায় অর্থাৎ সূর্যকে কেন্দ্র করে যেভাবে গ্রহগুলো ঘুরে ঠিক তেমনি ইলেকট্রনগুলোও নিউক্লিয়াসকে কেন্দ্র করে সর্বদা ঘূর্ণায়মান। এই ঘূর্ণনের ফলে সৃষ্ট কেন্দ্রাভিমুখী বল (Centripetal force) এবং কেন্দ্রাবিমুখী বল (Centrifugal force) পরস্পর সমান থাকে বলে ইলেকট্রনগুলো নিউক্লিয়াসে পতিত হয় না।</p><p>(vi)\tসাধারণ অবস্থায় পরমাণুর চার্জ শূন্য। কারণ পরমাণুতে ইলেকট্রন ও প্রোটনের সংখ্যা সমান থাকে এবং তাদের চার্জ সমান কিন্তু বিপরীতধর্মী।</p>"
+        },
+        {
+          "num": 2,
+          "ref": "DB’17",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপক (I) ও (II) এর পরমাণু মডেলদ্বয়ের তুলনা কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-01/cq-02/image-01.png\" alt=\"Question 2 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) উদ্দীপকের পরমাণু মডেলটি বোর এর। বোর ও রাদারফোর্ডের পরমাণু মডেল বিবেচনা করলেই বোঝা যায় বোর পরমাণু মডেল অধিকতর উপযোগী।</p><p>(i)\tরাদারফোর্ড পরমাণু মডেলের ভিত্তি হলো আলফা (α) কণা বিচ্ছুরণ পরীক্ষা। অপরদিকে বোর পরমাণু মডেলের ভিত্তি হলো ম্যাক্স প্লাঙ্ক ও আইনস্টাইনের আলোক সম্পর্কীয় বিকিরণের কোয়ান্টাম তত্ত্বের সমন্বয়।</p><p>(ii)\tরাদারফোর্ড মডেলে ইলেকট্রনের কক্ষপথের আকার ও সংখ্যা সুস্পষ্ট করা হয়নি। এতে বলা হয়েছে নিউক্লিয়াসকে কেন্দ্র করে ইলেকট্রনগুলো গ্রহের মতো আবর্তন করে। অপরদিকে বোর মডেলে প্রতিটি ইলেকট্রন কয়েকটি নির্দিষ্ট মানের ব্যাসার্ধের বৃত্তাকার স্থায়ী কক্ষপথে নিউক্লিয়াসকে আবর্তন করে।</p><p>(iii)\tরাদারফোর্ড মডেলের স্থায়িত্বের কারণ দেখানো হয়েছে ধনাত্মক চার্জযুক্ত নিউক্লিয়াস ও ঋণাত্মক চার্জযুক্ত ইলেকট্রনের মধ্যকার স্থির বৈদ্যুতিক আকর্ষণজনিত কেন্দ্রমুখী বল কিন্তু সম্পূর্ণ ক্লাসিকাল মেকানিক্সের উপর প্রতিষ্ঠিত এ মডেল ইলেকট্রোম্যাগনেটিক থিওরি দ্বারা ধ্বসে পড়ে। কারণ বৃত্তাকার পথে ঘূর্ণায়মান ইলেকট্রনের ত্বরণ থাকে। কাজেই তড়িৎচৌম্বক বিকিরণ হয়ে ইলেকট্রন শক্তি হারিয়ে কেন্দ্রে পতিত হয়। অপর দিকে বোর মডেলের স্থায়িত্বের কারণ দেখানো হয়েছে কোনো নির্দিষ্ট শক্তিস্তরে ইলেকট্রন আবর্তনকালে শক্তির ক্ষয় বা বিকিরণ ঘটে না অর্থাৎ আবর্তনশীল ইলেকট্রনের ক্রমাগত শক্তি বিকিরণ সম্ভব নয়।</p><p>(iv)\tরাদারফোর্ড পরমাণু মডেলে পরমাণু দ্বারা সৃষ্ট বর্ণালি সম্পর্কে কোনো ধারণা দেয়া হয় নি। কিন্তু বোর মডেল অনুযায়ী ইলেকট্রন শক্তি শোষণ করে নিম্ন শক্তিস্তর থেকে উচ্চ শক্তিস্তরে এবং ঐ শোষিত শক্তি বিকিরণ করে পূর্বের নিম্ন শক্তিস্তরে ফিরে আসে। এরূপে শক্তির শোষণ ও বিকিরণের ফলে যথাক্রমে কালো বর্ণের শোষণ বর্ণালি এবং উজ্জ্বল বর্ণের বিচ্ছুরণ বর্ণালি সৃষ্টি করে।</p><p>সুতরাং উপরে বর্ণিত আলোচনা থেকে বলা যায় যে বোর মডেলই যথোপযুক্ত এবং তুলনামূলক উপযোগী।</p>"
+        },
+        {
+          "num": 3,
+          "ref": "Ctg.B’17",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "M-কণার সাহায্যে Q বস্তুটি শনাক্তকরণের মাধ্যমে পরমাণুর গঠন ব্যাখ্যা কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-01/cq-03/image-01.png\" alt=\"Question 3 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) এখানে Q হলো, পরমাণুর নিউক্লিয়াস। অপরদিকে M হলো α কণা বা হিলিয়াম নিউক্লিয়াস। এই M বা α কণা বিচ্ছুরণের সাহায্যে প্রদত্ত Q বস্তুটি শনাক্তকরণের মাধ্যমে পরমাণুর গঠন ব্যাখ্যা নিম্নে আলোচনা করা হলো-</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-01/cq-03/image-02.png\" alt=\"Question 3 image\" loading=\"lazy\"></p><p><strong>পরীক্ষার বর্ণনা:</strong> প্রচণ্ড শক্তিসম্পন্ন α − কণাসমূহকে একটি <span class=\"cq-math\">0.000004 cm</span> পুরুত্বের সোনার পাতের উপর নিক্ষেপ করা হলো এবং সোনার পাতের পেছনে জিংক সালফাইডের প্রলেপযুক্ত পর্দা রাখা হলো যার উপর পতিত α − কণা আলোকচ্ছটা সৃষ্টি করে।</p><p><strong>পর্যবেক্ষণ:</strong> (i) প্রায় 99% α − কণাই পাত ভেদ করে সোজাসুজি চলে যায় এবং ZnS পর্দাকে আলোকিত করে।</p><p>(ii) তবে মাত্র কয়েকটি α − কণার পথ বেঁকে যায়।</p><p>(iii) প্রায় 20,000 এর মধ্যে ১টি কণা সোজা বিপরীত দিকে ফিরে আসে।</p><p><strong>সিদ্ধান্ত:</strong></p><p>(i)\tপরমাণুর অধিকাংশ স্থানই ফাঁকা। যেহেতু α − কণার তুলনায় ইলেকট্রনের ভর অতি নগণ্য, সেহেতু এর ফাঁকা স্থানে ইলেকট্রন থাকতে পারে। তবে এরা α − কণার গতিপথের কোন পরিবর্তন ঘটাতে পারে না।</p><p>(ii)\tযেহেতু খুব কম সংখ্যক α − কণা বিপরীত দিকে ফিরে আসে, এতে প্রমাণিত হয় যে, ঐ α − কণা সোজাসুজি এবং বহু ভারী কোনো কিছুর সাথে সংঘর্ষে পতিত হয় এবং তা দ্বারা বিকর্ষিত হয়। অর্থাৎ পরমাণুর কেন্দ্রে পরমাণুর সমগ্র ভর অতি ক্ষুদ্র স্থান দখল করে আছে।</p><p>(iii)\tযেহেতু α − কণা ধনাত্মক চার্জযুক্ত সেহেতু পরমাণুর কেন্দ্র ও ধনাত্মক চার্জযুক্ত। ভারী ও ধনাত্মক চার্জযুক্ত এ কেন্দ্রকে নিউক্লিয়াস বলা হয়। সুতরাং উপরের বর্ণনানুসারে α − কণার বিচ্ছুরণ পরীক্ষার সাহায্যে Q বস্তু বা নিউক্লিয়াসকে শনাক্তকরণ করে সংশ্লিষ্ট পরমাণুর গঠন ব্যাখ্যা করা হলো।</p>"
+        }
+      ]
+    },
+    {
+      "id": "t-02",
+      "title": "T-02: বোর পরমাণু মডেল",
+      "questions": [
+        {
+          "num": 1,
+          "ref": "SB’23",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "পরমাণুর স্থায়িত্ব ব্যাখ্যায় উদ্দীপকের মডেলটি রাদারফোর্ডের পরমাণু মডেলের চেয়ে অধিক ফলপ্রসূ-ব্যাখ্যা কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-02/cq-01/image-01.png\" alt=\"Question 1 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) উদ্দীপকের পরমাণু মডেলটি বোর এর। বোর ও রাদারফোর্ডের পরমাণু মডেল বিবেচনা করলেই বোঝা যায় বোর পরমাণু মডেল অধিকতর উপযোগী।</p><p>(i)\tরাদারফোর্ড পরমাণু মডেলের ভিত্তি হলো আলফা (α) কণা বিচ্ছুরণ পরীক্ষা। অপরদিকে বোর পরমাণু মডেলের ভিত্তি হলো ম্যাক্স প্লাঙ্ক ও আইনস্টাইনের আলোক সম্পর্কীয় বিকিরণের কোয়ান্টাম তত্ত্বের সমন্বয়।</p><p>(ii)\tরাদারফোর্ড মডেলে ইলেকট্রনের কক্ষপথের আকার ও সংখ্যা সুস্পষ্ট করা হয়নি। এতে বলা হয়েছে নিউক্লিয়াসকে কেন্দ্র করে ইলেকট্রনগুলো গ্রহের মতো আবর্তন করে। অপরদিকে বোর মডেলে প্রতিটি ইলেকট্রন কয়েকটি নির্দিষ্ট মানের ব্যাসার্ধের বৃত্তাকার স্থায়ী কক্ষপথে নিউক্লিয়াসকে আবর্তন করে।</p><p>(iii)\tরাদারফোর্ড মডেলের স্থায়িত্বের কারণ দেখানো হয়েছে ধনাত্মক চার্জযুক্ত নিউক্লিয়াস ও ঋণাত্মক চার্জযুক্ত ইলেকট্রনের মধ্যকার স্থির বৈদ্যুতিক আকর্ষণজনিত কেন্দ্রমুখী বল কিন্তু সম্পূর্ণ ক্লাসিকাল মেকানিক্সের উপর প্রতিষ্ঠিত এ মডেল ইলেকট্রোম্যাগনেটিক থিওরি দ্বারা ধ্বসে পড়ে। কারণ বৃত্তাকার পথে ঘূর্ণায়মান ইলেকট্রনের ত্বরণ থাকে। কাজেই তড়িৎচৌম্বক বিকিরণ হয়ে ইলেকট্রন শক্তি হারিয়ে কেন্দ্রে পতিত হয়। অপর দিকে বোর মডেলের স্থায়িত্বের কারণ দেখানো হয়েছে কোনো নির্দিষ্ট শক্তিস্তরে ইলেকট্রন আবর্তনকালে শক্তির ক্ষয় বা বিকিরণ ঘটে না অর্থাৎ আবর্তনশীল ইলেকট্রনের ক্রমাগত শক্তি বিকিরণ সম্ভব নয়।</p><p>(iv)\tরাদারফোর্ড পরমাণু মডেলে পরমাণু দ্বারা সৃষ্ট বর্ণালি সম্পর্কে কোনো ধারণা দেয়া হয় নি। কিন্তু বোর মডেল অনুযায়ী ইলেকট্রন শক্তি শোষণ করে নিম্ন শক্তিস্তর থেকে উচ্চ শক্তিস্তরে এবং ঐ শোষিত শক্তি বিকিরণ করে পূর্বের নিম্ন শক্তিস্তরে ফিরে আসে। এরূপে শক্তির শোষণ ও বিকিরণের ফলে যথাক্রমে কালো বর্ণের শোষণ বর্ণালি এবং উজ্জ্বল বর্ণের বিচ্ছুরণ বর্ণালি সৃষ্টি করে।</p><p>সুতরাং উপরে বর্ণিত আলোচনা থেকে বলা যায় যে বোর মডেলই যথোপযুক্ত এবং তুলনামূলক উপযোগী।</p>"
+        },
+        {
+          "num": 2,
+          "ref": "BB’22",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "A এবং B মডেলের মধ্যে কোনটি অধিকতর উপযোগী বলে মনে কর—বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-02/cq-02/image-01.png\" alt=\"Question 2 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) উদ্দীপকের পরমাণু মডেলটি বোর এর। বোর ও রাদারফোর্ডের পরমাণু মডেল বিবেচনা করলেই বোঝা যায় বোর পরমাণু মডেল অধিকতর উপযোগী।</p><p>(i)\tরাদারফোর্ড পরমাণু মডেলের ভিত্তি হলো আলফা (α) কণা বিচ্ছুরণ পরীক্ষা। অপরদিকে বোর পরমাণু মডেলের ভিত্তি হলো ম্যাক্স প্লাঙ্ক ও আইনস্টাইনের আলোক সম্পর্কীয় বিকিরণের কোয়ান্টাম তত্ত্বের সমন্বয়।</p><p>(ii)\tরাদারফোর্ড মডেলে ইলেকট্রনের কক্ষপথের আকার ও সংখ্যা সুস্পষ্ট করা হয়নি। এতে বলা হয়েছে নিউক্লিয়াসকে কেন্দ্র করে ইলেকট্রনগুলো গ্রহের মতো আবর্তন করে। অপরদিকে বোর মডেলে প্রতিটি ইলেকট্রন কয়েকটি নির্দিষ্ট মানের ব্যাসার্ধের বৃত্তাকার স্থায়ী কক্ষপথে নিউক্লিয়াসকে আবর্তন করে।</p><p>(iii)\tরাদারফোর্ড মডেলের স্থায়িত্বের কারণ দেখানো হয়েছে ধনাত্মক চার্জযুক্ত নিউক্লিয়াস ও ঋণাত্মক চার্জযুক্ত ইলেকট্রনের মধ্যকার স্থির বৈদ্যুতিক আকর্ষণজনিত কেন্দ্রমুখী বল কিন্তু সম্পূর্ণ ক্লাসিকাল মেকানিক্সের উপর প্রতিষ্ঠিত এ মডেল ইলেকট্রোম্যাগনেটিক থিওরি দ্বারা ধ্বসে পড়ে। কারণ বৃত্তাকার পথে ঘূর্ণায়মান ইলেকট্রনের ত্বরণ থাকে। কাজেই তড়িৎচৌম্বক বিকিরণ হয়ে ইলেকট্রন শক্তি হারিয়ে কেন্দ্রে পতিত হয়। অপর দিকে বোর মডেলের স্থায়িত্বের কারণ দেখানো হয়েছে কোনো নির্দিষ্ট শক্তিস্তরে ইলেকট্রন আবর্তনকালে শক্তির ক্ষয় বা বিকিরণ ঘটে না অর্থাৎ আবর্তনশীল ইলেকট্রনের ক্রমাগত শক্তি বিকিরণ সম্ভব নয়।</p><p>(iv)\tরাদারফোর্ড পরমাণু মডেলে পরমাণু দ্বারা সৃষ্ট বর্ণালি সম্পর্কে কোনো ধারণা দেয়া হয় নি। কিন্তু বোর মডেল অনুযায়ী ইলেকট্রন শক্তি শোষণ করে নিম্ন শক্তিস্তর থেকে উচ্চ শক্তিস্তরে এবং ঐ শোষিত শক্তি বিকিরণ করে পূর্বের নিম্ন শক্তিস্তরে ফিরে আসে। এরূপে শক্তির শোষণ ও বিকিরণের ফলে যথাক্রমে কালো বর্ণের শোষণ বর্ণালি এবং উজ্জ্বল বর্ণের বিচ্ছুরণ বর্ণালি সৃষ্টি করে।</p><p>সুতরাং উপরে বর্ণিত আলোচনা থেকে বলা যায় যে বোর মডেলই যথোপযুক্ত এবং তুলনামূলক উপযোগী।</p>"
+        },
+        {
+          "num": 3,
+          "ref": "DB’19",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "বোর তত্ত্বের সাহায্যে ‘Y’ মৌলের বর্ণালি ব্যাখ্যা করা যাবে কী? মতামত দাও।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><span class=\"cq-math\">1Y</span> ও <span class=\"cq-math\">24Z</span> দুটি মৌল। যেখানে ‘Y’ ও ‘Z’ প্রচলিত অর্থ বহন করে না।</p>",
+          "answer": "<p>(ঘ) উদ্দীপকের ‘Y’ মৌলটি ‘H’ কে নির্দেশ করে। বোর মডেলের ধারণামতে, যখন কোনো হাইড্রোজেন পরমাণুকে তার আয়নীকরণ শক্তি অপেক্ষা বেশি শক্তি প্রদান করা হয় তখন হাইড্রোজেনের ইলেকট্রনটি প্রয়োজনীয় শক্তি শোষণ করে উচ্চতর শক্তিস্তরে গমন করে। এক্ষেত্রে শক্তির পরিমাণের উপর ভিত্তি করে ইলেকট্রনটি দ্বিতীয়, তৃতীয়, চতুর্থ শক্তিস্তরের সমদূরবর্তী দূরত্বে চলে যেতে পারে। অতঃপর যদি শক্তি অপসারণ করা হয় তাতে ইলেকট্রন উচ্চস্তর থেকে নিম্নশক্তিস্তরে ফিরতে থাকে। এ সময় শোষিত আলোক রশ্মি বিচ্ছুরিত হয়ে হাইড্রোজেনের বিচ্ছুরণ বর্ণালি সৃষ্টি করে। দুই শক্তিস্তরের শক্তির পার্থক্য থেকে বিকিরিত আলোর তরঙ্গদৈর্ঘ্যের সমীকরণ হবে নিম্নরূপ-</p><p><span class=\"cq-math\"><span class=\"cq-frac\"><span>1</span><span>λ</span></span>=R<sub>H</sub><span class=\"cq-frac\"><span>1</span><span>n<sub>1</sub><sup>2</sup></span></span>−<span class=\"cq-frac\"><span>1</span><span>n<sub>2</sub><sup>2</sup></span></span>; R<sub>H</sub>=109678 cm<sup>−1</sup></span></p><p>এখানে, <span class=\"cq-math\">R<sub>H</sub></span> = রিডবার্গ ধ্রুবক।</p><p>ইলেকট্রনটি কত তম শক্তিস্তরে প্রত্যাবর্তন করে অর্থাৎ <span class=\"cq-math\">n<sub>1</sub></span> এর মান অনুসারে বর্ণালি সিরিজের নামকরণ করা হয়। যেমন, <span class=\"cq-math\">n<sub>1</sub>=1</span> হলে লাইম্যান সিরিজ; <span class=\"cq-math\">n<sub>1</sub>=2</span> হলে বামার সিরিজ; তদ্রুপ <span class=\"cq-math\">n<sub>1</sub>=3, 4, 5, 6</span> হলে যথাক্রমে প্যাশ্চেন, ব্রাকেট, ফুন্ড, হামফ্রিস সিরিজ পাওয়া যায়।</p>"
+        },
+        {
+          "num": 4,
+          "ref": "Ctg.B’17",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের ইলেকট্রনের কৌণিক ভরবেগ কত নির্ণয় কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-02/cq-04/image-01.png\" alt=\"Question 4 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) কৌণিক ভরবেগের সূত্র অনুসারে আমরা জানি,</p><p><span class=\"cq-math\">mvr=<span class=\"cq-frac\"><span>nh</span><span>2π</span></span>  (i)</span></p><p>অর্থাৎ কৌণিক ভরবেগের মান <span class=\"cq-math\"><span class=\"cq-frac\"><span>h</span><span>2π</span></span></span> এর অখণ্ড-গুণিতকের সমানুপাতিক।</p><p>যেখানে, <span class=\"cq-math\">n</span> = প্রধান শক্তিস্তরের সংখ্যা; <span class=\"cq-math\">h</span> = প্ল্যাঙ্কের ধ্রুবক</p><p>অর্থাৎ <span class=\"cq-math\">mvr=<span class=\"cq-frac\"><span>nh</span><span>2π</span></span></span> যেখানে <span class=\"cq-math\">n=0, 1, 2, 3, …</span></p><p>এখানে ইলেকট্রনটি ১ম শক্তিস্তরে অবস্থিত বিধায়, (i) নং সমীকরণে <span class=\"cq-math\">n=1</span> বসিয়ে পাই,</p><p><span class=\"cq-math\">mvr=<span class=\"cq-frac\"><span>h</span><span>2π</span></span>=<span class=\"cq-frac\"><span>6.626×10<sup>−34</sup> Js</span><span>2π</span></span>=1.05×10<sup>−34</sup> Js</span></p><p>∴ কৌণিক ভরবেগ <span class=\"cq-math\">=1.05×10<sup>−34</sup> Js</span></p>"
+        },
+        {
+          "num": 5,
+          "ref": "BB’17",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের আলোকে পরমাণুর গঠন সম্পর্কিত মডেলটি আলোচনা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-02/cq-05/image-01.png\" alt=\"Question 5 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের আলোকে পরমাণু গঠন সম্পর্কিত মডেলটি ‘বোর পরমাণু মডেল’ নামে পরিচিত। তাঁর এ মডেল ম্যাক্স প্লাঙ্ক উপস্থাপিত ‘বিকিরণের কোয়ান্টাম তত্ত্বের’ উপর প্রতিষ্ঠিত। এ তত্ত্বানুসারে, “কোন বস্তু বিচ্ছিন্নভাবে এক নির্দিষ্ট পরিমাণ বা তার সরল গুণিতকের সমান শক্তি বিকিরণ বা শোষণ করে।” কোয়ান্টাম তত্ত্বের উপর প্রতিষ্ঠিত বোর মডেলের উল্লেখযোগ্য স্বীকার্যসমূহ হলো :</p><p>(i)\t<strong>শক্তিস্তর সম্পর্কিত প্রস্তাব:</strong> পরমাণুর ইলেকট্রনসমূহ নির্দিষ্ট শক্তির কতগুলো বৃত্তাকার স্থায়ী কক্ষপথে নিউক্লিয়াসের চতুর্দিকে আবর্তন করে। এসব কক্ষপথে আবর্তনের সময় ইলেকট্রন কোন শক্তি শোষণ বা বিকিরণ করে না। এ কক্ষপথগুলো শক্তিস্তর নামে পরিচিত। নিউক্লিয়াস থেকে ক্রমান্বয়ে দূরবর্তী শক্তিস্তরসমূহকে ১ম, ২য়, ৩য় প্রভৃতি শক্তিস্তর বলা হয়। প্রত্যেক শক্তিস্তর নির্দিষ্ট কোয়ান্টাম (শক্তির ন্যূনতম একক) শক্তি সম্পন্ন। যে শক্তিস্তর নিউক্লিয়াস থেকে যতো বেশি দূরে তার শক্তি ততো অধিক (<span class=\"cq-math\">1&lt;2&lt;3&lt;4&lt;5…</span>)। শক্তিস্তর সূচক এ সংখ্যাগুলোকে প্রধান কোয়ান্টাম সংখ্যা (<span class=\"cq-math\">n=1, 2, 3</span>) বলে।</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-02/cq-05/image-02.png\" alt=\"Question 5 image\" loading=\"lazy\"></p><p>(ii)\t<strong>কৌণিক ভরবেগ সম্পর্কিত প্রস্তাব :</strong> একটি নির্দিষ্ট শক্তিস্তরে পরিক্রমণরত ইলেকট্রনের কৌণিক ভরবেগ নির্দিষ্ট এবং তা <span class=\"cq-math\"><span class=\"cq-frac\"><span>h</span><span>2π</span></span></span> এর গুণিতক। অর্থাৎ, কৌণিক ভরবেগ</p><p><span class=\"cq-math\">mvr=<span class=\"cq-frac\"><span>nh</span><span>2π</span></span></span></p><p>এখানে, <span class=\"cq-math\">m</span> = ইলেকট্রনের ভর; <span class=\"cq-math\">v</span> = ইলেকট্রনের গতিবেগ; <span class=\"cq-math\">r</span> = শক্তিস্তরের ব্যাসার্ধ; <span class=\"cq-math\">n=1, 2, 3</span> প্রভৃতি শক্তিস্তর প্রকাশ করে; <span class=\"cq-math\">h</span> = প্ল্যাঙ্কের ধ্রুবক।</p><p>(iii)\t<strong>শক্তির বিকিরণ সম্পর্কিত প্রস্তাব:</strong> ইলেকট্রন একটি শক্তিস্তর থেকে অপর শক্তিস্তরে স্থানান্তরিত হলে শক্তির শোষণ বা বিকিরণ ঘটে। ইলেকট্রন উচ্চ শক্তিস্তর থেকে নিম্ন শক্তিস্তরে স্থানান্তরিত হলে শক্তির বিকিরণ এবং নিম্ন শক্তিস্তর থেকে উচ্চ শক্তিস্তরে স্থানান্তর ঘটলে শক্তির শোষণ হয়। শোষিত বা বিকিরিত শক্তিকে (<span class=\"cq-math\">ΔE</span>) নিম্নরূপে দেখানো যায়।</p><p><span class=\"cq-math\">ΔE=E<sub>2</sub>−E<sub>1</sub>=hν</span></p><p>এখানে, <span class=\"cq-math\">h</span> = প্ল্যাঙ্কের ধ্রুবক, <span class=\"cq-math\">ν</span> = ফ্রিকুয়েন্সি, <span class=\"cq-math\">E<sub>1</sub></span> = নিম্ন শক্তিস্তর এবং <span class=\"cq-math\">E<sub>2</sub></span> = উচ্চ শক্তিস্তর। চিত্রের মডেলে প্রদত্ত ইলেকট্রন নিম্ন শক্তিস্তর হতে উচ্চ শক্তিস্তরে স্থানান্তরিত হয় এবং এক্ষেত্রে শক্তির শোষণ ঘটে।</p>"
+        }
+      ]
+    },
+    {
+      "id": "t-03",
+      "title": "T-03: কোয়ান্টাম সংখ্যা, ইলেকট্রন বিন্যাস ও অরবিটাল",
+      "questions": [
+        {
+          "num": 1,
+          "ref": "DB’23",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "কোয়ান্টাম সংখ্যাসমূহের মান হিসেব করে D শক্তিস্তরের ইলেকট্রন সংখ্যা নির্ণয় কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-01/image-01.png\" alt=\"Question 1 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 2,
+          "ref": "Ctg.B’23",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের বহিঃস্থ শেলে সর্বোচ্চ ইলেকট্রন ধারণক্ষমতা কোয়ান্টাম সংখ্যাসমূহের আলোকে নির্ণয় কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-02/image-01.png\" alt=\"Question 2 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 3,
+          "ref": "BB’23",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "Y মৌলের জন্য 20-তম ও 26-তম ইলেকট্রন দুটি পলির বর্জন নীতি অনুসরণ করে কিনা? বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<table><tbody><tr><td><p><strong>মৌল</strong></p></td><td><p><strong>পারমাণবিক সংখ্যা</strong></p></td></tr><tr><td><p><strong>X</strong></p></td><td><p><strong>1</strong></p></td></tr><tr><td><p><strong>Y</strong></p></td><td><p><strong>26</strong></p></td></tr></tbody></table><p>[এখানে X ও Y মৌলের প্রতীকের প্রচলিত অর্থ বহন করে না।]</p>",
+          "answer": "<p>(ঘ) <strong>পলির বর্জন নীতি:</strong> একই পরমাণুর দুটি ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যার মান কখনো সমান হতে পারেনা। অর্থাৎ সর্বোচ্চ তিনটি কোয়ান্টাম সংখ্যার মান একই হলেও ৪র্থটি ভিন্ন হবে।</p><p>উদ্দীপকে X হলো 26 পারমাণবিক সংখ্যাবিশিষ্ট মৌল আয়রন।</p><p>আমরা Fe এর ইলেকট্রন বিন্যাস করে 20 ও 26 তম ইলেকট্রন এর চারটি কোয়ান্টাম সংখ্যার মান দেখি:</p><p><span class=\"cq-math\">26Fe→1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>2</sup></span></p><p><strong>20 তম ইলেকট্রন এর জন্য:</strong> <span class=\"cq-math\">n=4, l=0, m=0, s=−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p><strong>26 তম ইলেকট্রন এর জন্য:</strong> <span class=\"cq-math\">n=3, l=2, m=−2, s=−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>এখানে দেখা যাচ্ছে স্পিন কোয়ান্টাম সংখ্যার মান একই হলেও অন্যগুলো ভিন্ন। অতএব ইলেকট্রন দুটি পলির বর্জন নীতি সমর্থন করে।</p>"
+        },
+        {
+          "num": 4,
+          "ref": "CB’23",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপক (ii) এর মৌলটির সর্বশেষ শক্তিস্তরের ইলেকট্রন বিন্যাস পলির বর্জন নীতি সমর্থন করে কিনা? বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p>(i)\tH এর পারমাণবিক বর্ণালির প্যাশ্চেন সিরিজ</p><p>(ii)\t<span class=\"cq-math\">X<sup>2+</sup>→(n−1)d<sup>10</sup>, n=4</span></p>",
+          "answer": "<p>(ঘ) উদ্দীপকের ক্ষেত্রে</p><p><span class=\"cq-math\">X<sup>2+</sup>→(n−1)d<sup>10</sup>, n=4</span></p><p><span class=\"cq-math\">⇒ X<sup>2+</sup>→3d<sup>10</sup></span></p><p><span class=\"cq-math\">∴ X→3d<sup>10</sup>4s<sup>2</sup></span></p><p>∴ মৌলটি হলো Zn</p><p>Zn এর সর্বশেষ শক্তিস্তর হলো 4s</p><p><strong>পলির বর্জন নীতি:</strong> একই পরমাণুতে যে কোনো দুটি ইলেকট্রন এর জন্য চারটি কোয়ান্টাম সংখ্যার মান কখনো সমান হতে পারে না। অর্থাৎ, যদি দুইটি ইলেকট্রন এর যেকোনো তিনটি কোয়ান্টাম সংখ্যা একই হয় তবে ৪র্থ কোয়ান্টাম সংখ্যা অবশ্যই ভিন্ন হবে।</p><p>Zn এর সর্বশেষ শক্তিস্তরের ইলেকট্রন এর কোয়ান্টাম সংখ্যা:</p><table><tbody><tr><td></td><td><p><strong>n</strong></p></td><td><p><strong>l</strong></p></td><td><p><strong>m</strong></p></td><td><p><strong>s</strong></p></td></tr><tr><td><p><strong>১ম ইলেকট্রন</strong></p></td><td><p><strong>4</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>২য় ইলেকট্রন</strong></p></td><td><p><strong>4</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr></tbody></table><p>সুতরাং ১ম তিনটি কোয়ান্টাম সংখ্যার মান একই হলেও ৪র্থটি ভিন্ন তাই Zn এর সর্বশেষ শক্তিস্তরের ইলেকট্রন বিন্যাস পলির বর্জন নীতি সমর্থন করে।</p>"
+        },
+        {
+          "num": 5,
+          "ref": "Din.B’23",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "A মৌলের d ইলেকট্রনসমূহের শুধুমাত্র একটি কোয়ান্টাম সংখ্যায় ভিন্নতা থাকে— ব্যাখ্যা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p>A মৌলের ইলেকট্রন বিন্যাস = <span class=\"cq-math\">[Ar] 3d<sup>5</sup>4s<sup>1</sup></span>; 25° সে. তাপমাত্রায় 10 মি.লি. <span class=\"cq-math\">4.5×10<sup>−3</sup> M</span> <span class=\"cq-math\">A(NO<sub>3</sub>)<sub>3</sub></span> দ্রবণে 1 মি.লি. 0.1 M KOH দ্রবণ যোগ করা হলো। 25° সে. তাপমাত্রায় <span class=\"cq-math\">A(OH)<sub>3</sub></span> এর দ্রাব্যতা গুণফল <span class=\"cq-math\">6.7×10<sup>−31</sup></span>।</p>",
+          "answer": "<p>(গ) উদ্দীপকের A মৌলের ইলেকট্রন বিন্যাস:</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-05/image-01.png\" alt=\"Question 5 image\" loading=\"lazy\"></p><p>পাউলির বর্জন নীতি অনুসারে একই পরমাণুতে দুটি ইলেকট্রনের চারটি কোয়ান্টাম সংখ্যার মান কখনো সমান থাকে না। কমপক্ষে যে কোনো একটির মান অসমান হয়। A মৌলের d অরবিটালের ইলেকট্রনসমূহের জন্য:</p><table><tbody><tr><td><p><strong>ইলেকট্রন নাম্বার</strong></p></td><td><p><strong>n</strong></p></td><td><p><strong>l</strong></p></td><td><p><strong>m</strong></p></td><td><p><strong>s</strong></p></td></tr><tr><td><p><strong>20- তম</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>2</strong></p></td><td><p><span class=\"cq-math\">−2</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>21- তম</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>2</strong></p></td><td><p><span class=\"cq-math\">−1</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>22- তম</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>2</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>23- তম</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>2</strong></p></td><td><p><span class=\"cq-math\">+1</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>24- তম</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>2</strong></p></td><td><p><span class=\"cq-math\">+2</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr></tbody></table><p><span class=\"cq-math\">3d<sup>5</sup></span> এর প্রত্যেক ইলেকট্রনসমূহের জন্য <span class=\"cq-math\">n, l</span> এবং <span class=\"cq-math\">s</span> এর মানসমূহ 3, 2 এবং <span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span> হয় কিন্তু <span class=\"cq-math\">m</span> এর মান 3d অরবিটালের 5টি ইলেকট্রনের জন্য ভিন্ন ভিন্ন। তাই A মৌলের d ইলেকট্রনসমূহের শুধুমাত্র একটি কোয়ান্টাম সংখ্যায় তথা চৌম্বকীয় কোয়ান্টাম সংখ্যায় ভিন্নতা থাকে।</p>"
+        },
+        {
+          "num": 6,
+          "ref": "MB’23",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "‘X’ পরমাণুর ইলেকট্রন বিন্যাস আউফবাউ নীতির ব্যতিক্রম—ব্যাখ্যা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p>(i)\t<span class=\"cq-math\">29X</span></p><p>(ii)\t</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-06/image-01.png\" alt=\"Question 6 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের X মৌলটি কপার। এর ইলেকট্রন বিন্যাস <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup></span></p><p>আমরা জানি, সমশক্তিসম্পন্ন অরবিটালসমূহ অর্ধপূর্ণ বা সম্পূর্ণভাবে ইলেকট্রন দ্বারা পূর্ণ হলে সে ইলেকট্রন বিন্যাস সুস্থিতি অর্জন করে। অর্থাৎ <span class=\"cq-math\">np<sup>3</sup>, np<sup>6</sup>, nd<sup>5</sup>, nd<sup>10</sup>, nf<sup>7</sup></span> এবং <span class=\"cq-math\">nf<sup>14</sup></span> ইলেকট্রন বিন্যাস অরবিটালের পূর্ণ ও অর্ধপূর্ণতার কারণে সুস্থিতি লাভ করে। তাই Cu অর্থাৎ, A এর সর্বশেষ ইলেকট্রন টি 4s এ না গিয়ে 3d তে প্রবেশ করে। অর্থাৎ আউফবাউ নীতির ব্যতিক্রম দেখা যায়।</p>"
+        },
+        {
+          "num": 7,
+          "ref": "DB’22",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের ইলেকট্রন বিন্যাসটি ব্যতিক্রমধর্মী—ব্যাখ্যা কর।",
+              "marks": "৩"
+            },
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপকের d উপশক্তি স্তরে বিদ্যমান ইলেকট্রনগুলোর অন্যান্য কোয়ান্টাম সংখ্যাসমূহ অভিন্ন হলেও ম্যাগনেটিক কোয়ান্টাম সংখ্যা ভিন্ন।—উক্তিটি বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p>………………… <span class=\"cq-math\">(n−1)d<sup>5</sup>ns<sup>1</sup></span>  [<span class=\"cq-math\">n=4</span>]</p>",
+          "answer": "<p>(গ) উদ্দীপক অনুসারে, <span class=\"cq-math\">n=4</span></p><p>ইলেকট্রন বিন্যাস = <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup></span></p><p>মৌলটি ক্রোমিয়াম <span class=\"cq-math\">24Cr</span>।</p><p>আউফবাউ নীতি অনুসারে, Cr এর ইলেকট্রন বিন্যাসে 4s অরবিটাল পূর্ণ করে তারপর 3d অরবিটালে ইলেকট্রন প্রবেশ করার কথা ছিল। কিন্তু অরবিটালের স্থিতিশীলতার জন্য ইলেকট্রন বিন্যাসে ব্যতিক্রম ঘটে।</p><p>Cr এর <span class=\"cq-math\">3d<sup>4</sup></span> এর চেয়ে <span class=\"cq-math\">3d<sup>5</sup></span> অর্থাৎ অর্ধপূর্ণ ইলেকট্রন অবস্থায় 3d অধিক স্থিতিশীল পাশাপাশি <span class=\"cq-math\">4s<sup>1</sup></span> ও অর্ধপূর্ণ ইলেকট্রন থাকায় Cr এর উক্ত বিন্যাসটি অধিক স্থিতিশীল। তাই 4s এর একটি ইলেকট্রন 3d অরবিটালে গিয়ে অধিক স্থিতিশীল অবস্থায় বিরাজ করে।</p><p>(ঘ) উদ্দীপকের Cr মৌলের <span class=\"cq-math\">3d<sup>5</sup></span> উপশক্তিস্তরে বিদ্যমান ইলেকট্রনগুলোর অপর তিনটি কোয়ান্টাম সংখ্যা একই হলেও ম্যাগনেটিক কোয়ান্টাম সংখ্যা ভিন্ন। নিচে তা ব্যাখ্যা করা হলো:</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-07/image-01.png\" alt=\"Question 7 image\" loading=\"lazy\"></p><p><span class=\"cq-math\">3d<sup>5</sup></span> এর প্রত্যেক ইলেকট্রনের জন্য প্রধান কোয়ান্টাম সংখ্যা, <span class=\"cq-math\">n=3</span> এবং সহকারী কোয়ান্টাম সংখ্যা, <span class=\"cq-math\">l=2</span> হবে।</p><p><span class=\"cq-math\">3d<sup>5</sup></span> এর 5 টি ইলেকট্রনের জন্য ম্যাগনেটিক কোয়ান্টাম সংখ্যা হবে <span class=\"cq-math\">m=−2, −1, 0, +1, +2</span> এবং <span class=\"cq-math\">3d<sup>5</sup></span> এর 5টি ইলেকট্রনই ঊর্ধ্বমুখী স্পিনরত অর্থাৎ এদের প্রত্যেকেরই স্পিন কোয়ান্টাম সংখ্যা <span class=\"cq-math\">s=+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span> সুতরাং বলা যায়, <span class=\"cq-math\">3d<sup>5</sup></span> এর প্রত্যেকটি ইলেকট্রনের প্রধান কোয়ান্টাম সংখ্যা, সহকারী কোয়ান্টাম সংখ্যা ও স্পিন কোয়ান্টাম সংখ্যা একই। কিন্তু ম্যাগনেটিক কোয়ান্টাম সংখ্যা ভিন্ন। তাই বলা যায়, প্রশ্নোক্ত উক্তিটি যথার্থ।</p>"
+        },
+        {
+          "num": 8,
+          "ref": "DB’22",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের সর্ববহিঃস্থ শেলের সর্বাধিক ইলেকট্রন ধারণ ক্ষমতা l ও m এর মান নির্ণয়পূর্বক হিসাব কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-08/image-01.png\" alt=\"Question 8 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 9,
+          "ref": "RB’22",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের E মৌলের তৃতীয় ও সর্বশেষ ইলেকট্রনের জন্য পলির বর্জন নীতির প্রয়োগ দেখাও।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-09/image-01.png\" alt=\"Question 9 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের E মৌলটির পারমাণবিক সংখ্যা 8 যেটি নির্দেশ করে অক্সিজেন (O)। নিচে O এর তৃতীয় ও সর্বশেষ ইলেকট্রনের জন্য পলির বর্জন নীতির প্রয়োগ দেখানো হলো:–</p><p><strong>O এর ইলেকট্রন বিন্যাস:</strong></p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-09/image-02.png\" alt=\"Question 9 image\" loading=\"lazy\"></p><p>তৃতীয় ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যা হলো: <span class=\"cq-math\">n=2, l=0, m=0, s=+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>এবং সর্বশেষ বা অষ্টম ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যা হলো: <span class=\"cq-math\">n=2, l=1, m=−1, s=−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>পলির বর্জন নীতি হতে পাই, একই পরমাণুতে দুটি ইলেকট্রনের চারটি কোয়ান্টাম সংখ্যার মান সমান হতে পারেনা। তৃতীয় এবং সর্বশেষ ইলেকট্রনের জন্য <span class=\"cq-math\">n</span> এর মান 2 যা উভয়েরই একই। <span class=\"cq-math\">l, m</span> ও <span class=\"cq-math\">s</span> এর মানে পার্থক্য আছে। অর্থাৎ চারটি কোয়ান্টাম সংখ্যা তৃতীয় ও সর্বশেষ ইলেকট্রনের জন্য সমান নয়।</p>"
+        },
+        {
+          "num": 10,
+          "ref": "RB’22",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের আলোকে সর্বশেষ কক্ষপথের অরবিটাল সংখ্যা নির্ণয়পূর্বক সর্বোচ্চ ধারণকৃত ইলেকট্রন সংখ্যা কোয়ান্টাম সংখ্যার সাহায্যে হিসাব কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-10/image-01.png\" alt=\"Question 10 image\" loading=\"lazy\"></p><p>[N শেল থেকে ইলেকট্রন ধাপান্তরের সময় বিকিরিত রশ্মির ফোটনের শক্তি <span class=\"cq-math\">1.45×10<sup>−18</sup> kJ</span>]</p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 11,
+          "ref": "SB’22",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের ‘ক’ মৌলটির যোজ্যতা স্তরের ইলেকট্রন বিন্যাস হুন্ডের নিয়ম অনুসারে করে সর্বশেষ ইলেকট্রনদ্বয়ের চারটি কোয়ান্টাম সংখ্যার মান হিসাব কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-11/image-01.png\" alt=\"Question 11 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) ক- মৌলটি হলো সালফার (S) হুন্ডের নিয়মানুসারে ইলেকট্রন বিন্যাস</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-11/image-02.png\" alt=\"Question 11 image\" loading=\"lazy\"></p><p>সর্বশেষ ইলেকট্রনদ্বয়ের অবস্থান <span class=\"cq-math\">3p<sub>z</sub></span> ও <span class=\"cq-math\">3p<sub>x</sub></span> অরবিটালে। 15 ও 16 নম্বর ইলেকট্রন এদের চারটি কোয়ান্টাম সংখ্যা হলো:</p><table><tbody><tr><td></td><td><p><strong>n</strong></p></td><td><p><strong>l</strong></p></td><td><p><strong>m</strong></p></td><td><p><strong>s</strong></p></td></tr><tr><td><p><strong>15 তম ইলেকট্রন</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>1</strong></p></td><td><p><span class=\"cq-math\">+1</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>16 তম ইলেকট্রন</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>1</strong></p></td><td><p><span class=\"cq-math\">−1</span></p></td><td><p><span class=\"cq-math\">−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr></tbody></table><p>ধরে, <span class=\"cq-math\">p<sub>x</sub></span> = −1, <span class=\"cq-math\">p<sub>y</sub></span> = 0, <span class=\"cq-math\">p<sub>z</sub></span> = +1</p>"
+        },
+        {
+          "num": 12,
+          "ref": "CB’22",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "e1 এবং e2 এর ক্ষেত্রে পলির বর্জন নীতি যাচাই কর।",
+              "marks": "৩"
+            },
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপকের ছাত্রের লিখা ইলেকট্রন বিন্যাস দুটির সঠিকতা উপযুক্ত কারণসহ বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p>একজন ছাত্র A ও B এর নিম্নরূপ দুটি ইলেকট্রন বিন্যাস লিখল:</p><p>A(19) = <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>1</sup></span> (আউফবাউ নিয়মে)</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-12/image-01.png\" alt=\"Question 12 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) পলির বর্জন নীতি অনুসারে, একই মৌলের যেকোনো দুইটি ইলেকট্রনের কোয়ান্টাম সংখ্যার সবগুলো মান সমান হবে না।</p><p><span class=\"cq-math\">e<sub>1</sub></span> হচ্ছে B(7) এর প্রথম ইলেকট্রন এবং <span class=\"cq-math\">e<sub>2</sub></span> হচ্ছে B(7) এর 7 তম ইলেকট্রন। এদের কোয়ান্টাম সংখ্যার মানসমূহ।</p><table><tbody><tr><td></td><td><p><strong>n</strong></p></td><td><p><strong>l</strong></p></td><td><p><strong>m</strong></p></td><td><p><strong>s</strong></p></td></tr><tr><td><p><span class=\"cq-math\">e<sub>1</sub></span></p></td><td><p><strong>1</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><span class=\"cq-math\">e<sub>2</sub></span></p></td><td><p><strong>2</strong></p></td><td><p><strong>1</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr></tbody></table><p>এখানে <span class=\"cq-math\">e<sub>1</sub></span> এবং <span class=\"cq-math\">e<sub>2</sub></span> এর সবগুলো কোয়ান্টাম সংখ্যার মান সমান নয়। সুতরাং এরা পলির বর্জন নীতি মেনে চলে।</p><p>(ঘ) A(19) = <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>1</sup></span> আউফবাউ নীতি লঙ্ঘন করে। আউফবাউ নীতি অনুসারে ইলেকট্রনসমূহ নিম্নশক্তির অরবিটাল পূর্ণ করে পরবর্তীতে উচ্চশক্তির অরবিটালে যাবে। সেক্ষেত্রে ইলেকট্রন বিন্যাস হবে,</p><p><span class=\"cq-math\">A(19)→1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 4s<sup>1</sup> 3d<sup>0</sup></span></p><p>আবার, B(7) এর ক্ষেত্রে হুন্ডের নিয়মানুযায়ী ইলেকট্রনসমূহের সর্বাধিক সংখ্যক বিজোড় অবস্থায় থাকার কথা যা ছাত্রটি লেখেনি। প্রকৃতপক্ষে বিন্যাসটি হবে,</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-12/image-02.png\" alt=\"Question 12 image\" loading=\"lazy\"></p><p>তাই বলা যায়, উদ্দীপকের ছাত্রের লেখা ইলেকট্রন বিন্যাসদ্বয়ের কোনোটিই সঠিক নয়।</p>"
+        },
+        {
+          "num": 13,
+          "ref": "CB’22",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "“E শেলে 32 টির বেশি ইলেকট্রন থাকতে পারে না”— কোয়ান্টাম সংখ্যার আলোকে বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-13/image-01.png\" alt=\"Question 13 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) E হলো ৫ম শক্তিস্তর:</p><p>৫ম শক্তিস্তরের কোয়ান্টাম সংখ্যাসমূহ ও ইলেকট্রন সংখ্যা:</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>l</strong></p></td><td><p><strong>m</strong></p></td><td><p><strong>s</strong></p></td><td><p><strong>ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>5</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2</strong></p></td></tr><tr><td></td><td><p><strong>1</strong></p></td><td><p><span class=\"cq-math\">0, +1, −1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6</strong></p></td></tr><tr><td></td><td><p><strong>2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, +1, +2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10</strong></p></td></tr><tr><td></td><td><p><strong>3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, +1, +2, +3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন = 32</strong></p></td></tr></tbody></table><p>∴ ইলেকট্রন সংখ্যা 32 এর বেশি হতে পারে না।</p>"
+        },
+        {
+          "num": 14,
+          "ref": "MB’22",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "l এবং m এর মান ব্যবহার করে পরমাণুটির শেষ শক্তিস্তরের মোট ইলেকট্রন সংখ্যা নির্ণয় কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p>পরমাণুটির মডেল লক্ষ কর:</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-14/image-01.png\" alt=\"Question 14 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) <span class=\"cq-math\">l</span> এবং <span class=\"cq-math\">m</span> এর মান ব্যবহার করে পরমাণুটির শেষ শক্তিস্তরের মোট ইলেকট্রন সংখ্যা নির্ণয়  <strong>উত্তর:</strong> <span class=\"cq-math\">n=3</span>, মোট ইলেকট্রন = 18 টি।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>3</strong></p></td><td><p><strong>3s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>3p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>3d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 18</strong></p></td></tr></tbody></table>"
+        },
+        {
+          "num": 15,
+          "ref": "DB’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "Z মৌলটির ইলেকট্রন বিন্যাস হুন্ডের নীতি মেনে চলে- ব্যাখ্যা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<table><tbody><tr><td><p><strong>মৌল</strong></p></td><td><p><strong>বহিঃস্তরের ইলেকট্রন বিন্যাস</strong></p></td></tr><tr><td><p><strong>X</strong></p></td><td><p><span class=\"cq-math\">ns<sup>2</sup>np<sup>3</sup></span></p></td></tr><tr><td><p><strong>Y</strong></p></td><td><p><span class=\"cq-math\">ns<sup>2</sup>np<sup>4</sup></span></p></td></tr><tr><td><p><strong>Z</strong></p></td><td><p><span class=\"cq-math\">(n+1)s<sup>2</sup>(n+1)p<sup>3</sup></span></p></td></tr></tbody></table><p>এখানে, <span class=\"cq-math\">n=2</span></p>",
+          "answer": "<p>(গ) Z মৌলটির ইলেকট্রন বিন্যাস হতে দেখা যায় যে, Z = <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>3</sup></span></p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-15/image-01.png\" alt=\"Question 15 image\" loading=\"lazy\"></p><p>আমরা হুন্ডের নীতি হতে দেখি যে, সমশক্তি সম্পন্ন অরবিটালে ইলেকট্রনসমূহ এমনভাবে প্রবেশ করে যেনো তারা সর্বাধিক অযুগ্ম অবস্থায় থাকে। Z এর ইলেকট্রন বিন্যাসে দেখি যে Z এর <span class=\"cq-math\">3p<sub>x</sub>, 3p<sub>y</sub>, 3p<sub>z</sub></span> এ ইলেকট্রন ধারণক্ষমতা দুইটি করে হলেও 1টি করে ইলেকট্রন প্রবেশ করে। ফলে সর্বাধিক সংখ্যক বিজোড় ইলেকট্রন সংখ্যা নিশ্চিত করেছে।</p><p>অতএব Z মৌলের ইলেকট্রন বিন্যাস হুন্ডের নীতি মেনে চলে।</p>"
+        },
+        {
+          "num": 16,
+          "ref": "RB’21",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপকে ‘X’ এবং ‘Y’ এর ধাপান্তরের ফলে সৃষ্ট তরঙ্গ চুম্বকীয় বিকিরণের একই অঞ্চলে পাওয়া যাবে কিনা তা গাণিতিকভাবে মূল্যায়ন কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-16/image-01.png\" alt=\"Question 16 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(ঘ) <strong>১ম ক্ষেত্রে,</strong> <span class=\"cq-math\">n<sub>1</sub>=2;  n<sub>2</sub>=4</span></p><p><span class=\"cq-math\"><span class=\"cq-frac\"><span>1</span><span>λ<sub>1</sub></span></span>=10967800<span class=\"cq-frac\"><span>1</span><span>2<sup>2</sup></span></span>−<span class=\"cq-frac\"><span>1</span><span>4<sup>2</sup></span></span> ∴ λ<sub>1</sub>=486.27 nm</span></p><p>∴ সৃষ্ট বিকিরণের বর্ণালি দৃশ্যমান অঞ্চলের অন্তর্ভুক্ত।</p><p><strong>২য় ক্ষেত্রে,</strong> <span class=\"cq-math\">n<sub>1</sub>=2;  n<sub>2</sub>=3</span></p><p><span class=\"cq-math\"><span class=\"cq-frac\"><span>1</span><span>λ<sub>2</sub></span></span>=10967800<span class=\"cq-frac\"><span>1</span><span>2<sup>2</sup></span></span>−<span class=\"cq-frac\"><span>1</span><span>3<sup>2</sup></span></span> ⇒ λ<sub>2</sub>=656.47 nm</span></p><p>∴ সৃষ্ট বিকিরণের বর্ণালি দৃশ্যমান অঞ্চলের অন্তর্ভুক্ত।</p><p>∴ সৃষ্ট তড়িৎ চৌম্বকীয় বিকিরণ বর্ণালি একই অঞ্চলের অন্তর্ভুক্ত।</p>"
+        },
+        {
+          "num": 17,
+          "ref": "RB’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের ‘A’ মৌলের ইলেকট্রন বিন্যাসের ক্ষেত্রে হুন্ডের নীতির প্রয়োগ ব্যাখ্যা কর।",
+              "marks": "৩"
+            },
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপকের ‘B’ মৌল এবং C2+ আয়নের ইলেকট্রন সংখ্যা একই হলেও ইলেকট্রন বিন্যাস ভিন্ন – বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<table><tbody><tr><td><p><strong>মৌল</strong></p></td><td><p><strong>পারমাণবিক সংখ্যা</strong></p></td></tr><tr><td><p><strong>A</strong></p></td><td><p><strong>16</strong></p></td></tr><tr><td><p><strong>B</strong></p></td><td><p><strong>24</strong></p></td></tr><tr><td><p><strong>C</strong></p></td><td><p><strong>26</strong></p></td></tr></tbody></table><p>[প্রচলিত অর্থে ‘A’, ‘B’ এবং C মৌলের প্রতীক নয়]</p>",
+          "answer": "<p>(গ) উদ্দীপকের A মৌলের ইলেকট্রন বিন্যাসে হুন্ডের নীতি প্রযোজ্য। উদ্দীপকের A মৌলটি হলো সালফার (S)।</p><p><strong>হুন্ডের নীতি:</strong> সমশক্তি সম্পন্ন অরবিটালে ইলেকট্রনগুলো সম্ভাব্য অধিক সংখ্যায় বিজোড় অবস্থায় একইমুখী স্পিনযুক্ত থাকবে।</p><p>S এর ইলেকট্রন বিন্যাস: <span class=\"cq-math\">16S⇒1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>4</sup></span></p><p>S এর ইলেকট্রন বিন্যাসে 3p এর তিনটি উপ অরবিটালে ইলেকট্রন নিম্নোক্তভাবে সাজানো থাকে।</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-17/image-01.png\" alt=\"Question 17 image\" loading=\"lazy\"></p><p>যেহেতু ইলেকট্রনগুলো সর্বোচ্চ অযুগ্ম অবস্থায় আছে তাই এটি হুন্ডের নীতি মেনে চলে।</p><p>(ঘ) B হলো Cr এবং এর ইলেকট্রন বিন্যাস: <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup></span></p><p>C হলো Fe এবং এর ইলেকট্রন বিন্যাস: <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>2</sup></span></p><p><span class=\"cq-math\">Fe<sup>2+</sup></span> এর ইলেকট্রন বিন্যাস: <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>0</sup></span></p><p>এখানে Cr ও <span class=\"cq-math\">Fe<sup>2+</sup></span> উভয়েরই ইলেকট্রন সংখ্যা সমান (24) হলেও ইলেকট্রন বিন্যাস থেকে বোঝা যায় এদের ইলেকট্রন বিন্যাস একই হয় না।</p>"
+        },
+        {
+          "num": 18,
+          "ref": "Ctg.B’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকে (ii) এ উল্লিখিত ইলেকট্রন বিন্যাসের সর্বশেষ ইলেকট্রন দুটির ক্ষেত্রে পলির বর্জন নীতির প্রয়োগ দেখাও।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p>(i)\t</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-18/image-01.png\" alt=\"Question 18 image\" loading=\"lazy\"></p><p><strong>চিত্র: হাইড্রোজেনের বিকিরণ বর্ণালির উৎস।</strong></p><p>(ii)\t<span class=\"cq-math\">Mg(12)−1s<sup>2</sup>2s<sup>2</sup>2p<sup>6</sup>3s<sup>2</sup></span></p>",
+          "answer": "<p>(গ) পলির বর্জন নীতি হলো একই পরমাণুর যেকোনো দুইটি ইলেকট্রন এর চারটি কোয়ান্টাম সংখ্যার মান কখন ও সমান হতে পারে না।</p><p><span class=\"cq-math\">Mg(12)=1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup></span></p><p>সর্বশেষ দুটির ১ম টির কোয়ান্টাম সংখ্যার মান, <span class=\"cq-math\">n=3, l=0, m=0, s=+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>সর্বশেষ ইলেকট্রনটির কোয়ান্টাম সংখ্যার মান <span class=\"cq-math\">n=3, l=0, m=0, s=−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>অতএব, ইলেকট্রন দুটি পলির বর্জন নীতি সমর্থন করে।</p>"
+        },
+        {
+          "num": 19,
+          "ref": "SB’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের পরমাণু মডেলের বহিঃস্থ স্তরের জন্য l ও m এর মান হিসাব করে মোট ইলেকট্রন সংখ্যা নির্ণয় কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p>উদ্দীপকের লক্ষ কর এবং সংশ্লিষ্ট প্রশ্নগুলোর উত্তর দাও:</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-19/image-01.png\" alt=\"Question 19 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 20,
+          "ref": "BB’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "B- মৌলের সর্বশেষ ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যার মান দেখাও।",
+              "marks": "৩"
+            },
+            {
+              "label": "ঘ",
+              "prompt": "A- মৌলের ইলেকট্রন বিন্যাস আউফবাউ নীতি মেনে চলে কী? বিশ্লেষণ কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p><span class=\"cq-math\">A→[Ar]3d<sup>10</sup>4s<sup>1</sup></span> ;  <span class=\"cq-math\">B→[Ar]3d<sup>1</sup>4s<sup>2</sup></span></p>",
+          "answer": "<p>(গ) B এর সর্বশেষ ইলেকট্রনটি <span class=\"cq-math\">3d<sup>1</sup></span> এ প্রবেশ করে।</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-20/image-01.png\" alt=\"Question 20 image\" loading=\"lazy\"></p><p>এবং <span class=\"cq-math\">n=3, l=2, m=−2, s=+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>(ঘ) উদ্দীপকের A মৌলটি কপার। এর ইলেকট্রন বিন্যাস <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup></span></p><p>আমরা জানি, সমশক্তিসম্পন্ন অরবিটালসমূহ অর্ধপূর্ণ বা সম্পূর্ণভাবে ইলেকট্রন দ্বারা পূর্ণ হলে সে ইলেকট্রন বিন্যাস সুস্থিতি অর্জন করে। অর্থাৎ <span class=\"cq-math\">np<sup>3</sup>, np<sup>6</sup>, nd<sup>5</sup>, nd<sup>10</sup>, nf<sup>7</sup></span> এবং <span class=\"cq-math\">nf<sup>14</sup></span> ইলেকট্রন বিন্যাস অরবিটালের পূর্ণ ও অর্ধপূর্ণতার কারণে সুস্থিতি লাভ করে। তাই Cu অর্থাৎ, A এর সর্বশেষ ইলেকট্রন টি 4s এ না গিয়ে 3d তে প্রবেশ করে। অর্থাৎ আউফবাউ নীতির ব্যতিক্রম দেখা যায়।</p>"
+        },
+        {
+          "num": 21,
+          "ref": "JB’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "A, B ও C মৌল তিনটি কী কী এবং কেন?",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<table><tbody><tr><td><p><strong>মৌল</strong></p></td><td><p><strong>প্রধান কোয়ান্টাম সংখ্যা</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা</strong></p></td><td><p><strong>চৌম্বক কোয়ান্টাম সংখ্যা</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা</strong></p></td></tr><tr><td><p><strong>A</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>B</strong></p></td><td><p><strong>3</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">0, 0, +1, −1</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span>, +<span class=\"cq-frac\"><span>1</span><span>2</span></span>, +<span class=\"cq-frac\"><span>1</span><span>2</span></span>, +<span class=\"cq-frac\"><span>1</span><span>2</span></span>, −<span class=\"cq-frac\"><span>1</span><span>2</span></span>, −<span class=\"cq-frac\"><span>1</span><span>2</span></span>, −<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><strong>C</strong></p></td><td><p><strong>2</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">0, 0, +1, −1</span></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span>, −<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr></tbody></table><p>[Note: উদ্দীপকে C এর স্পিন কোয়ান্টাম সংখ্যা দেওয়া আছে দুটি কিন্তু চারটি হবে। C এর স্পিন কোয়ান্টাম সংখ্যা হবে <span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span>, +<span class=\"cq-frac\"><span>1</span><span>2</span></span>, −<span class=\"cq-frac\"><span>1</span><span>2</span></span>, +<span class=\"cq-frac\"><span>1</span><span>2</span></span></span>।]</p>",
+          "answer": "<p>(গ) উদ্দীপক হতে, A এর ইলেকট্রন বিন্যাস <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>1</sup></span> ∴ A হলো Na</p><p>B এর ইলেকট্রন বিন্যাস <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>5</sup></span> ∴ B হলো Cl</p><p>C এর ইলেকট্রন বিন্যাস <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>2</sup></span>; তাই C হলো কার্বন (C)।</p>"
+        },
+        {
+          "num": 22,
+          "ref": "CB’21",
+          "parts": [
+            {
+              "label": "ঘ",
+              "prompt": "উদ্দীপকের X মৌলটির সর্বশেষ শক্তিস্তরের ইলেকট্রনের সাহায্যে পলির বর্জন নীতি ব্যাখ্যা কর।",
+              "marks": "৪"
+            }
+          ],
+          "stimulus": "<p>(i)\tH-পরমাণুর পারমাণবিক বর্ণালি: <span class=\"cq-math\">n</span> এর মান</p><p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-22/image-01.png\" alt=\"Question 22 image\" loading=\"lazy\"></p><p>(ii)\t<span class=\"cq-math\">X<sup>3+</sup>→(n−1)d<sup>5</sup>; n=4</span></p>",
+          "answer": "<p>(ঘ) X মৌলটির ইলেকট্রন বিন্যাস,</p><p>X = <span class=\"cq-math\">1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>6</sup> 4s<sup>2</sup></span></p><p>সর্বশেষ শক্তিস্তর (4s) এর প্রথম ইলেকট্রন এর জন্য, <span class=\"cq-math\">n=4, l=0, m=0, s=+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>দ্বিতীয় ইলেকট্রন এর জন্য, <span class=\"cq-math\">n=4, l=0, m=0, s=−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p><p>পাউলির বর্জন নীতি হলো কোনো পরমাণুর যেকোনো দুইটি ইলেকট্রন এর চারটি কোয়ান্টাম সংখ্যার মান কখনও এক হতে পারে না। যা X মৌলের সর্বশেষ স্তরের ইলেকট্রন দুটির কোয়ান্টাম সংখ্যার মান থেকে প্রমাণিত।</p>"
+        },
+        {
+          "num": 23,
+          "ref": "MB’21",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের সর্বশেষ স্তরে l ও m এর মান হিসাব করে মোট ইলেকট্রনের সংখ্যা নির্ণয় কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-23/image-01.png\" alt=\"Question 23 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 24,
+          "ref": "BB’19",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "e1 এবং e2 এর ক্ষেত্রে পলির বর্জন নীতি প্রযোজ্য কিনা ব্যাখ্যা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-24/image-01.png\" alt=\"Question 24 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) <span class=\"cq-math\">e<sub>1</sub></span> এবং <span class=\"cq-math\">e<sub>2</sub></span> এর ক্ষেত্রে পলির বর্জন নীতি প্রযোজ্য।</p><table><tbody><tr><td></td><td><p><strong>n</strong></p></td><td><p><strong>l</strong></p></td><td><p><strong>m</strong></p></td><td><p><strong>s</strong></p></td></tr><tr><td><p><span class=\"cq-math\">e<sub>1</sub></span><strong> এর ক্ষেত্রে</strong></p></td><td><p><strong>1</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">−<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr><tr><td><p><span class=\"cq-math\">e<sub>2</sub></span><strong> এর ক্ষেত্রে</strong></p></td><td><p><strong>2</strong></p></td><td><p><strong>1</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">+<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td></tr></tbody></table><p>পলির বর্জন নীতি অনুসারে, পরমাণুতে বিদ্যমান দুটি ভিন্ন ইলেকট্রনের জন্য চারটি কোয়ান্টাম সংখ্যার মান কখনও একই হতে পারে না। এদিক থেকে <span class=\"cq-math\">e<sub>1</sub></span> ও <span class=\"cq-math\">e<sub>2</sub></span> এর কোয়ান্টাম সংখ্যার মানে ভিন্নতা দেখা যায়। তাই <span class=\"cq-math\">e<sub>1</sub></span> ও <span class=\"cq-math\">e<sub>2</sub></span> এর ক্ষেত্রে পলির বর্জন নীতি প্রযোজ্য।</p>"
+        },
+        {
+          "num": 25,
+          "ref": "CB’19",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "কোয়ান্টাম সংখ্যা ব্যবহার করে D শক্তিস্তরের অরবিটাল সংখ্যা নির্ণয় পূর্বক মোট ইলেকট্রন সংখ্যা গণনা কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-25/image-01.png\" alt=\"Question 25 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের D শক্তিস্তরের জন্য <span class=\"cq-math\">n</span> এর মান = 4।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>4s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>4p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>4d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td></td><td><p><strong>4f</strong></p></td><td><p><strong>0, 1, 2, 3</strong></p></td><td><p><span class=\"cq-math\">−3, −2, −1, 0, 1, 2, 3</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>14টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 32</strong></p></td></tr></tbody></table><p>সুতরাং D শক্তিস্তরে মোট ইলেকট্রন সংখ্যা = 32 টি।</p>"
+        },
+        {
+          "num": 26,
+          "ref": "DB’18; SB’18; JB’18; Din.B’18",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "উদ্দীপকের সর্বশেষ শক্তিস্তরে অরবিটাল সংখ্যা নির্ণয় কর।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-26/image-01.png\" alt=\"Question 26 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) উদ্দীপকের সর্বশেষ শক্তিস্তরের <span class=\"cq-math\">n=4</span> এর জন্য অরবিটাল সংখ্যা নিম্নে নির্ণয় করা হল:</p><table><tbody><tr><td><p><strong>প্রধান কোয়ান্টাম সংখ্যা, n</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা, ℓ</strong></p></td><td><p><strong>ম্যাগনেটিক কোয়ান্টাম সংখ্যা, m</strong></p></td><td><p><strong>অরবিটাল সংখ্যা</strong></p></td></tr><tr><td><p><strong>4</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>1</strong></p></td></tr><tr><td></td><td><p><strong>1</strong></p></td><td><p><span class=\"cq-math\">0, ±1</span></p></td><td><p><strong>3</strong></p></td></tr><tr><td></td><td><p><strong>2</strong></p></td><td><p><span class=\"cq-math\">0, ±1, ±2</span></p></td><td><p><strong>5</strong></p></td></tr><tr><td></td><td><p><strong>3</strong></p></td><td><p><span class=\"cq-math\">0, ±1, ±2, ±3</span></p></td><td><p><strong>7</strong></p></td></tr><tr><td><p><strong>∴ অরবিটাল সংখ্যা = 16</strong></p></td></tr></tbody></table>"
+        },
+        {
+          "num": 27,
+          "ref": "RB’18; Ctg.B’18; BB’18; CB’18",
+          "parts": [
+            {
+              "label": "গ",
+              "prompt": "l ও m এর মানের ভিত্তিতে Z শেলের মোট ইলেকট্রন হিসেব করে দেখাও।",
+              "marks": "৩"
+            }
+          ],
+          "stimulus": "<p><img src=\"assets/images/gunogoto-roshayon/lecture-1/t-03/cq-27/image-01.png\" alt=\"Question 27 image\" loading=\"lazy\"></p>",
+          "answer": "<p>(গ) <span class=\"cq-math\">l</span> এবং <span class=\"cq-math\">m</span> এর মান ব্যবহার করে পরমাণুটির শেষ শক্তিস্তরের মোট ইলেকট্রন সংখ্যা নির্ণয়  <strong>উত্তর:</strong> <span class=\"cq-math\">n=3</span>, মোট ইলেকট্রন = 18 টি।</p><table><tbody><tr><td><p><strong>n</strong></p></td><td><p><strong>উপস্তর</strong></p></td><td><p><strong>সহকারী কোয়ান্টাম সংখ্যা (l)</strong></p></td><td><p><strong>চৌম্বকীয় কোয়ান্টাম সংখ্যা (m)</strong></p></td><td><p><strong>স্পিন কোয়ান্টাম সংখ্যা (s)</strong></p></td><td><p><strong>সর্বোচ্চ ইলেকট্রন সংখ্যা</strong></p></td></tr><tr><td><p><strong>3</strong></p></td><td><p><strong>3s</strong></p></td><td><p><strong>0</strong></p></td><td><p><strong>0</strong></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>2টি</strong></p></td></tr><tr><td></td><td><p><strong>3p</strong></p></td><td><p><strong>0, 1</strong></p></td><td><p><span class=\"cq-math\">−1, 0, +1</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>6টি</strong></p></td></tr><tr><td></td><td><p><strong>3d</strong></p></td><td><p><strong>0, 1, 2</strong></p></td><td><p><span class=\"cq-math\">−2, −1, 0, 1, 2</span></p></td><td><p><span class=\"cq-math\">±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span>, ±<span class=\"cq-frac\"><span>1</span><span>2</span></span></span></p></td><td><p><strong>10টি</strong></p></td></tr><tr><td><p><strong>মোট ইলেকট্রন সংখ্যা = 18</strong></p></td></tr></tbody></table>"
+        }
+      ]
+    }
+  ]
+}

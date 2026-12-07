@@ -174,6 +174,27 @@ h1.pt{margin:0 0 25px;max-width:30ch;font-size:clamp(27px,5vw,43px);line-height:
 .note.err{border-color:var(--bad);border-left-width:4px;color:var(--bad);text-align:left}
 .note code{padding:2px 6px;border-radius:5px;background:var(--surface-3);color:var(--text);font-size:.9em}
 
+/* CQ */
+.cq-intro{margin:-12px 0 25px;color:var(--muted);font-size:15px}
+.cq-topic{margin:34px 0}
+.cq-topic-title{margin:0 0 14px;padding-left:12px;border-left:3px solid var(--green);font-size:clamp(20px,3vw,25px);line-height:1.45}
+.cq-card{margin:0 0 13px;padding:18px 19px;border:1px solid var(--line);border-radius:11px;background:var(--surface);scroll-margin-top:calc(var(--hh) + 90px)}
+.cq-stimulus{max-width:100%;margin:4px 0 17px;overflow-x:auto;color:var(--text)}
+.cq-stimulus p,.cq-answer-body p{margin:8px 0}
+.cq-stimulus img,.cq-answer-body img{display:block;max-width:100%;height:auto;margin:12px auto;padding:7px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.cq-stimulus table,.cq-answer-body table{display:table;width:auto;max-width:100%;overflow-x:auto;border-collapse:collapse}
+.cq-parts{display:grid;gap:8px}
+.cq-part{display:flex;align-items:flex-start;gap:11px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface-2)}
+.cq-part-label{flex:none;display:grid;place-items:center;width:27px;height:27px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface-3);color:var(--green);font-weight:700}
+.cq-part p{flex:1;min-width:0;margin:0;line-height:1.7}
+.cq-marks{flex:none;color:var(--muted);font-size:13px;white-space:nowrap}
+.cq-frac{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.15;font-size:.88em}
+.cq-frac>span:first-child{border-bottom:1px solid currentColor}
+.cq-answer{margin-top:13px;border-top:1px solid var(--line)}
+.cq-answer summary{padding-top:12px;color:var(--green);font-weight:700;cursor:pointer}
+.cq-answer-body{overflow-x:auto;padding:8px 2px 0;color:var(--text)}
+.cq-source{display:flex;justify-content:center;margin-top:30px}
+
 /* Drawer */
 .mbg,.sbg{position:fixed;inset:0;z-index:40;display:none;background:rgba(0,0,0,.68)}
 .mbg.open,.sbg.open{display:block}
@@ -267,6 +288,9 @@ math{font-size:1.08em}
   .chapter-card.ready .chapter-no{font-size:33px}
   .big{min-height:145px;padding:17px}
   .q{padding:15px}
+  .cq-card{padding:15px}
+  .cq-part{flex-wrap:wrap}
+  .cq-marks{margin-left:auto}
   .qt{font-size:17px}
   .crumbs{font-size:12px}
 }

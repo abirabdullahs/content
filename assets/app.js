@@ -229,8 +229,8 @@ function lecture(c,l){
     '</a>'+
     '<a class="big" href="'+b+'/cq">'+
     'CQ'+
-    '<small>Drive লিংক</small>'+
-    '<span class="big-meta">CQ অনুশীলন</span>'+
+    '<small>প্রশ্ন ও সমাধান</small>'+
+    '<span class="big-meta" id="cq-meta">CQ-এর তথ্য লোড হচ্ছে…</span>'+
     '</a></div>';
 
   getJSON('data/'+c.id+'/'+l.id+'.json').then(function(d){
@@ -260,6 +260,28 @@ function lecture(c,l){
     }
 
   });
+
+  getJSON('data/'+c.id+'/'+l.id+'-cq.json').then(function(d){
+
+    var topics=d.topics||[];
+    var count=topics.reduce(function(total,topic){
+      return total+(topic.questions||[]).length;
+    },0);
+    var meta=document.getElementById('cq-meta');
+
+    if(meta){
+      meta.textContent=bn(count)+'টি CQ · '+bn(topics.length)+'টি টপিক';
+    }
+
+  }).catch(function(){
+
+    var meta=document.getElementById('cq-meta');
+
+    if(meta){
+      meta.textContent='CQ-এর তথ্য পাওয়া যায়নি';
+    }
+
+  });
 }
 
 /* ---------- CQ ---------- */
@@ -276,19 +298,72 @@ function cq(c,l){
 
   app.innerHTML=cr+'<div class="note">লোড হচ্ছে…</div>';
 
-  getJSON('data/'+c.id+'/'+l.id+'.json').then(function(d){
+  getJSON('data/'+c.id+'/'+l.id+'-cq.json').then(function(d){
+
+    var topics=d.topics||[];
+    var count=topics.reduce(function(total,topic){
+      return total+(topic.questions||[]).length;
+    },0);
+    var h=cr+
+      '<h1 class="pt">'+esc(l.title)+' – CQ</h1>'+
+      '<p class="cq-intro">'+
+      (count?
+        bn(count)+'টি CQ · '+bn(topics.length)+'টি টপিক। উত্তর দেখতে “উত্তর দেখুন” বাটনে চাপ দিন।'
+        :
+        'প্রতিটি প্রশ্নের উত্তর দেখতে “উত্তর দেখুন” বাটনে চাপ দিন।'
+      )+'</p>';
+
+    topics.forEach(function(topic,ti){
+      var questions=topic.questions||[];
+
+      h+='<section class="cq-topic">'+
+        '<h2 class="cq-topic-title">'+esc(topic.title)+'</h2>';
+
+      questions.forEach(function(q,qi){
+        h+='<article class="cq-card" id="cq-'+ti+'-'+qi+'">'+
+          '<div class="meta">'+
+          '<span class="chip">CQ '+bn(q.num)+'</span>'+
+          (q.ref?'<span>'+esc(q.ref)+'</span>':'')+
+          '</div>'+
+          (q.stimulus?'<div class="cq-stimulus">'+q.stimulus+'</div>':'');
+
+        if(q.parts&&q.parts.length){
+          h+='<div class="cq-parts">';
+
+          q.parts.forEach(function(part){
+            h+='<div class="cq-part">'+
+              '<span class="cq-part-label">'+esc(part.label)+'</span>'+
+              '<p>'+esc(part.prompt)+'</p>'+
+              (part.marks?'<span class="cq-marks">'+esc(part.marks)+' নম্বর</span>':'')+
+              '</div>';
+          });
+
+          h+='</div>';
+        }
+
+        if(q.answer){
+          h+='<details class="cq-answer">'+
+            '<summary>উত্তর দেখুন</summary>'+
+            '<div class="cq-answer-body">'+q.answer+'</div>'+
+            '</details>';
+        }
+
+        h+='</article>';
+      });
+
+      h+='</section>';
+    });
+
+    if(!count){
+      h+='<div class="note">এই লেকচারে এখনো CQ যোগ করা হয়নি।</div>';
+    }
 
     var u=(d.drive||'').trim();
+    if(u){
+      h+='<div class="cq-source"><a class="btn" href="'+esc(u)+'" target="_blank" rel="noopener">Drive এ পুরো CQ দেখুন ↗</a></div>';
+    }
 
-    app.innerHTML=cr+
-      '<h1 class="pt">'+esc(l.title)+' – CQ</h1>'+
-      (u?
-        '<div class="note"><p>CQ গুলো Google Drive এ আছে।</p>'+
-        '<a class="btn primary" href="'+esc(u)+'" target="_blank" rel="noopener">Drive এ খুলুন ↗</a></div>'
-        :
-        '<div class="note">এই লেকচারের CQ Drive লিংক এখনো যোগ করা হয়নি।<br>'+
-        '<small><code>data/'+esc(c.id)+'/'+esc(l.id)+'.json</code> এর <code>"drive"</code> এ লিংক বসান।</small></div>'
-      );
+    app.innerHTML=h;
 
   }).catch(function(e){
     loadErr(e,cr)
