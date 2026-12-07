@@ -306,17 +306,20 @@ function cq(c,l){
     },0);
     var h=cr+
       '<h1 class="pt">'+esc(l.title)+' – CQ</h1>'+
-      '<p class="cq-intro">'+
       (count?
-        bn(count)+'টি CQ · '+bn(topics.length)+'টি টপিক। উত্তর দেখতে “উত্তর দেখুন” বাটনে চাপ দিন।'
+        '<div class="tb cq-toolbar">'+
+        '<div class="st">'+bn(count)+'টি CQ · '+bn(topics.length)+'টি টপিক</div>'+
+        '<button class="btn primary" id="cq-jump" type="button">☰ টপিকে যান</button>'+
+        '</div>'
         :
-        'প্রতিটি প্রশ্নের উত্তর দেখতে “উত্তর দেখুন” বাটনে চাপ দিন।'
-      )+'</p>';
+        ''
+      )+
+      '<p class="cq-intro">প্রতিটি প্রশ্নের উত্তর দেখতে “উত্তর দেখুন” বাটনে চাপ দিন।</p>';
 
     topics.forEach(function(topic,ti){
       var questions=topic.questions||[];
 
-      h+='<section class="cq-topic">'+
+      h+='<section class="cq-topic" id="cq-topic-'+ti+'">'+
         '<h2 class="cq-topic-title">'+esc(topic.title)+'</h2>';
 
       questions.forEach(function(q,qi){
@@ -364,6 +367,80 @@ function cq(c,l){
     }
 
     app.innerHTML=h;
+
+    var jumpButton=document.getElementById('cq-jump');
+
+    if(jumpButton){
+      var sheet=document.getElementById('sheetbg');
+      sheet.className='sbg';
+
+      function closeTopicSheet(){
+        sheet.classList.remove('open');
+        jumpButton.focus();
+      }
+
+      jumpButton.onclick=function(){
+        var choices='';
+
+        topics.forEach(function(topic,i){
+          choices+='<button class="item cq-jump-item" type="button" data-cq-topic="'+i+'">'+
+            '<span class="no">'+bn(i+1)+'</span>'+
+            '<span class="tx">'+esc(topic.title)+
+            '<small>'+bn((topic.questions||[]).length)+'টি CQ</small></span>'+
+            '<span class="ar">›</span></button>';
+        });
+
+        sheet.innerHTML='<div class="sheet" role="dialog" aria-modal="true" aria-labelledby="cq-jump-title">'+
+          '<div class="hd"><div class="r">'+
+          '<h2 id="cq-jump-title">টপিক বেছে নিন</h2>'+
+          '<button class="btn" id="cq-jump-close" type="button" aria-label="জাম্প মেনু বন্ধ করুন">✕</button>'+
+          '</div></div>'+
+          '<div class="bd"><div class="list cq-jump-list">'+choices+'</div></div>'+
+          '</div>';
+        sheet.classList.add('open');
+        document.getElementById('cq-jump-close').focus();
+
+        sheet.onclick=function(e){
+          var target=e.target;
+          var choice=target.closest('button[data-cq-topic]');
+
+          if(target===sheet||target.id==='cq-jump-close'){
+            closeTopicSheet();
+            return;
+          }
+
+          if(choice){
+            var section=document.getElementById('cq-topic-'+choice.dataset.cqTopic);
+            closeTopicSheet();
+
+            if(section){
+              section.scrollIntoView({behavior:'smooth',block:'start'});
+            }
+          }
+        };
+
+        sheet.onkeydown=function(e){
+          if(e.key==='Escape'){
+            closeTopicSheet();
+            return;
+          }
+
+          if(e.key==='Tab'){
+            var focusable=sheet.querySelectorAll('button:not([disabled])');
+            var first=focusable[0];
+            var last=focusable[focusable.length-1];
+
+            if(e.shiftKey&&document.activeElement===first){
+              e.preventDefault();
+              last.focus();
+            }else if(!e.shiftKey&&document.activeElement===last){
+              e.preventDefault();
+              first.focus();
+            }
+          }
+        };
+      };
+    }
 
   }).catch(function(e){
     loadErr(e,cr)

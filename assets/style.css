@@ -176,8 +176,11 @@ h1.pt{margin:0 0 25px;max-width:30ch;font-size:clamp(27px,5vw,43px);line-height:
 
 /* CQ */
 .cq-intro{margin:-12px 0 25px;color:var(--muted);font-size:15px}
-.cq-topic{margin:34px 0}
+.cq-toolbar .st{min-width:0}
+.cq-topic{margin:34px 0;scroll-margin-top:calc(var(--hh) + 90px)}
 .cq-topic-title{margin:0 0 14px;padding-left:12px;border-left:3px solid var(--green);font-size:clamp(20px,3vw,25px);line-height:1.45}
+.cq-jump-list{gap:6px}
+.cq-jump-item{width:100%;font:inherit;color:var(--text);text-align:left;cursor:pointer}
 .cq-card{margin:0 0 13px;padding:18px 19px;border:1px solid var(--line);border-radius:11px;background:var(--surface);scroll-margin-top:calc(var(--hh) + 90px)}
 .cq-stimulus{max-width:100%;margin:4px 0 17px;overflow-x:auto;color:var(--text)}
 .cq-stimulus p,.cq-answer-body p{margin:8px 0}
